@@ -34,11 +34,11 @@ where Glitnir would refuse a choice. Homebrew spells and classes aren't supporte
 ## What happens to my data?
 
 Glitnir saves your account's id, your campaigns, the items and monsters you made and a technical
-log. Its server never gets your
-password, name, email or whole conversation. Clerk, the service that keeps the accounts, has your
-email address and sign-in details. We don't sell the data, show ads or use it to train AI models.
-You can delete a campaign, or remove an item or monster you made, by asking Claude. The [privacy policy](privacy.md) says who else handles
-the data and how to have all of it deleted.
+log. Its server never gets your password, name, email or whole conversation. Clerk, the service that
+keeps the accounts, has your email address and sign-in details. We don't sell the data, show ads or
+use it to train AI models. You can delete a campaign, or remove an item or monster you made, by
+asking Claude. The [privacy policy](privacy.md) says who else handles the data and how to have all
+of it deleted.
 
 ## Does the AI cheat?
 

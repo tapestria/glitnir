@@ -76,15 +76,16 @@ you made stay on your account.
 - **Rulings:** when the rules can't decide something, Claude can, and the reply says so.
 
 It covers the rules in the System Reference Document 5.2, which follows the 2024 rules, and not
-other published books. Some spells, items and class features aren't automated yet. For a spell or an item, Glitnir gives Claude the
-rules text to apply. A feature it can't run is refused, and Claude can look up its text. See
+other published books. Some spells, items and class features aren't automated yet. For most of the
+spells and items, Glitnir gives Claude the rules text to apply. What it can't run at all is refused,
+nothing is spent, and Claude can look up the text. See
 [What isn't covered](https://github.com/tapestria/doomring/blob/main/packages/glitnir-mcp/README.md#what-isnt-covered).
 
 ## If something goes wrong
 
 **"Needs you to sign in", but no sign-in page opens.**
-:   The connector was added without sign-in, and Claude can't change that afterwards. Remove it, then add
-    it again with steps 2 to 4 above.
+:   The connector was added without sign-in, and Claude can't change that afterwards. Remove it,
+    then add it again with steps 2 to 4 above.
 
 **My campaign isn't there.**
 :   You may be signed in with another account. Disconnect Glitnir in Claude's settings, connect it

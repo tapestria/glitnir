@@ -73,18 +73,18 @@ goblin." Claude calls Glitnir, and Glitnir answers like this:
 
 ``` { .text .reply }
 Brom casts Sacred Flame.
-Goblin Minion 1 rolls a dex save: 4 vs DC 12 (Sacred Flame), fails.
-Goblin Minion 1 takes 2 radiant damage.
+Goblin Minion 1 rolls a dex save: 7 vs DC 12 (Sacred Flame), fails.
+Goblin Minion 1 takes 3 radiant damage.
 -- Round 2 --
-Goblin Minion 2's turn begins.
-Goblin Minion 2 attacks Brom: rolls 19, hits.
-Brom takes 6 piercing damage.
 Goblin Minion 1's turn begins.
-Goblin Minion 1 attacks Brom: rolls 9, misses.
+Goblin Minion 1 attacks Brom: rolls 23, hits.
+Brom takes 6 piercing damage.
+Goblin Minion 2's turn begins.
+Goblin Minion 2 attacks Brom: rolls 13, misses.
 Round 2, Brom's turn: has action, bonus action, 30 ft of movement, reaction left.
 On the map (column,row; one cell is 5 ft):
-- Goblin Minion 2: unhurt, at 9,6, 20 ft away
 - Goblin Minion 1: hurt, at 9,5, 20 ft away
+- Goblin Minion 2: unhurt, at 9,6, 20 ft away
 - Brom: 4/10 HP, at 5,7
 ```
 
@@ -109,8 +109,8 @@ what Brom does next.
 
 - It covers the System Reference Document 5.2, which follows the 2024 rules, and not other
   published books.
-- Some spells, items and class features aren't automated. For a spell or an item, Claude gets the
-  rules text to apply.
+- Some spells, items and class features aren't automated. For most of the spells and items, Claude
+  gets the rules text to apply.
 - Readied actions aren't played, and neither are most Reactions besides Shield, Counterspell and
   Opportunity Attacks.
 - Claude can't draw its own maps. Height, light and doors that open or close aren't part of them.
