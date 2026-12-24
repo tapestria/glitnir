@@ -1,0 +1,46 @@
+# Glitnir: 5e Game Master Tools
+
+Glitnir is one connector for AI chat apps that gives a fifth edition (5e) Game Master its tools:
+rules lookup, dice, characters, campaigns, items, monsters and fights. Claude tells the story.
+Glitnir rolls the dice, does the arithmetic, runs the fights and remembers the characters.
+
+It is free to use, and made by [Tapestria](https://tapestria.quest), a persistent AI RPG by a solo
+developer.
+
+## Connect
+
+Add this address to Claude as a custom connector:
+
+```text
+https://mcp.tapestria.quest/mcp
+```
+
+The [Play page](https://glitnir.tapestria.quest/play/) has the steps.
+
+## Links
+
+- [Website](https://glitnir.tapestria.quest/)
+- [The tools](https://glitnir.tapestria.quest/tools/)
+- [Privacy policy](https://glitnir.tapestria.quest/privacy/)
+- [Doomring](https://github.com/tapestria/doomring), the 5e rules engine for Python that Glitnir is
+  built on. The server's code lives there for now.
+
+## This repository
+
+It holds the website. To build it:
+
+```bash
+pip install -r requirements.txt
+mkdocs serve
+```
+
+All colours, fonts and the logo are variables in `docs/assets/brand.css`.
+
+## Licence and attribution
+
+The code and text are under the [MIT License](LICENSE).
+
+This work includes material from the System Reference Document 5.2 ("SRD 5.2") by Wizards of the
+Coast LLC, available at <https://www.dndbeyond.com/srd>. The SRD 5.2 is licensed under the
+[Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/legalcode).
+Glitnir is not affiliated with or endorsed by Wizards of the Coast.

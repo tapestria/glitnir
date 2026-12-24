@@ -1,0 +1,63 @@
+site_name: Glitnir
+site_url: https://glitnir.tapestria.quest/
+site_description: >-
+  Glitnir adds fifth edition (5e) Game Master tools to Claude: rules lookup, dice,
+  saved characters and campaigns, items, monsters and fights. Free to use.
+site_author: Tapestria
+copyright: "Glitnir: 5e Game Master Tools"
+
+theme:
+  name: material
+  custom_dir: overrides
+  language: en
+  font: false
+  favicon: assets/icon.png
+  features:
+    - navigation.tabs
+    - navigation.tracking
+    - content.code.copy
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+
+extra:
+  generator: false
+
+extra_css:
+  - assets/brand.css
+
+markdown_extensions:
+  - attr_list
+  - def_list
+  - md_in_html
+  - pymdownx.highlight
+  - pymdownx.superfences
+
+plugins:
+  - search
+
+hooks:
+  - hooks.py
+
+validation:
+  anchors: warn
+
+nav:
+  - Home: index.md
+  - Play: play.md
+  - Tools: tools.md
+  - Questions: questions.md
+  - Run your own: run-your-own.md
+  - Privacy: privacy.md

@@ -1,0 +1,132 @@
+/*
+ * The one place for the site's colours, fonts and logo. A new visual identity
+ * replaces the values in this file and the images it names. The browser tab icon
+ * (theme.favicon in mkdocs.yml) and the sharing image (overrides/main.html) are
+ * set outside, because HTML can't read CSS variables.
+ */
+
+:root {
+  --brand-logo: url("icon.png");
+  --brand-font-text: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --brand-font-heading: Georgia, "Iowan Old Style", "Times New Roman", serif;
+  --brand-font-code: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+}
+
+[data-md-color-scheme="default"] {
+  --brand-bg: #fcfbf8;
+  --brand-surface: #f2eee6;
+  --brand-text: #22201d;
+  --brand-muted: #5f5a52;
+  --brand-line: #ddd6c9;
+  --brand-accent: #8c3a0f;
+  --brand-accent-hover: #b4500f;
+  --brand-on-accent: #ffffff;
+  --brand-header-bg: #2a211c;
+  --brand-header-text: #f6f1e8;
+}
+
+[data-md-color-scheme="slate"] {
+  --brand-bg: #17161a;
+  --brand-surface: #222027;
+  --brand-text: #e8e4dc;
+  --brand-muted: #aba59a;
+  --brand-line: #3a3640;
+  --brand-accent: #eba46a;
+  --brand-accent-hover: #ffc08a;
+  --brand-on-accent: #1c120a;
+  --brand-header-bg: #100e11;
+  --brand-header-text: #f0ebe2;
+}
+
+/* Material's variables, fed from the ones above. */
+:root {
+  --md-text-font-family: var(--brand-font-text);
+  --md-code-font-family: var(--brand-font-code);
+}
+
+[data-md-color-scheme] {
+  --md-default-bg-color: var(--brand-bg);
+  --md-default-fg-color: var(--brand-text);
+  --md-default-fg-color--light: var(--brand-muted);
+  --md-typeset-color: var(--brand-text);
+  --md-primary-fg-color: var(--brand-header-bg);
+  --md-primary-bg-color: var(--brand-header-text);
+  --md-accent-fg-color: var(--brand-accent-hover);
+  --md-typeset-a-color: var(--brand-accent);
+  --md-code-bg-color: var(--brand-surface);
+  --md-code-fg-color: var(--brand-text);
+  --md-footer-bg-color: var(--brand-surface);
+  --md-footer-bg-color--dark: var(--brand-surface);
+  --md-footer-fg-color: var(--brand-text);
+  --md-footer-fg-color--light: var(--brand-muted);
+  --md-footer-fg-color--lighter: var(--brand-muted);
+}
+
+body { font-family: var(--brand-font-text); }
+
+.brand-logo {
+  display: block;
+  width: 1.5rem;
+  height: 1.5rem;
+  background: var(--brand-logo) center / contain no-repeat;
+}
+
+.md-typeset h1,
+.md-typeset h2,
+.md-typeset h3 {
+  text-wrap: balance;
+  font-family: var(--brand-font-heading);
+  font-weight: 700;
+  color: var(--brand-text);
+  letter-spacing: 0;
+}
+
+.md-typeset h2 { margin-top: 2em; }
+.md-typeset a { text-decoration: underline; text-underline-offset: 0.15em; }
+.md-grid { max-width: 56rem; }
+
+/* Code wraps instead of scrolling sideways. */
+.md-typeset pre > code {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+/* Room for the copy button beside the first line. */
+.md-typeset .prompt code,
+.md-typeset .address code { padding-right: 3rem; }
+
+.md-typeset dt { margin-top: 1.2em; font-weight: 700; }
+.md-typeset dt code { font-size: 0.75em; font-weight: 400; color: var(--brand-muted); }
+
+.md-typeset .hero { text-align: center; padding: 0.5rem 0 0.5rem; }
+.md-typeset .hero .brand-logo { width: 5rem; height: 5rem; margin: 0 auto 0.6rem; }
+.md-typeset .hero h1 { margin: 0 0 0.6rem; font-size: 1.8em; line-height: 1.2; }
+.md-typeset .hero .lead { max-width: 34rem; margin: 0 auto 1.2rem; font-size: 1.1em; }
+
+.md-typeset .button {
+  display: inline-block;
+  margin: 0.25rem;
+  padding: 0.5rem 1.2rem;
+  border: 1px solid var(--brand-accent);
+  border-radius: 0.3rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+.md-typeset .button.primary { background: var(--brand-accent); color: var(--brand-on-accent); }
+.md-typeset .button:hover { border-color: var(--brand-accent-hover); }
+.md-typeset .button.primary:hover { background: var(--brand-accent-hover); color: var(--brand-on-accent); }
+
+.md-footer { border-top: 1px solid var(--brand-line); }
+.md-footer-meta { background: var(--brand-surface); }
+.brand-footer { color: var(--brand-muted); }
+.brand-footer p { margin: 0.3rem 0; }
+.md-footer-meta .brand-footer a { color: var(--brand-accent); text-decoration: underline; }
+
+/* The tabs already list the pages, so wide screens need no second list beside the text. */
+@media screen and (min-width: 76.25em) {
+  .md-sidebar--primary { display: none; }
+}
+
+@media screen and (max-width: 30em) {
+  .md-typeset .address code { font-size: 0.75em; padding-left: 0.6rem; }
+}

@@ -1,0 +1,119 @@
+---
+title: "Glitnir: 5e Game Master Tools"
+description: >-
+  Play fifth edition (5e) with Claude as your Game Master. Glitnir rolls the dice,
+  runs the fights and remembers your characters. Free to use.
+hide:
+  - navigation
+  - toc
+---
+
+<div class="hero" markdown="1">
+
+<span class="brand-logo" aria-hidden="true"></span>
+
+# Glitnir: 5e Game Master Tools
+
+Play fifth edition (5e) with Claude as your Game Master. Glitnir rolls the dice, runs the
+fights and remembers your characters.
+{ .lead }
+
+[Connect it](#connect-in-three-steps){ .button .primary }
+[See the tools](tools.md){ .button }
+
+</div>
+
+## Connect in three steps
+
+1. Open Claude's [Connectors page](https://claude.ai/customize/connectors). Choose **Add**, then
+   **Add custom connector**, and paste this address. If Glitnir is already in the list, add it
+   from there and go to step 3.
+
+    ``` { .text .address }
+    https://mcp.tapestria.quest/mcp
+    ```
+
+2. Under **Sign-in method**, choose **OAuth**, with **Claude's OAuth client (CIMD)**. Under
+   **Other options**, open the three dots menu and turn on **Sign in when needed**. Choose **Add**.
+3. In a new chat, press **+**, choose **Connectors** or **Plugins**, and turn Glitnir on. Ask for
+   a game.
+
+Claude asks you to sign in with a free [Tapestria](https://tapestria.quest) account when your
+first campaign begins. Rules questions and dice need no account. More detail is on the
+[Play page](play.md).
+
+## Three prompts to copy
+
+Start a solo adventure:
+
+``` { .text .prompt }
+Start a solo fifth edition adventure for me. I'm a level 1 dwarf cleric, and you pick the rest. Open in a tavern where something is about to go wrong.
+```
+
+Try a fight:
+
+``` { .text .prompt }
+Add a level 5 elf wizard who knows Fireball to my campaign. On a forest road, three wolves come at the party from a distance. The wizard casts Fireball first.
+```
+
+Ask about a rule:
+
+``` { .text .prompt }
+What does Fireball do in the fifth edition rules if I cast it with a level 5 slot? Roll its damage.
+```
+
+## A turn in a fight
+
+Brom, a level 1 dwarf cleric, faces two goblins. You say: "I cast Sacred Flame on the first
+goblin." Claude calls Glitnir, and Glitnir answers like this:
+
+``` { .text .reply }
+Brom casts Sacred Flame.
+Goblin Minion 1 rolls a dex save: 7 vs DC 12 — fails.
+Goblin Minion 1 takes 2 radiant damage.
+-- Round 2 --
+Goblin Minion 2's turn begins.
+Goblin Minion 2 attacks Brom: rolls 12 — misses.
+Goblin Minion 1's turn begins.
+Goblin Minion 1 attacks Brom: rolls 21 — hits.
+Brom takes 6 piercing damage.
+Round 2, Brom's turn: has action, bonus action, 30 ft of movement, reaction left.
+On the map (column,row; one cell is 5 ft):
+- Goblin Minion 2: unhurt, at 9,6, 20 ft away
+- Goblin Minion 1: hurt, at 9,5, 20 ft away
+- Brom: 4/10 HP, at 5,7
+```
+
+The goblins' turns are already played. Claude tells what happened as part of the story, and asks
+what Brom does next.
+
+## What it keeps track of
+
+- **Characters** from level 1 to 20: Hit Points, Armor Class, skills, spells, spell slots and
+  features.
+- **Belongings:** gold, equipment and magic items, including new ones that Claude invents.
+- **Fights** against more than 300 monsters, on nine maps, from an open field to a cave or a
+  crowded tavern. Glitnir plays the monsters. You choose what your heroes do.
+- **Campaigns:** say "Continue my campaign" in another chat and go on, even in the middle of a
+  fight.
+- **Rulings:** when the rules can't decide something, Claude can, and the reply says so.
+
+## What it doesn't do yet
+
+- It covers the System Reference Document 5.2, not other published books.
+- Some spells, items and class features aren't automated. For a spell or an item, Claude gets the
+  rules text to apply.
+- Reactions such as Shield and Counterspell, and readied actions, aren't played.
+- Claude can't draw its own maps. Height, light and doors that open or close aren't part of them.
+- Experience points, homebrew spells and homebrew classes aren't kept.
+- Only Claude's own apps can sign in.
+
+More tools are planned.
+
+## Free to use
+
+Glitnir is free to use. It is made by [Tapestria](https://tapestria.quest), a persistent AI RPG
+by a solo developer. It is built on [Doomring](https://doomring.tapestria.quest/), the 5e rules
+engine for Python, which is open source.
+
+The name comes from Norse myth: Glitnir is the hall of Forseti, where disputes are settled.
