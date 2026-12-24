@@ -1,14 +1,14 @@
 ---
 title: Tools
 description: >-
-  Every tool in Glitnir 0.10.0: rules and dice, characters, campaigns, items, monsters,
+  Every tool in Glitnir 0.11.0: rules and dice, characters, campaigns, items, monsters,
   fights and rulings.
 ---
 
 # The tools
 
 You don't call these yourself. You say what you want, and Claude picks the tool. This list is for
-version 0.10.0.
+version 0.11.0.
 
 **Three tools work without an account:** search the rules, read a rules entry and roll dice. All
 the others work on a saved campaign, so they ask you to sign in with a free
@@ -17,18 +17,19 @@ the others work on a saved campaign, so they ask you to sign in with a free
 ## Rules and dice
 
 Search the rules `search_srd`
-:   Finds spells, monsters, items, conditions, classes, species, backgrounds, feats and features
-    in the SRD 5.2, by name or by what they are. No account needed.
+:   Finds spells, monsters, items, conditions, classes, species, backgrounds, feats, features and
+    rules such as cover or falling in the SRD 5.2, by name or by what they are. No account needed.
 
 Read a rules entry `get_srd_entry`
-:   Shows one entry in full, such as a spell's text or a monster's stat block. No account needed.
+:   Shows one entry in full, such as a spell's text, a monster's stat block or a rule. No account
+    needed.
 
 Roll dice `roll_dice`
 :   Rolls any dice, such as 2d6+3 or four d6 keeping the highest three. No account needed.
 
 Make a check or save `make_check`
-:   Outside a fight, rolls a skill check, ability check or saving throw with the numbers on a
-    character's sheet.
+:   Rolls a skill check, ability check or saving throw for your characters or for monsters, against
+    a number Claude picks or against another creature, such as sneaking past a guard.
 
 ## Characters
 
@@ -62,7 +63,7 @@ Show a campaign `get_campaign`
 
 Delete a campaign `delete_campaign`
 :   Deletes a campaign and its characters for good. Claude has to give its exact name. That can't
-    be undone.
+    be undone. Items and monsters you made stay on your account.
 
 ## Things and money
 
@@ -70,28 +71,35 @@ Change what a character owns `change_inventory`
 :   Loot, buying, selling, gifts, gold, armor put on or taken off, and magic items attuned.
 
 Find items `find_items`
-:   Looks through the SRD's items and your campaign's own, with rarity and price.
+:   Looks through the SRD's items and the ones you made, with rarity and price.
 
 Make a new item `create_item`
-:   Creates a homebrew weapon, armor, potion, ring or other item that works in checks and fights.
+:   Creates a homebrew weapon, armor, potion, ring or other item that works in checks and fights,
+    and keeps it on your account.
+
+Remove a homebrew item `remove_item`
+:   Removes an item you made from this campaign and your account. Not while a character has it.
+    Another campaign that already uses it keeps it.
 
 ## Monsters and fights
 
 Find monsters `find_monsters`
-:   Looks through the SRD's monsters and your campaign's own, the strongest first.
+:   Looks through the SRD's monsters and the ones you made, the strongest first.
 
 Make a new monster `create_monster`
-:   Makes a homebrew monster by changing an SRD stat block.
+:   Makes a homebrew monster by changing an SRD stat block, and keeps it on your account.
 
 Remove a homebrew monster `remove_monster`
-:   Takes a homebrew monster out of the campaign.
+:   Removes a monster you made from this campaign and your account. Not while it is in a fight.
+    Another campaign that already uses it keeps it.
 
 Start a fight `start_fight`
 :   Sets up a fight on one of nine maps and rolls Initiative.
 
 Act in a fight `fight_action`
-:   Does one thing for the character whose turn it is, such as attack, cast or move. Then plays
-    the monsters until a player has to choose again.
+:   Does one thing for the character whose turn it is, such as attack, cast or move, also to a
+    square on the map. Then plays the monsters until a player has to choose again, for example
+    whether to cast Shield or Counterspell.
 
 End a fight `end_fight`
 :   Closes a fight when the foes flee or give up, or the party escapes.
@@ -101,7 +109,7 @@ a tavern, a town street and a camp.
 
 ## Rulings
 
-Overrule the rules `make_ruling`
+Make a ruling `make_ruling`
 :   A last resort, for a rule Glitnir doesn't apply or an event no rule covers, such as a falling
     chandelier. In a fight, Claude can deal damage, heal, or start or end a condition. Outside a
     fight, it can only bring back a dead character, with 1 Hit Point. Each ruling is marked as one

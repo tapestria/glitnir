@@ -22,6 +22,7 @@ whole conversation. We save:
 - **Your campaign:** its name and code, the characters, their equipment and Hit Points, any fight in
   progress, and the items, monsters and rulings your assistant makes, with the short texts it writes for
   them. Also when the campaign was created and last changed.
+- **Items and monsters you made**, with your account, apart from any one campaign.
 - **A technical log:** for each call, the time, the tool, whether it worked, how long it took and
   part of a fingerprint of the campaign's code. It never has your account, the code, your characters
   or what was said.
@@ -48,18 +49,22 @@ We share it with no one else, unless the law requires it.
 
 ## How long we keep it
 
-- **Campaigns, with the items and monsters made in them:** until you delete them or ask us to, or until
-  the service closes. Deleting a campaign deletes them too.
+- **Campaigns:** until you delete them or ask us to, or until the service closes.
+- **Items and monsters you made:** until you remove them or ask us to, or until the service closes.
+  Items and monsters you made can stay on your account after their campaign is deleted, so that you
+  can use them again.
 - **Backups:** 30 days. What you deleted can stay in them for that long.
 - **The technical log:** until newer entries replace it. It has a fixed size.
 - **Messages to us:** as long as we need them to answer you, or until you ask us to delete them.
 - **Your account:** until you ask us to delete it. It also opens our game, so tell us if you want
-  only your Glitnir campaigns deleted.
+  only your Glitnir data deleted.
 
 ## Your choices
 
-You can delete any campaign yourself: ask your assistant to delete it by its name. For a copy of
-your campaigns, or to have all of them or your account deleted, write to
+You can delete any campaign yourself: ask your assistant to delete it by its name. You can also ask
+it to remove an item or monster you made. A campaign that already uses one keeps its own copy, until
+you remove it there or delete that campaign. For a copy of your campaigns, items and monsters, or to have all of them or
+your account deleted, write to
 [support@tapestria.quest](mailto:support@tapestria.quest) from the email address of your account,
 which is how we know that they are yours. We aim to reply within 30 days.
 

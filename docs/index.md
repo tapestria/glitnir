@@ -73,14 +73,14 @@ goblin." Claude calls Glitnir, and Glitnir answers like this:
 
 ``` { .text .reply }
 Brom casts Sacred Flame.
-Goblin Minion 1 rolls a dex save: 7 vs DC 12 — fails.
+Goblin Minion 1 rolls a dex save: 4 vs DC 12 (Sacred Flame), fails.
 Goblin Minion 1 takes 2 radiant damage.
 -- Round 2 --
 Goblin Minion 2's turn begins.
-Goblin Minion 2 attacks Brom: rolls 12 — misses.
-Goblin Minion 1's turn begins.
-Goblin Minion 1 attacks Brom: rolls 21 — hits.
+Goblin Minion 2 attacks Brom: rolls 19, hits.
 Brom takes 6 piercing damage.
+Goblin Minion 1's turn begins.
+Goblin Minion 1 attacks Brom: rolls 9, misses.
 Round 2, Brom's turn: has action, bonus action, 30 ft of movement, reaction left.
 On the map (column,row; one cell is 5 ft):
 - Goblin Minion 2: unhurt, at 9,6, 20 ft away
@@ -97,7 +97,10 @@ what Brom does next.
   features.
 - **Belongings:** gold, equipment and magic items, including new ones that Claude invents.
 - **Fights** against more than 300 monsters, on nine maps, from an open field to a cave or a
-  crowded tavern. Glitnir plays the monsters. You choose what your heroes do.
+  crowded tavern. Glitnir plays the monsters. You choose what your heroes do, and the fight
+  stops to ask you when Shield or Counterspell could answer a foe.
+- **Your own items and monsters:** what Claude makes for you stays on your account, ready for
+  your next campaign.
 - **Campaigns:** say "Continue my campaign" in another chat and go on, even in the middle of a
   fight.
 - **Rulings:** when the rules can't decide something, Claude can, and the reply says so.
@@ -108,7 +111,8 @@ what Brom does next.
   published books.
 - Some spells, items and class features aren't automated. For a spell or an item, Claude gets the
   rules text to apply.
-- Reactions such as Shield and Counterspell, and readied actions, aren't played.
+- Readied actions aren't played, and neither are most Reactions besides Shield, Counterspell and
+  Opportunity Attacks.
 - Claude can't draw its own maps. Height, light and doors that open or close aren't part of them.
 - Experience points, homebrew spells and homebrew classes aren't kept.
 - Only Claude's own apps can sign in.

@@ -59,7 +59,8 @@ your account can open it.
 
 ## Delete a campaign
 
-To delete a campaign, ask Claude to delete it by its name. That can't be undone.
+To delete a campaign, ask Claude to delete it by its name. That can't be undone. Items and monsters
+you made stay on your account.
 
 ## What Glitnir keeps track of
 
@@ -68,6 +69,10 @@ To delete a campaign, ask Claude to delete it by its name. That can't be undone.
 - **Belongings:** gold, equipment and magic items, including new ones that Claude invents.
 - **Fights** against more than 300 monsters, on nine maps, from an open field to a cave or a
   crowded tavern. Glitnir plays the monsters. You choose what your heroes do.
+- **Reactions:** when Shield or Counterspell could answer a foe, the fight stops and asks you.
+  Opportunity Attacks happen by themselves. Readied actions and most other Reactions aren't played.
+- **Your own items and monsters:** they stay on your account, so every campaign of yours can use
+  them.
 - **Rulings:** when the rules can't decide something, Claude can, and the reply says so.
 
 It covers the rules in the System Reference Document 5.2, which follows the 2024 rules, and not
