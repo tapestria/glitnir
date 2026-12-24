@@ -34,8 +34,7 @@ A connector gives Claude extra tools. There is nothing to install.
 A free Claude account can have one custom connector. On a Team or Enterprise plan, an owner of the
 organization has to add it first.
 
-For now, only Claude's own apps can sign in to Glitnir. To use another app, or to run
-the server on your own computer, see [Run your own server](run-your-own.md).
+For now, only Claude's own apps can sign in to Glitnir. Support for other apps is planned.
 
 ## Start a game
 

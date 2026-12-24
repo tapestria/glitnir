@@ -15,8 +15,8 @@ Rules questions and dice need no other account. To save a campaign you sign in w
 
 ## Which apps does it work with?
 
-Claude's apps. For now, only Claude's own apps can sign in to Glitnir. If you want another app,
-you can [run your own server](run-your-own.md) on your computer.
+Claude's apps. For now, only Claude's own apps can sign in to Glitnir. Support for other
+apps is planned.
 
 ## Whose rules are these?
 
