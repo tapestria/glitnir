@@ -23,7 +23,7 @@ The [Play page](https://glitnir.tapestria.quest/play/) has the steps.
 - [The tools](https://glitnir.tapestria.quest/tools/)
 - [Privacy policy](https://glitnir.tapestria.quest/privacy/)
 - [Doomring](https://github.com/tapestria/doomring), the 5e rules engine for Python that Glitnir is
-  built on. The server's code lives there for now.
+  built on.
 
 ## This repository
 
