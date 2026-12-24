@@ -25,9 +25,12 @@ fights and remembers your characters.
 
 ## Connect in three steps
 
-1. Open Claude's [Connectors page](https://claude.ai/customize/connectors). Choose **Add**, then
-   **Add custom connector**, and paste this address. If Glitnir is already in the list, add it
-   from there and go to step 3.
+A connector gives Claude extra tools. Glitnir is one connector (an MCP server), and there is
+nothing to install.
+
+1. Open Claude's [Connectors page](https://claude.ai/customize/connectors). If Glitnir is in the
+   list, add it and go to step 3. If it isn't, choose **Add**, then **Add custom connector**, and
+   paste this address:
 
     ``` { .text .address }
     https://mcp.tapestria.quest/mcp
@@ -39,8 +42,9 @@ fights and remembers your characters.
    a game.
 
 Claude asks you to sign in with a free [Tapestria](https://tapestria.quest) account when your
-first campaign begins. Rules questions and dice need no account. More detail is on the
-[Play page](play.md).
+first campaign begins. Rules questions and dice need no account. The
+[privacy policy](privacy.md) says what is saved. A free Claude account can have one custom
+connector. More detail is on the [Play page](play.md).
 
 ## Three prompts to copy
 
@@ -50,7 +54,7 @@ Start a solo adventure:
 Start a solo fifth edition adventure for me. I'm a level 1 dwarf cleric, and you pick the rest. Open in a tavern where something is about to go wrong.
 ```
 
-Try a fight:
+Once you have a campaign, try a fight:
 
 ``` { .text .prompt }
 Add a level 5 elf wizard who knows Fireball to my campaign. On a forest road, three wolves come at the party from a distance. The wizard casts Fireball first.
@@ -100,7 +104,8 @@ what Brom does next.
 
 ## What it doesn't do yet
 
-- It covers the System Reference Document 5.2, not other published books.
+- It covers the System Reference Document 5.2, which follows the 2024 rules, and not other
+  published books.
 - Some spells, items and class features aren't automated. For a spell or an item, Claude gets the
   rules text to apply.
 - Reactions such as Shield and Counterspell, and readied actions, aren't played.

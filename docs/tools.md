@@ -27,7 +27,8 @@ Roll dice `roll_dice`
 :   Rolls any dice, such as 2d6+3 or four d6 keeping the highest three. No account needed.
 
 Make a check or save `make_check`
-:   Rolls a skill check, ability check or saving throw with the numbers on a character's sheet.
+:   Outside a fight, rolls a skill check, ability check or saving throw with the numbers on a
+    character's sheet.
 
 ## Characters
 
@@ -60,7 +61,8 @@ Show a campaign `get_campaign`
 :   Shows the characters and any fight in progress.
 
 Delete a campaign `delete_campaign`
-:   Deletes a campaign and its characters for good. That can't be undone.
+:   Deletes a campaign and its characters for good. Claude has to give its exact name. That can't
+    be undone.
 
 ## Things and money
 
@@ -101,5 +103,6 @@ a tavern, a town street and a camp.
 
 Overrule the rules `make_ruling`
 :   A last resort, for a rule Glitnir doesn't apply or an event no rule covers, such as a falling
-    chandelier. Claude can deal damage, heal or set a condition. It is marked as a ruling, you are
-    told why. A fight takes five at most, not counting the ones that end a condition.
+    chandelier. In a fight, Claude can deal damage, heal, or start or end a condition. Outside a
+    fight, it can only bring back a dead character, with 1 Hit Point. Each ruling is marked as one
+    and gives its reason. A fight takes five at most, not counting the ones that end a condition.

@@ -14,6 +14,8 @@ campaigns are there in every chat. Rules questions and dice work without one.
 
 ## Connect
 
+A connector gives Claude extra tools. There is nothing to install.
+
 1. Open Claude's [Connectors page](https://claude.ai/customize/connectors). In the app, choose
    **Plugins** in the sidebar, or **Customize** and then **Connectors**.
 2. If Glitnir is in the list, add it, and go on with step 5. If it isn't, choose **Add**, then
@@ -69,10 +71,10 @@ To delete a campaign, ask Claude to delete it by its name. That can't be undone.
   crowded tavern. Glitnir plays the monsters. You choose what your heroes do.
 - **Rulings:** when the rules can't decide something, Claude can, and the reply says so.
 
-It covers the rules in the System Reference Document 5.2, not other published books. Some spells,
-items and class features aren't automated yet. For a spell or an item, Glitnir gives Claude the
+It covers the rules in the System Reference Document 5.2, which follows the 2024 rules, and not
+other published books. Some spells, items and class features aren't automated yet. For a spell or an item, Glitnir gives Claude the
 rules text to apply. A feature it can't run is refused, and Claude can look up its text. See
-[What isn't covered](https://doomring.tapestria.quest/mcp/#what-isnt-covered).
+[What isn't covered](https://github.com/tapestria/doomring/blob/main/packages/glitnir-mcp/README.md#what-isnt-covered).
 
 ## If something goes wrong
 
@@ -87,7 +89,7 @@ rules text to apply. A feature it can't run is refused, and Claude can look up i
 **Claude rolls dice or decides hits by itself.**
 :   Say "Use Glitnir for that roll."
 
-**"Too many calls for this campaign."**
+**"Too many calls for this account."**
 :   Wait a minute and go on.
 
 **A fight closed by itself.**

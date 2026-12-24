@@ -23,6 +23,9 @@
   --brand-on-accent: #ffffff;
   --brand-header-bg: #2a211c;
   --brand-header-text: #f6f1e8;
+  /* Material's own code colours are too pale on this surface. */
+  --md-code-hl-keyword-color: #3a5792;
+  --md-code-hl-string-color: #1a6b36;
 }
 
 [data-md-color-scheme="slate"] {
@@ -92,8 +95,8 @@ body { font-family: var(--brand-font-text); }
 }
 
 /* Room for the copy button beside the first line. */
-.md-typeset .prompt code,
-.md-typeset .address code { padding-right: 3rem; }
+.md-typeset pre > code { padding-right: 3rem; }
+.md-typeset .md-code__button { color: var(--brand-muted); }
 
 .md-typeset dt { margin-top: 1.2em; font-weight: 700; }
 .md-typeset dt code { font-size: 0.75em; font-weight: 400; color: var(--brand-muted); }

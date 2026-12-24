@@ -21,8 +21,9 @@ you can [run your own server](run-your-own.md) on your computer.
 ## Whose rules are these?
 
 The fifth edition rules in the System Reference Document 5.2, which Wizards of the Coast published
-under the Creative Commons Attribution 4.0 license. Other published books aren't included. Glitnir
-is not affiliated with or endorsed by Wizards of the Coast.
+under the Creative Commons Attribution 4.0 license. It follows the 2024 version of the rules, not
+the 2014 one. Other published books aren't included. Glitnir is not affiliated with or endorsed by
+Wizards of the Coast.
 
 ## Can I use homebrew?
 
@@ -32,9 +33,11 @@ aren't supported.
 
 ## What happens to my data?
 
-Glitnir saves your account's id and your campaigns. It never gets your password, name, email or
-your whole conversation. We don't sell the data, show ads or use it to train AI models. The
-[privacy policy](privacy.md) says who else handles it and how to have it deleted.
+Glitnir saves your account's id, your campaigns and a technical log. Its server never gets your
+password, name, email or whole conversation. Clerk, the service that keeps the accounts, has your
+email address and sign-in details. We don't sell the data, show ads or use it to train AI models.
+You can delete a campaign by asking Claude. The [privacy policy](privacy.md) says who else handles
+the data and how to have all of it deleted.
 
 ## Does the AI cheat?
 

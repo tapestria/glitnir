@@ -1,7 +1,7 @@
 ---
 title: Run your own server
 description: >-
-  Run the Glitnir server on your own computer and connect it to Claude Code or Claude Desktop.
+  Run the Glitnir server on your own computer and connect it to Claude Code, Claude Desktop or another app.
 ---
 
 # Run your own server
@@ -25,21 +25,30 @@ In the commands below, replace `/path/to/doomring` with the folder you cloned.
 claude mcp add glitnir -- uv run --directory /path/to/doomring --package glitnir-mcp glitnir-mcp
 ```
 
-**Claude Desktop** (Settings, Developer, Edit Config)
+**Claude Desktop**, and other apps that read the same settings file (Settings, Developer, Edit
+Config)
 
 ```json
 {
   "mcpServers": {
     "glitnir": {
       "command": "uv",
-      "args": ["run", "--directory", "/path/to/doomring", "--package", "glitnir-mcp", "glitnir-mcp"]
+      "args": [
+        "run",
+        "--directory", "/path/to/doomring",
+        "--package", "glitnir-mcp",
+        "glitnir-mcp"
+      ]
     }
   }
 }
 ```
 
-Your own server has no accounts. Each campaign has a code instead. Keep it: it is the only way back
-to the campaign, and anyone who has it can play. Campaigns are saved in `~/.glitnir-mcp`.
+If the app can't find `uv`, give its full path as the command.
 
-The full guide, with search by meaning, HTTP and accounts, is in the
-[server's documentation](https://doomring.tapestria.quest/mcp/).
+Started like this, your server has no accounts. Each campaign has a code instead. Keep it: it is the
+only way back to the campaign, and anyone who has it can play. The two tools that list and delete
+campaigns need accounts, so they are missing. Campaigns are saved in `~/.glitnir-mcp`.
+
+The full guide, with search by meaning, HTTP, accounts and how to delete a campaign, is in the
+[server's README](https://github.com/tapestria/doomring/blob/main/packages/glitnir-mcp/README.md).
