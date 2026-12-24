@@ -90,6 +90,7 @@
   --md-primary-bg-color: var(--brand-text);
   --md-primary-bg-color--light: var(--brand-muted);
   --md-accent-fg-color: var(--brand-link-hover);
+  --md-accent-fg-color--transparent: var(--brand-cloth);
   --md-typeset-a-color: var(--brand-link);
   --md-code-bg-color: var(--brand-cloth);
   --md-code-bg-color--light: var(--brand-cloth);
@@ -110,6 +111,11 @@
 body { font-family: var(--brand-font); }
 .md-grid { max-width: 56rem; }
 :focus-visible { outline: 2px solid var(--brand-link); outline-offset: 2px; }
+/* Inside the button, clear of the name beside it. */
+.md-header__button.md-logo:focus-visible { outline-offset: -5px; }
+/* Focus can be on the option whose icon is hidden, so the ring goes around both. */
+.md-header__option:has(:focus-visible) { outline: 2px solid var(--brand-link); outline-offset: -4px; }
+.md-option.focus-visible + label { outline: none; }
 
 /* The mark, 2 pixels a stitch. */
 .brand-logo {
@@ -138,6 +144,7 @@ body { font-family: var(--brand-font); }
 .md-search__input { font-family: inherit; }
 .md-search__input::placeholder { color: var(--brand-muted); }
 .md-search__form { border-radius: 0; }
+.md-nav--primary .md-nav__title { background-color: var(--brand-cloth); }
 .md-search-result__meta { background: var(--brand-cloth); }
 .md-tabs__link { opacity: 1; color: var(--brand-muted); }
 .md-tabs__link:is(:hover, :focus) { color: var(--brand-text); }
@@ -250,6 +257,11 @@ body { font-family: var(--brand-font); }
   .md-sidebar--primary { display: none; }
 }
 
+/* The search box ends where the text and the large mark end. */
+@media screen and (min-width: 60em) {
+  .md-search { margin-right: 0.6rem; }
+}
+
 @media screen and (min-width: 76.25em) {
   .md-search__form { background: var(--brand-bg); }
   /* In line with the header. */
@@ -260,6 +272,8 @@ body { font-family: var(--brand-font); }
 @media screen and (max-width: 76.234375em) {
   .md-header__button.md-logo { display: block; margin-right: 0; }
   .md-header__button[for="__drawer"] { order: -1; }
+  /* No tabs here: the header touches the front page's linen, so no line between them. */
+  body:has(.hero) .md-header { box-shadow: none; }
 }
 
 @media screen and (max-width: 30em) {

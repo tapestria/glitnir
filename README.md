@@ -35,6 +35,8 @@ mkdocs serve
 ```
 
 All colours, fonts and the logo are set in `docs/assets/brand.css`.
+The site's own pages don't use `icon.png` and `icon-512.png` there: they keep the icon's old addresses
+working for other sites.
 
 ## Licence and attribution
 
