@@ -57,7 +57,7 @@ Start a solo fifth edition adventure for me. I'm a level 1 dwarf cleric, and you
 Once you have a campaign, try a fight:
 
 ``` { .text .prompt }
-Add a level 5 elf wizard who knows Fireball to my campaign. On a forest road, three wolves come at the party from a distance. The wizard casts Fireball first.
+Add a level 5 elf wizard who knows Fireball to my campaign. Then three wolves charge the party across an open field, from 60 feet away. The wizard answers with Fireball.
 ```
 
 Ask about a rule:
