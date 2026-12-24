@@ -1,49 +1,80 @@
 /*
- * The one place for the site's colours, fonts and logo. A new visual identity
- * replaces the values in this file and the images it names. The browser tab icon
- * (theme.favicon in mkdocs.yml) and the sharing image (overrides/main.html) are
- * set outside, because HTML can't read CSS variables.
+ * The one place for the site's colours, fonts and logo: a stitched cloth of
+ * linen, walnut and one dye, weld gold.
+ *
+ * One stitch is always a whole number of screen pixels. The mark is 16 stitches
+ * wide, so show it at 16, 32, 48, 64 pixels and so on, in px and never in rem.
+ *
+ * The browser tab icon (theme.favicon in mkdocs.yml), the other icons and the
+ * sharing image (overrides/main.html) are set outside, because HTML can't read
+ * CSS variables.
  */
 
+@font-face {
+  font-family: "Lora";
+  font-weight: 400;
+  font-display: swap;
+  src: url("fonts/lora-400.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Lora";
+  font-weight: 700;
+  font-display: swap;
+  src: url("fonts/lora-700.woff2") format("woff2");
+}
+
 :root {
-  --brand-logo: url("icon.png");
-  --brand-font-text: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  --brand-font-heading: Georgia, "Iowan Old Style", "Times New Roman", serif;
+  --brand-logo: url("glitnir.svg");
+  --brand-dye: #dba63a;
+  --brand-font: "Lora", Georgia, serif;
   --brand-font-code: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
 }
 
 [data-md-color-scheme="default"] {
-  --brand-bg: #fcfbf8;
-  --brand-surface: #f2eee6;
-  --brand-text: #22201d;
-  --brand-muted: #5f5a52;
-  --brand-line: #ddd6c9;
-  --brand-accent: #8c3a0f;
-  --brand-accent-hover: #b4500f;
-  --brand-on-accent: #ffffff;
-  --brand-header-bg: #2a211c;
-  --brand-header-text: #f6f1e8;
-  /* Material's own code colours are too pale on this surface. */
-  --md-code-hl-keyword-color: #3a5792;
-  --md-code-hl-string-color: #1a6b36;
+  --brand-bg: #f7f0e3;
+  --brand-cloth: #f0e6d3;
+  --brand-text: #1e1512;
+  --brand-muted: #57483b;
+  --brand-line: #dccfb9;
+  --brand-link: #8e2b24;
+  --brand-link-hover: #1e1512;
+  --brand-button: #8e2b24;
+  --brand-button-hover: #1e1512;
+  --brand-on-button: #f7f0e3;
+  /* Material's own code colours are too pale on linen. */
+  --md-code-hl-color: #832620;
+  --md-code-hl-keyword-color: #264c66;
+  --md-code-hl-string-color: #225030;
+  --md-code-hl-name-color: #1e1512;
+  --md-code-hl-number-color: #832620;
+  --md-code-hl-constant-color: #832620;
+  --md-code-hl-function-color: #264c66;
 }
 
 [data-md-color-scheme="slate"] {
-  --brand-bg: #17161a;
-  --brand-surface: #222027;
-  --brand-text: #e8e4dc;
-  --brand-muted: #aba59a;
-  --brand-line: #3a3640;
-  --brand-accent: #eba46a;
-  --brand-accent-hover: #ffc08a;
-  --brand-on-accent: #1c120a;
-  --brand-header-bg: #100e11;
-  --brand-header-text: #f0ebe2;
+  --brand-bg: #17100e;
+  --brand-cloth: #241a16;
+  --brand-text: #f0e6d3;
+  --brand-muted: #b7a78f;
+  --brand-line: #3a2c27;
+  --brand-link: #dba63a;
+  --brand-link-hover: #f0e6d3;
+  --brand-button: #dba63a;
+  --brand-button-hover: #f0e6d3;
+  --brand-on-button: #1e1512;
+  --md-code-hl-color: #dba63a;
+  --md-code-hl-keyword-color: #9db8d6;
+  --md-code-hl-string-color: #a9c38a;
+  --md-code-hl-name-color: #f0e6d3;
+  --md-code-hl-number-color: #dba63a;
+  --md-code-hl-constant-color: #dba63a;
+  --md-code-hl-function-color: #9db8d6;
 }
 
 /* Material's variables, fed from the ones above. */
 :root {
-  --md-text-font-family: var(--brand-font-text);
+  --md-text-font-family: var(--brand-font);
   --md-code-font-family: var(--brand-font-code);
 }
 
@@ -51,83 +82,184 @@
   --md-default-bg-color: var(--brand-bg);
   --md-default-fg-color: var(--brand-text);
   --md-default-fg-color--light: var(--brand-muted);
+  --md-default-fg-color--lighter: var(--brand-muted);
+  --md-default-fg-color--lightest: var(--brand-line);
   --md-typeset-color: var(--brand-text);
-  --md-primary-fg-color: var(--brand-header-bg);
-  --md-primary-bg-color: var(--brand-header-text);
-  --md-accent-fg-color: var(--brand-accent-hover);
-  --md-typeset-a-color: var(--brand-accent);
-  --md-code-bg-color: var(--brand-surface);
+  --md-typeset-table-color: var(--brand-line);
+  --md-primary-fg-color: var(--brand-cloth);
+  --md-primary-bg-color: var(--brand-text);
+  --md-primary-bg-color--light: var(--brand-muted);
+  --md-accent-fg-color: var(--brand-link-hover);
+  --md-typeset-a-color: var(--brand-link);
+  --md-code-bg-color: var(--brand-cloth);
+  --md-code-bg-color--light: var(--brand-cloth);
+  --md-code-bg-color--lighter: var(--brand-cloth);
   --md-code-fg-color: var(--brand-text);
-  --md-footer-bg-color: var(--brand-surface);
-  --md-footer-bg-color--dark: var(--brand-surface);
+  --md-code-hl-comment-color: var(--brand-muted);
+  --md-code-hl-operator-color: var(--brand-muted);
+  --md-code-hl-punctuation-color: var(--brand-muted);
+  --md-code-hl-generic-color: var(--brand-muted);
+  --md-code-hl-variable-color: var(--brand-text);
+  --md-footer-bg-color: var(--brand-cloth);
+  --md-footer-bg-color--dark: var(--brand-cloth);
   --md-footer-fg-color: var(--brand-text);
   --md-footer-fg-color--light: var(--brand-muted);
   --md-footer-fg-color--lighter: var(--brand-muted);
 }
 
-body { font-family: var(--brand-font-text); }
+body { font-family: var(--brand-font); }
+.md-grid { max-width: 56rem; }
+:focus-visible { outline: 2px solid var(--brand-link); outline-offset: 2px; }
 
+/* The mark, 2 pixels a stitch. */
 .brand-logo {
   display: block;
-  width: 1.5rem;
-  height: 1.5rem;
-  background: var(--brand-logo) center / contain no-repeat;
+  width: 32px;
+  height: 32px;
+  background: var(--brand-logo) 0 0 / 100% 100% no-repeat;
 }
 
+/* The hem: a row of dyed thread, then a fringe that hangs like the one on the mark. */
+.md-typeset .hero::after,
+.md-main:not(:has(.hero))::before {
+  content: "";
+  display: block;
+  height: calc(3 * var(--stitch));
+  background:
+    linear-gradient(var(--brand-dye), var(--brand-dye)) 0 0 / 100% var(--stitch) no-repeat,
+    repeating-linear-gradient(90deg, transparent 0 var(--stitch), var(--brand-dye) var(--stitch) calc(3 * var(--stitch)));
+}
+.md-main:not(:has(.hero))::before { --stitch: 4px; }
+
+/* Header and tabs, one piece of linen. */
+.md-header, .md-tabs { box-shadow: none; }
+.md-header--shadow { box-shadow: inset 0 -1px 0 var(--brand-line); }
+.md-header .md-header__title { margin-left: 0; font-weight: 700; }
+.md-search__input { font-family: inherit; }
+.md-search__input::placeholder { color: var(--brand-muted); }
+.md-search__form { border-radius: 0; }
+.md-search-result__meta { background: var(--brand-cloth); }
+.md-tabs__link { opacity: 1; color: var(--brand-muted); }
+.md-tabs__link:is(:hover, :focus) { color: var(--brand-text); }
+.md-tabs__item--active .md-tabs__link {
+  color: var(--brand-text);
+  text-decoration: underline var(--brand-dye) 4px;
+  text-underline-offset: 6px;
+}
+
+/* Text */
 .md-typeset h1,
 .md-typeset h2,
 .md-typeset h3 {
   text-wrap: balance;
-  font-family: var(--brand-font-heading);
   font-weight: 700;
   color: var(--brand-text);
   letter-spacing: 0;
 }
-
 .md-typeset h2 { margin-top: 2em; }
 .md-typeset a { text-decoration: underline; text-underline-offset: 0.15em; }
-.md-grid { max-width: 56rem; }
-
-/* Code wraps instead of scrolling sideways. */
-.md-typeset pre > code {
-  white-space: pre-wrap;
-  overflow-wrap: anywhere;
-}
-
-/* Room for the copy button beside the first line. */
-.md-typeset pre > code { padding-right: 3rem; }
-.md-typeset .md-code__button { color: var(--brand-muted); }
-
 .md-typeset dt { margin-top: 1.2em; font-weight: 700; }
 .md-typeset dt code { font-size: 0.75em; font-weight: 400; color: var(--brand-muted); }
 
-.md-typeset .hero { text-align: center; padding: 0.5rem 0 0.5rem; }
-.md-typeset .hero .brand-logo { width: 5rem; height: 5rem; margin: 0 auto 0.6rem; }
-.md-typeset .hero h1 { margin: 0 0 0.6rem; font-size: 1.8em; line-height: 1.2; }
-.md-typeset .hero .lead { max-width: 34rem; margin: 0 auto 1.2rem; font-size: 1.1em; }
+/* Code wraps instead of scrolling sideways, with room for the copy button. */
+.md-typeset code, .md-typeset pre > code { border-radius: 0; }
+.md-typeset pre > code {
+  padding-right: 3rem;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.md-typeset .md-code__button { color: var(--brand-muted); }
+
+.md-typeset table:not([class]) { border-color: var(--brand-line); border-radius: 0; font-size: inherit; }
+.md-typeset table:not([class]) th { background: var(--brand-cloth); }
+
+/* Two classes, to weigh more than the colours Material gives each kind of note. */
+.md-typeset :is(.admonition.admonition, details[class]) {
+  border: 0;
+  border-left: 4px solid var(--brand-dye);
+  border-radius: 0;
+  background: var(--brand-cloth);
+  box-shadow: none;
+  color: var(--brand-text);
+  font-size: inherit;
+}
+.md-typeset [class] > :is(.admonition-title, summary) { background: none; }
+.md-typeset [class] > :is(.admonition-title, summary)::before { background: var(--brand-text); }
+.md-typeset [class] > summary::after { color: var(--brand-text); }
 
 .md-typeset .button {
   display: inline-block;
-  margin: 0.25rem;
-  padding: 0.5rem 1.2rem;
-  border: 1px solid var(--brand-accent);
-  border-radius: 0.3rem;
-  font-weight: 600;
+  margin: 0 0.4rem 0.5rem 0;
+  padding: 0.45rem 1.1rem;
+  border: 2px solid var(--brand-button);
+  font-weight: 700;
   text-decoration: none;
 }
-.md-typeset .button.primary { background: var(--brand-accent); color: var(--brand-on-accent); }
-.md-typeset .button:hover { border-color: var(--brand-accent-hover); }
-.md-typeset .button.primary:hover { background: var(--brand-accent-hover); color: var(--brand-on-accent); }
+.md-typeset .button.primary { background: var(--brand-button); color: var(--brand-on-button); }
+.md-typeset .button:hover { border-color: var(--brand-button-hover); }
+.md-typeset .button.primary:hover { background: var(--brand-button-hover); }
+
+/* The front page: the header's linen runs on over the full width, down to a wide hem. */
+.md-main__inner:has(.hero) { max-width: none; margin-top: 0; }
+.md-content:has(.hero) { container-type: inline-size; }
+.md-content__inner:has(.hero) {
+  --edge: max(0.8rem, (100cqi - 56rem) / 2 + 0.8rem);
+  --edge-right: max(var(--edge), 100cqi - var(--edge) - 42rem);
+  margin: 0;
+  padding: 0 var(--edge-right) 1.5rem var(--edge);
+}
+.md-content__inner:has(.hero)::before { display: none; }
+.md-typeset .hero {
+  --stitch: 8px;
+  margin: 0 calc(-1 * var(--edge-right)) 1rem calc(-1 * var(--edge));
+  padding: 0.8rem var(--edge) 0;
+  background: linear-gradient(var(--brand-cloth), var(--brand-cloth)) 0 0 / 100% calc(100% - 2 * var(--stitch)) no-repeat;
+}
+.md-typeset .hero::after { margin: 1.2rem calc(-1 * var(--edge)) 0; }
+.md-typeset .hero .brand-logo {
+  width: calc(16 * var(--stitch));
+  height: calc(16 * var(--stitch));
+}
+.md-typeset .hero h1 { margin: 0 0 0.6rem; font-size: 1.9em; line-height: 1.2; }
+.md-typeset .hero > p { margin: 0 0 0.7rem; }
+.md-typeset .hero > p:first-child { margin-bottom: 1rem; }
+.md-typeset .hero .lead { max-width: 30rem; font-size: 1.1em; }
+
+@media screen and (min-width: 48em) {
+  .md-typeset .hero {
+    --stitch: 16px;
+    display: grid;
+    grid-template: 1fr auto auto auto 1fr auto / 1fr auto;
+    column-gap: 2rem;
+    padding-top: 1.6rem;
+  }
+  .md-typeset .hero > * { grid-column: 1; }
+  .md-typeset .hero > p:first-child { grid-area: 1 / 2 / 6 / 3; margin: 0; }
+  .md-typeset .hero h1 { grid-row: 2; font-size: 2.6em; line-height: 1.15; }
+  .md-typeset .hero .lead { grid-row: 3; }
+  .md-typeset .hero > p:last-child { grid-row: 4; margin-bottom: 0; }
+  .md-typeset .hero::after { grid-area: 6 / 1 / 7 / 3; margin-top: 1.6rem; }
+}
 
 .md-footer { border-top: 1px solid var(--brand-line); }
-.md-footer-meta { background: var(--brand-surface); }
 .brand-footer { color: var(--brand-muted); }
 .brand-footer p { margin: 0.3rem 0; }
-.md-footer-meta .brand-footer a { color: var(--brand-accent); text-decoration: underline; }
 
 /* The tabs already list the pages, so wide screens need no second list beside the text. */
 @media screen and (min-width: 76.25em) {
   .md-sidebar--primary { display: none; }
+}
+
+@media screen and (min-width: 76.25em) {
+  .md-search__form { background: var(--brand-bg); }
+  /* In line with the header. */
+  .md-content:not(:has(.hero)) { margin-left: -0.4rem; }
+}
+
+/* Below that width Material hides the mark. Keep it, beside the name. */
+@media screen and (max-width: 76.234375em) {
+  .md-header__button.md-logo { display: block; margin-right: 0; }
+  .md-header__button[for="__drawer"] { order: -1; }
 }
 
 @media screen and (max-width: 30em) {

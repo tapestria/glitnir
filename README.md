@@ -34,11 +34,12 @@ pip install -r requirements.txt
 mkdocs serve
 ```
 
-All colours, fonts and the logo are variables in `docs/assets/brand.css`.
+All colours, fonts and the logo are set in `docs/assets/brand.css`.
 
 ## Licence and attribution
 
-The code and text are under the [MIT License](LICENSE).
+The code and text are under the [MIT License](LICENSE). The Lora font in `docs/assets/fonts` is under
+the [SIL Open Font License](docs/assets/fonts/lora-OFL.txt).
 
 This work includes material from the System Reference Document 5.2 ("SRD 5.2") by Wizards of the
 Coast LLC, available at <https://www.dndbeyond.com/srd>. The SRD 5.2 is licensed under the

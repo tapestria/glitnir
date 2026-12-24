@@ -11,7 +11,7 @@ theme:
   custom_dir: overrides
   language: en
   font: false
-  favicon: assets/icon.png
+  favicon: assets/icon-48.png
   features:
     - navigation.tabs
     - navigation.tracking
