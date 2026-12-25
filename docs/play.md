@@ -117,6 +117,21 @@ Brom should be a human, not a dwarf. Keep everything else.
 Belongings, money and wounds stay. A choice that no longer fits is taken off, and the reply names
 it. To gain a level, just say so.
 
+## Watch the fight on a map
+
+When a fight starts, Claude has a link to a page that shows it: the map in color, who stands where,
+and how everyone is doing. It follows the fight by itself, on a phone too. A foe that no hero can
+see isn't on it. Ask for the link at any time:
+
+``` { .text .prompt }
+Give me the link to the map of this fight.
+```
+
+The page is private. Sign in there with the account that you chose when you connected Glitnir. To let your friends watch on
+their own phones, press **Let anyone with the link watch** on the page and send them the link. They
+need no account and can't change anything. You can make it private again at any time. One link serves
+all fights of a campaign, and it ends when you delete the campaign.
+
 ## Bring in an NPC
 
 Claude can save the people you meet, and Glitnir remembers them. In a fight, Glitnir plays them on

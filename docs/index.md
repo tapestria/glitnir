@@ -97,6 +97,8 @@ what Brom does next.
   ship's deck, a desert bazaar or a market under the earth. Glitnir plays the monsters, who go for
   whoever they can reach, and your allies. You choose what your heroes do, and the fight stops to ask
   you when a Reaction such as Shield, Counterspell or Uncanny Dodge could help.
+- **A live map:** a page that shows who stands where. It is private until you share its link with
+  your friends.
 - **Your own items and monsters:** what Claude makes for you stays on your account, ready for
   your next campaign.
 - **Campaigns:** say "Continue my campaign" in another chat and go on, even in the middle of a

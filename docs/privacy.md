@@ -20,8 +20,9 @@ needs, never your whole conversation. We save:
 
 - **Your account's id**, with each campaign you begin.
 - **Your campaign:** its name and code, the characters and NPCs with their equipment, Hit Points and
-  spells still active, the NPCs' descriptions and secrets, any fight in progress, and the items,
-  monsters, house rules and rulings your assistant makes, with the short texts it writes for them.
+  spells still active, the NPCs' descriptions and secrets, any fight in progress, the code of
+  the page that shows its fights and whether you share it, and the items, monsters, house rules and
+  rulings your assistant makes, with the short texts it writes for them.
   Also its story plan: the premise and the truth behind it, the acts, the scenes with their secrets,
   what ties the characters to it and what happened so far. And when the campaign was created and last changed.
 - **Items and monsters you made**, with your account, apart from any one campaign.
@@ -39,11 +40,26 @@ To run your game, keep it safe and fix problems. We read the list of rulings and
 can include characters' names, to find rules the server gets wrong. We don't sell your data, show
 ads, build a profile of you, or use your data to train AI models. Searches run on our own server.
 
+## The page that shows a fight
+
+Each campaign that fights gets a page at mcp.tapestria.quest that shows the fight going on: the
+campaign's name, the map, the names, places, health and conditions of the heroes and their allies,
+and the foes that a hero can see. It never shows secrets, descriptions or your account. Search
+engines are told not to list it.
+
+Only you can open it, signed in with your account, until you choose on the page to let anyone with
+the link watch. Then anyone who has the link can see it without an account, until you make it
+private again. It ends when you delete the campaign.
+
+Signing in sets a cookie that keeps you signed in on that page for 30 days, or until you sign out.
+We save a fingerprint of it with your account's id. Another cookie, for the sign-in itself, lasts 10 minutes.
+There are no other cookies, and none that follow you.
+
 ## Who else handles it
 
 - **Clerk** keeps the accounts and signs you in. It has your email address and sign-in details.
 - **DigitalOcean** hosts the server and its backups, in the United States.
-- **Cloudflare** carries the traffic between your AI app and the server. Everything sent passes
+- **Cloudflare** carries the traffic between your AI app, or a browser that shows a fight, and the server. Everything sent passes
   through it, and it handles technical data such as IP addresses to do so.
 - **Our email provider** keeps the messages you send us.
 - **Your AI app**, such as Claude, handles your conversation under its own privacy policy.
