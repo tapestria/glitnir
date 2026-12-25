@@ -2,7 +2,7 @@
 
 {% block htmltitle %}
   {% if page.is_homepage %}
-    <title>Glitnir: 5e Game Master Tools</title>
+    <title>Glitnir: RPG Tools</title>
   {% else %}
     {{ super() }}
   {% endif %}
@@ -14,9 +14,9 @@
   <link rel="preload" as="font" type="font/woff2" crossorigin href="{{ 'assets/fonts/lora-400.woff2' | url }}">
   <link rel="preload" as="font" type="font/woff2" crossorigin href="{{ 'assets/fonts/lora-700.woff2' | url }}">
   {% if page %}
-  {% set title = "Glitnir: 5e Game Master Tools" if page.is_homepage else page.title ~ " - Glitnir" %}
+  {% set title = "Glitnir: RPG Tools" if page.is_homepage else page.title ~ " - Glitnir" %}
   {% set description = page.meta.description or config.site_description %}
-  {% set image_alt = "A gold cloth with a fringe and a great hall in dark stitches. It says: Glitnir, 5e Game Master Tools for AI chat apps, by Tapestria." %}
+  {% set image_alt = "A gold cloth with a fringe and a great hall in dark stitches. It says: Glitnir, RPG Tools for AI chat apps, by Tapestria." %}
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Glitnir">
   <meta property="og:title" content="{{ title }}">

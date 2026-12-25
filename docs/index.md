@@ -1,5 +1,5 @@
 ---
-title: "Glitnir: 5e Game Master Tools"
+title: "Glitnir: RPG Tools"
 description: >-
   Play fifth edition (5e) with Claude as your Game Master. Glitnir rolls the dice,
   runs the fights and remembers your characters. Free to use.
@@ -12,7 +12,7 @@ hide:
 
 <span class="brand-logo" aria-hidden="true"></span>
 
-# Glitnir: 5e Game Master Tools
+# Glitnir: RPG Tools
 
 Play fifth edition (5e) with Claude as your Game Master. Glitnir rolls the dice, runs the
 fights and remembers your characters.
