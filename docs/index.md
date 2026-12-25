@@ -90,8 +90,8 @@ what Brom does next.
 - **NPCs:** the guard, the merchant, the companion and the villain, with their wounds, belongings
   and secrets. They can fight against you or at your side, and even join the party.
 - **Belongings:** gold, equipment and magic items, including new ones that Claude invents.
-- **Fights** against more than 300 monsters, on nine maps, from an open field to a cave or a
-  crowded tavern. Glitnir plays the monsters, who go for whoever they can reach, and your allies.
+- **Fights** against more than 300 monsters, on 21 maps, from an open field to a ship's deck or the
+  rooftops of a town. Glitnir plays the monsters, who go for whoever they can reach, and your allies.
   You choose what your heroes do, and the fight stops to ask you when Shield or Counterspell could
   answer a foe.
 - **Your own items and monsters:** what Claude makes for you stays on your account, ready for
@@ -110,7 +110,7 @@ what Brom does next.
   character's only attack. Move and use your Bonus Action first.
 - Readied actions aren't played, and neither are most Reactions besides Shield, Counterspell and
   Opportunity Attacks.
-- Claude can't draw its own maps. Height, light and doors that open or close aren't part of them.
+- Claude can't draw its own maps. Light and doors that open or close aren't part of the ready ones.
 - Experience points, homebrew spells and homebrew classes aren't kept.
 - Only Claude's own apps can sign in.
 

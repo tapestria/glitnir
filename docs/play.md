@@ -110,8 +110,9 @@ you made stay on your account.
   features.
 - **NPCs:** a stat block, an attitude, a description, secrets, wounds, belongings and money.
 - **Belongings:** gold, equipment and magic items, including new ones that Claude invents.
-- **Fights** against more than 300 monsters, on nine maps, from an open field to a cave or a
-  crowded tavern. Glitnir plays the monsters and your allies. You choose what your heroes do.
+- **Fights** against more than 300 monsters, on 21 maps, from an open field or a tavern to a ship's
+  deck, a gorge with a bridge or the rooftops of a town. On nine of them the ground has different
+  heights. Glitnir plays the monsters and your allies. You choose what your heroes do.
   Monsters go for whoever they can reach, so a hero who holds a door takes the blows.
 - **Reactions:** when Shield or Counterspell could answer a foe, the fight stops and asks you.
   Opportunity Attacks happen by themselves. Readied actions and most other Reactions aren't played.
