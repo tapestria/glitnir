@@ -17,10 +17,23 @@ campaigns are there in every chat. Rules questions and dice work without one.
 
 A connector gives Claude extra tools. There is nothing to install.
 
+[Add to Claude](https://claude.ai/plugins/id/plugin_01D8Yafyrtrq96c4gSrXHQMQ){ .button .primary }
+
+1. Open Glitnir's page in Claude with the button, and add it.
+2. In a new chat, press **+**, choose **Connectors** or **Plugins**, and turn Glitnir on. Then ask
+   for a game. Claude asks you to sign in when the first campaign begins.
+
+On a Team or Enterprise plan, an owner of the organization has to add it first.
+
+For now, only Claude's own apps can sign in to Glitnir. Support for other apps is planned.
+
+### Add it by hand
+
+If the page doesn't open:
+
 1. Open Claude's [Connectors page](https://claude.ai/customize/connectors). In the app, choose
    **Plugins** in the sidebar, or **Customize** and then **Connectors**.
-2. If Glitnir is in the list, add it, and go on with step 5. If it isn't, choose **Add**, then
-   **Add custom connector**, and paste this address:
+2. Choose **Add**, then **Add custom connector**, and paste this address:
 
     ``` { .text .address }
     https://mcp.tapestria.quest/mcp
@@ -28,14 +41,9 @@ A connector gives Claude extra tools. There is nothing to install.
 
 3. Under **Sign-in method**, choose **OAuth**, with **Claude's OAuth client (CIMD)**.
 4. Under **Other options**, open the menu with the three dots and turn on **Sign in when needed**.
-   Then choose **Add**.
-5. In a new chat, press **+**, choose **Connectors** or **Plugins**, and turn Glitnir on. Then ask
-   for a game. Claude asks you to sign in when the first campaign begins.
+   Then choose **Add**, and turn Glitnir on in a new chat as above.
 
-A free Claude account can have one custom connector. On a Team or Enterprise plan, an owner of the
-organization has to add it first.
-
-For now, only Claude's own apps can sign in to Glitnir. Support for other apps is planned.
+A free Claude account can have one connector added by hand.
 
 ## Start a game
 

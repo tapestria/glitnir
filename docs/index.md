@@ -18,7 +18,7 @@ Play fifth edition (5e) with Claude as your Game Master. Glitnir rolls the dice,
 fights and remembers your characters.
 { .lead }
 
-[Connect it](#connect-in-three-steps){ .button .primary }
+[Add to Claude](https://claude.ai/plugins/id/plugin_01D8Yafyrtrq96c4gSrXHQMQ){ .button .primary }
 [See the tools](tools.md){ .button }
 
 </div>
@@ -28,23 +28,14 @@ fights and remembers your characters.
 A connector gives Claude extra tools. Glitnir is one connector (an MCP server), and there is
 nothing to install.
 
-1. Open Claude's [Connectors page](https://claude.ai/customize/connectors). If Glitnir is in the
-   list, add it and go to step 3. If it isn't, choose **Add**, then **Add custom connector**, and
-   paste this address:
-
-    ``` { .text .address }
-    https://mcp.tapestria.quest/mcp
-    ```
-
-2. Under **Sign-in method**, choose **OAuth**, with **Claude's OAuth client (CIMD)**. Under
-   **Other options**, open the three dots menu and turn on **Sign in when needed**. Choose **Add**.
+1. Open [Glitnir's page in Claude](https://claude.ai/plugins/id/plugin_01D8Yafyrtrq96c4gSrXHQMQ).
+2. Add it. If the page doesn't open, [add it by hand](play.md#add-it-by-hand).
 3. In a new chat, press **+**, choose **Connectors** or **Plugins**, and turn Glitnir on. Ask for
    a game.
 
 Claude asks you to sign in with a free [Tapestria](https://tapestria.quest) account when your
 first campaign begins. Rules questions and dice need no account. The
-[privacy policy](privacy.md) says what is saved. A free Claude account can have one custom
-connector. More detail is on the [Play page](play.md).
+[privacy policy](privacy.md) says what is saved. More detail is on the [Play page](play.md).
 
 ## Three prompts to copy
 

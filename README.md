@@ -9,7 +9,8 @@ developer.
 
 ## Connect
 
-Add this address to Claude as a custom connector:
+Open [Glitnir's page in Claude](https://claude.ai/plugins/id/plugin_01D8Yafyrtrq96c4gSrXHQMQ), and add it. Or add this address
+as a custom connector:
 
 ```text
 https://mcp.tapestria.quest/mcp

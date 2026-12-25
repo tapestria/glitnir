@@ -9,7 +9,7 @@ description: >-
 
 ## What does it cost?
 
-Glitnir is free to use. You need a Claude account, and a free one can have one custom connector.
+Glitnir is free to use. You need a Claude account.
 Rules questions and dice need no other account. To save a campaign you sign in with a free
 [Tapestria](https://tapestria.quest) account.
 
