@@ -1,7 +1,7 @@
 # Glitnir: 5e Game Master Tools
 
 Glitnir is one MCP connector for AI chat apps. It gives a fifth edition (5e) Game Master its tools:
-rules lookup, dice, characters, campaigns, items, monsters and fights. Claude tells the story.
+rules lookup, dice, characters, campaigns, items, monsters, NPCs and fights. Claude tells the story.
 Glitnir rolls the dice, does the arithmetic, runs the fights and remembers the characters.
 
 It is free to use, and made by [Tapestria](https://tapestria.quest), a persistent AI RPG by a solo

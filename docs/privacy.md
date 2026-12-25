@@ -19,9 +19,10 @@ your password, name or email: it gets only the account's id. Your AI app sends u
 needs, never your whole conversation. We save:
 
 - **Your account's id**, with each campaign you begin.
-- **Your campaign:** its name and code, the characters, their equipment and Hit Points, any fight in
-  progress, and the items, monsters, house rules and rulings your assistant makes, with the short
-  texts it writes for them. Also when the campaign was created and last changed.
+- **Your campaign:** its name and code, the characters and NPCs with their equipment and Hit Points,
+  the NPCs' descriptions and secrets, any fight in progress, and the items, monsters, house rules
+  and rulings your assistant makes, with the short texts it writes for them. Also when the campaign
+  was created and last changed.
 - **Items and monsters you made**, with your account, apart from any one campaign.
 - **A technical log:** for each call, the time, the tool, whether it worked, how long it took and
   part of a fingerprint of the campaign's code. It never has your account, the code, your characters
@@ -61,9 +62,9 @@ We share it with no one else, unless the law requires it.
 ## Your choices
 
 You can delete any campaign yourself: ask your assistant to delete it by its name. You can also ask
-it to remove an item or monster you made. A campaign that already uses one keeps its own copy, until
-you remove it there or delete that campaign. For a copy of your campaigns, items and monsters, or to
-have all of them or your account deleted, write to
+it to remove an NPC, or an item or monster you made. A campaign that already uses one of your items
+or monsters keeps its own copy, until you remove it there or delete that campaign. For a copy of
+your campaigns, items and monsters, or to have all of them or your account deleted, write to
 [support@tapestria.quest](mailto:support@tapestria.quest) from the email address of your account,
 which is how we know that they are yours. We aim to reply within 30 days.
 
@@ -72,4 +73,4 @@ which is how we know that they are yours. We aim to reply within 30 days.
 For privacy, support and security reports:
 [support@tapestria.quest](mailto:support@tapestria.quest)
 
-Last updated: 24 December 2026
+Last updated: 25 December 2026

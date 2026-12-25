@@ -1,7 +1,8 @@
 ---
 title: Play with Claude
 description: >-
-  How to connect Glitnir to Claude, start a 5e campaign, go on in another chat and delete it.
+  How to connect Glitnir to Claude, start a 5e campaign, make a character, go on in another chat
+  and delete a campaign.
 ---
 
 # Play with Claude
@@ -52,6 +53,39 @@ Add a level 5 elf wizard who knows Fireball to my campaign. Then three wolves ch
 What does Fireball do in the fifth edition rules if I cast it with a level 5 slot? Roll its damage.
 ```
 
+## Make a character
+
+Tell Claude who you want to play, and let it pick the rest. Or decide everything yourself:
+
+``` { .text .prompt }
+Help me make a new character for my campaign. Ask me one question at a time.
+```
+
+Glitnir gives Claude the next question and its options: the class, the background, the species, the
+ability scores, and then equipment, skills and spells. As soon as the basics and a name are there,
+the character is saved and can play. The other questions can wait.
+
+Something is wrong, or you changed your mind? Say only what should change:
+
+``` { .text .prompt }
+Brom should be a human, not a dwarf. Keep everything else.
+```
+
+Belongings, money and wounds stay. A choice that no longer fits is taken off, and the reply names
+it. To gain a level, just say so.
+
+## Bring in an NPC
+
+Claude can save the people you meet, and Glitnir remembers them. In a fight, Glitnir plays them on
+either side:
+
+``` { .text .prompt }
+Vero the gate guard likes us. Save her as an NPC. Then two goblins attack, and she fights at our side.
+```
+
+When an NPC should travel with you as a hero that you play, ask Claude to let them join the party.
+They get a class, and keep their wounds, belongings and money.
+
 ## Continue in another chat
 
 Say "Continue my campaign". Claude finds it on your account, even in the middle of a fight. Only
@@ -66,9 +100,11 @@ you made stay on your account.
 
 - **Characters** from level 1 to 20: Hit Points, Armor Class, skills, spells, spell slots and
   features.
+- **NPCs:** a stat block, an attitude, a description, secrets, wounds, belongings and money.
 - **Belongings:** gold, equipment and magic items, including new ones that Claude invents.
 - **Fights** against more than 300 monsters, on nine maps, from an open field to a cave or a
-  crowded tavern. Glitnir plays the monsters. You choose what your heroes do.
+  crowded tavern. Glitnir plays the monsters and your allies. You choose what your heroes do.
+  Monsters go for whoever they can reach, so a hero who holds a door takes the blows.
 - **Reactions:** when Shield or Counterspell could answer a foe, the fight stops and asks you.
   Opportunity Attacks happen by themselves. Readied actions and most other Reactions aren't played.
 - **Your own items and monsters:** they stay on your account, so every campaign of yours can use
@@ -76,9 +112,14 @@ you made stay on your account.
 - **Rulings:** when the rules can't decide something, Claude can, and the reply says so.
 
 It covers the rules in the System Reference Document 5.2, which follows the 2024 rules, and not
-other published books. Some spells, items and class features aren't automated yet. For most of the
-spells and items, Glitnir gives Claude the rules text to apply. What it can't run at all is refused,
-nothing is spent, and Claude can look up the text. See
+other published books.
+
+In a fight, the action comes last: casting a spell with it ends the turn, and so does a character's
+only attack. Move and use your Bonus Action first.
+
+Some spells, items and class features aren't automated yet. For most of the spells and items, Glitnir
+gives Claude the rules text to apply. What it can't run at all is refused, nothing is spent, and
+Claude can look up the text. See
 [What isn't covered](https://github.com/tapestria/doomring/blob/main/packages/glitnir-mcp/README.md#what-isnt-covered).
 
 ## If something goes wrong

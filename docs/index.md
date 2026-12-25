@@ -73,19 +73,19 @@ goblin." Claude calls Glitnir, and Glitnir answers like this:
 
 ``` { .text .reply }
 Brom casts Sacred Flame.
-Goblin Minion 1 rolls a dex save: 7 vs DC 12 (Sacred Flame), fails.
-Goblin Minion 1 takes 3 radiant damage.
--- Round 2 --
-Goblin Minion 1's turn begins.
-Goblin Minion 1 attacks Brom: rolls 23, hits.
-Brom takes 6 piercing damage.
+Goblin Minion 1 rolls a dex save: 9 vs DC 13 (Sacred Flame), fails.
+Goblin Minion 1 takes 4 radiant damage.
 Goblin Minion 2's turn begins.
-Goblin Minion 2 attacks Brom: rolls 13, misses.
+Goblin Minion 2 attacks Brom: rolls 16, hits.
+Brom takes 4 piercing damage.
+Goblin Minion 1's turn begins.
+Goblin Minion 1 attacks Brom: rolls 8, misses.
+-- Round 2 --
 Round 2, Brom's turn: has action, bonus action, 30 ft of movement, reaction left.
 On the map (column,row; one cell is 5 ft):
-- Goblin Minion 1: hurt, at 9,5, 20 ft away
-- Goblin Minion 2: unhurt, at 9,6, 20 ft away
-- Brom: 4/10 HP, at 5,7
+- Brom: 7/11 HP, at 5,7
+- Goblin Minion 2: unhurt, at 9,8, 20 ft away
+- Goblin Minion 1: Bloodied, at 9,7, 20 ft away
 ```
 
 The goblins' turns are already played. Claude tells what happened as part of the story, and asks
@@ -94,11 +94,15 @@ what Brom does next.
 ## What it keeps track of
 
 - **Characters** from level 1 to 20: Hit Points, Armor Class, skills, spells, spell slots and
-  features.
+  features. Make one all at once or one question at a time, and correct it by saying only what
+  changes.
+- **NPCs:** the guard, the merchant, the companion and the villain, with their wounds, belongings
+  and secrets. They can fight against you or at your side, and even join the party.
 - **Belongings:** gold, equipment and magic items, including new ones that Claude invents.
 - **Fights** against more than 300 monsters, on nine maps, from an open field to a cave or a
-  crowded tavern. Glitnir plays the monsters. You choose what your heroes do, and the fight
-  stops to ask you when Shield or Counterspell could answer a foe.
+  crowded tavern. Glitnir plays the monsters, who go for whoever they can reach, and your allies.
+  You choose what your heroes do, and the fight stops to ask you when Shield or Counterspell could
+  answer a foe.
 - **Your own items and monsters:** what Claude makes for you stays on your account, ready for
   your next campaign.
 - **Campaigns:** say "Continue my campaign" in another chat and go on, even in the middle of a
@@ -111,6 +115,8 @@ what Brom does next.
   published books.
 - Some spells, items and class features aren't automated. For most of the spells and items, Claude
   gets the rules text to apply.
+- In a fight, the action comes last: casting a spell with it ends the turn, and so does a
+  character's only attack. Move and use your Bonus Action first.
 - Readied actions aren't played, and neither are most Reactions besides Shield, Counterspell and
   Opportunity Attacks.
 - Claude can't draw its own maps. Height, light and doors that open or close aren't part of them.

@@ -1,8 +1,8 @@
 ---
 title: Questions
 description: >-
-  Price, supported apps, rules, homebrew, data and dice: questions about Glitnir, the 5e
-  Game Master tools for Claude.
+  Price, supported apps, rules, characters, NPCs, homebrew, data and dice: questions about Glitnir,
+  the 5e Game Master tools for Claude.
 ---
 
 # Questions
@@ -25,6 +25,19 @@ under the Creative Commons Attribution 4.0 license. It follows the 2024 version 
 the 2014 one. Other published books aren't included. Glitnir is not affiliated with or endorsed by
 Wizards of the Coast.
 
+## Can I change my character later?
+
+Yes. Say only what should change, such as another species, skill or name, and the rest stays. A
+choice that no longer fits is taken off, and the reply names it. A correction doesn't heal wounds,
+unless it changes the class or the level: then the character starts fresh. It never brings back the
+dead.
+
+## Can NPCs fight at our side?
+
+Yes. Claude can save an NPC, and Glitnir plays them in fights, as a foe or as an ally. Up to six can
+stand on your side, heroes and allies together. If your heroes fall, the allies fight on. An NPC can
+also join the party as a hero that you play.
+
 ## Can I use homebrew?
 
 Yes, in part. Claude can make new items and new monsters that work in checks and fights. They stay
@@ -36,9 +49,9 @@ where Glitnir would refuse a choice. Homebrew spells and classes aren't supporte
 Glitnir saves your account's id, your campaigns, the items and monsters you made and a technical
 log. Its server never gets your password, name, email or whole conversation. Clerk, the service that
 keeps the accounts, has your email address and sign-in details. We don't sell the data, show ads or
-use it to train AI models. You can delete a campaign, or remove an item or monster you made, by
-asking Claude. The [privacy policy](privacy.md) says who else handles the data and how to have all
-of it deleted.
+use it to train AI models. You can delete a campaign, or remove an NPC, or an item or monster you
+made, by asking Claude. The [privacy policy](privacy.md) says who else handles the data and how to
+have all of it deleted.
 
 ## Does the AI cheat?
 
