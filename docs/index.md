@@ -90,8 +90,8 @@ what Brom does next.
 - **NPCs:** the guard, the merchant, the companion and the villain, with their wounds, belongings
   and secrets. They can fight against you or at your side, and even join the party.
 - **Belongings:** gold, equipment and magic items, including new ones that Claude invents.
-- **Fights** against more than 300 monsters, on 21 maps, from an open field to a ship's deck or the
-  rooftops of a town. Glitnir plays the monsters, who go for whoever they can reach, and your allies.
+- **Fights** against more than 300 monsters, on [21 maps](maps/index.md), from an open field to
+  a ship's deck or the rooftops of a town. Glitnir plays the monsters, who go for whoever they can reach, and your allies.
   You choose what your heroes do, and the fight stops to ask you when Shield or Counterspell could
   answer a foe.
 - **Your own items and monsters:** what Claude makes for you stays on your account, ready for

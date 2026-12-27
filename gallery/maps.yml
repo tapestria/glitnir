@@ -1,0 +1,696 @@
+# The battle maps of the gallery. One entry here and one picture, docs/assets/maps/NAME.webp, make a
+# map's page, its card on the overview, its small pictures and its sharing image.
+#
+# name     the map's name in Glitnir, and its address: /maps/NAME/
+# squares  columns and rows. A picture has the same number of pixels for every square.
+# about    one short line, also used for search engines
+# cover, slow   start with the number of squares, or with "None"
+# start    names foes from the SRD. "level" is the level at which it is a moderate fight for four heroes.
+
+# What people may do with the pictures. Shown on every page of the gallery.
+use: "You may save the pictures and use them for free in your own games. Please don't resell them."
+art: >-
+  The pictures were drawn before release from a library of map parts, and some of those parts were
+  painted with an image model.
+
+maps:
+
+# ---------------------------------------------------------------- outdoors
+
+- name: open-field
+  title: Open field
+  group: Outdoors
+  squares: [24, 16]
+  about: Flat and empty, no cover. You say how far apart the sides start.
+  alt: >-
+    Battle map of a green field at dusk, seen from above. A dirt path crosses it, with a round patch
+    of old paving, two carpets, small lanterns and flowers.
+  place: >-
+    A meadow by a dirt path. Somebody camped here not long ago and left carpets, lanterns and a few
+    bones behind. They are only for the eye: every square of this map is plain, open ground.
+  walls: None.
+  cover: None.
+  slow: None.
+  heights: All on one level.
+  fight:
+    - "There is nowhere to hide, so distance is your only shield. Say how far away the foes start, such as 30, 60 or 90 feet."
+    - "Archers and spellcasters get the first rounds for free against foes who have to run to them."
+    - "Nobody can hold a door here. Fast foes go around your front line and reach the people behind it."
+  hooks:
+    - "The carpets belong to a peace talk between two villages. Both sides left in a hurry, and each says the other one started it."
+    - "Every full moon the grass on the old paving is pressed flat, as if a hundred feet had danced on it. Tonight something has come to see who dances."
+    - "A courier's horse grazes here alone with a full saddlebag. The wolves have noticed it too."
+  foes:
+    - {name: Wolf, cr: "1/4", why: fast, and never alone}
+    - {name: Gnoll Warrior, cr: "1/2", why: with bows for the long approach}
+    - {name: Centaur Trooper, cr: "2", why: quick riders without a horse}
+    - {name: Bulette, cr: "5", why: one big beast for a whole party}
+  start: Start a fight on the open field map with a dire wolf and six wolves, 60 feet away.
+  level: 2
+  similar: [forest-road, hilltop-ruin]
+
+- name: forest-road
+  title: Forest road
+  group: Outdoors
+  squares: [20, 12]
+  about: A road between trees and brush, foes waiting on both sides.
+  alt: >-
+    Battle map of a dirt road through a green forest, seen from above. Trees and ferns stand close on
+    both sides, and a few sacks lie on the road.
+  place: >-
+    A dirt road through thick woods. Someone lost a few sacks in the middle of it, which is just what
+    an ambush would look like. The heroes come along the road from the left.
+  walls: 24 trees. They block the way and the view.
+  cover: 2 squares. A tree stump and a boulder.
+  slow: 30 squares. Brush between the trees.
+  heights: All on one level.
+  fight:
+    - "The foes wait on both sides, so the party is between them from the first round."
+    - "The road is clear and 20 ft wide. Whoever leaves it for the brush moves at half speed."
+    - "Trees cut the view into narrow lanes. A step to the side can take you out of an archer's sight."
+  hooks:
+    - "The sacks hold turnips and one small locked box. The farmer they were stolen from swears he never packed a box."
+    - "A toll keeper has moved in between the trees. She has a signed charter, and the lord who signed it died sixty years ago."
+    - "Three carts were robbed here, always on the same day of the week. Somebody in the last inn is telling the robbers who leaves when."
+  foes:
+    - {name: Bandit, cr: "1/8", why: the classic ambush}
+    - {name: Goblin Warrior, cr: "1/4", why: small, quick and good with a bow}
+    - {name: Goblin Boss, cr: "1", why: keeps the others in line}
+    - {name: Owlbear, cr: "3", why: if the noise wakes the forest}
+  start: Start a fight on the forest road map with a goblin boss and five goblin warriors.
+  level: 2
+  similar: [river-crossing, swamp]
+
+- name: river-crossing
+  title: River crossing
+  group: Outdoors
+  squares: [20, 12]
+  about: A slow river to wade, or a 10 ft bridge to hold.
+  alt: >-
+    Battle map of a winter river crossing, seen from above. A wooden bridge joins two ends of a paved
+    road over an icy blue river, with snow, boulders, crates and a wooden barrier on the banks.
+  place: >-
+    A paved road crosses an icy river on a short wooden bridge. On the far side somebody has put up a
+    barrier and stacked crates. They are expecting company.
+  walls: 5 snowy trees at the edges.
+  cover: 7 squares. Boulders on the near bank, a barrier and crates on the far one.
+  slow: 42 squares. The river, 20 ft wide, and two patches of stones.
+  heights: All on one level.
+  fight:
+    - "The bridge is 10 ft wide. Two fighters side by side can close it."
+    - "Wading works, but it takes twice the movement, and the river has no cover at all."
+    - "The barrier stands right behind the bridge. Whoever holds it has half cover against everyone who comes across."
+  hooks:
+    - "The guards at the bridge wear the right colours and ask the right questions. The real guards are under the snow behind the crates."
+    - "The river froze in midsummer, and only here. The ice is thickest around one spot under the bridge."
+    - "A healer has to reach the far village before morning. The people at the barrier are afraid of what she would find there."
+  foes:
+    - {name: Hobgoblin Warrior, cr: "1/2", why: disciplined, and made to hold a bridge}
+    - {name: Polar Bear, cr: "2", why: wading doesn't scare it}
+    - {name: Winter Wolf, cr: "3", why: at home in the snow}
+    - {name: Troll, cr: "5", why: every bridge should have one}
+  start: Start a fight on the river crossing map with a hobgoblin captain and five hobgoblin warriors.
+  level: 4
+  similar: [gorge-bridge, forest-road]
+
+- name: gorge-bridge
+  title: Gorge bridge
+  group: Outdoors
+  squares: [20, 12]
+  about: Uncrossable gorge, bridges 5 and 10 ft wide, clear lines of fire.
+  alt: >-
+    Battle map of a deep gorge with dark water, seen from above. A narrow plank bridge and a wider
+    rope bridge cross it, with a paved road, grass and boulders on both sides.
+  place: >-
+    A gorge 20 ft deep cuts the land in two. The old paved road goes over it on a rope bridge, and a
+    single line of planks crosses farther up. There is no other way to the other side.
+  walls: 5 trees near the edges.
+  cover: 7 squares. Boulders on both sides.
+  slow: None you can walk on. Nobody can enter the gorge.
+  heights: Both sides are level. The gorge is 20 ft deep, and nobody climbs or jumps down.
+  fight:
+    - "Two ways across: a bridge 10 ft wide and one just 5 ft wide, where only one can pass at a time."
+    - "Everybody sees across the gorge. Bows and spells start to work long before swords do."
+    - "The narrow bridge is a way around a blocked wide one, for both sides. Leave somebody to watch it."
+  hooks:
+    - "The rope bridge was cut last week, and this morning it hangs there again, with better knots than before."
+    - "Two families built the two bridges and have not spoken since. A wedding is planned, and somebody doesn't want the guests to cross."
+    - "On still nights a bell rings at the bottom of the gorge. The last person who went to look for it is now guarding the bridge."
+  foes:
+    - {name: Scout, cr: "1/2", why: long bows and a clear view}
+    - {name: Ogre, cr: "2", why: fills a bridge by itself}
+    - {name: Ettin, cr: "4", why: two heads, so somebody is always awake}
+    - {name: Hill Giant, cr: "5", why: throws its trash across the gorge}
+  start: Start a fight on the gorge bridge map with an ogre and six scouts.
+  level: 4
+  similar: [river-crossing, rooftops]
+
+- name: swamp
+  title: Swamp
+  group: Outdoors
+  squares: [20, 12]
+  about: Mostly slow mud, dry islands, low cover, one winding path.
+  alt: >-
+    Battle map of a swamp, seen from above. Mossy green islands lie in dark water between trees and
+    reeds, and a glowing blue magic circle shines on a patch of old paving.
+  place: >-
+    Dark water, reeds and a few islands of moss. On the farthest one lie old paving stones with a
+    circle that glows blue. A strip of firm ground winds from the heroes' island to the others.
+  walls: 11 trees, some of them dead.
+  cover: 12 squares. Mostly reeds, which stand in slow ground.
+  slow: 137 squares. Water and mud cover more than half of the map.
+  heights: All on one level.
+  fight:
+    - "The dry path is quick but winding, and it lies in plain view. The straight way takes twice the movement."
+    - "Reeds give half cover, but they stand in the water. Hiding there costs you speed."
+    - "One island in the southwest has no dry way to it. Foes there have to wade, or shoot."
+  hooks:
+    - "The circle lights up when somebody tells a lie nearby. The village elders want it broken before the next council."
+    - "A hut stood on the southern island until last week. Now there is only a door, lying flat on the moss, and it is locked."
+    - "The frogs have stopped singing. The fishers will pay whoever finds out what ate the song."
+  foes:
+    - {name: Crocodile, cr: "1/2", why: waits where the water is slow}
+    - {name: Giant Toad, cr: "1", why: swallows what it catches}
+    - {name: Green Hag, cr: "3", why: the one who owns the circle}
+    - {name: Shambling Mound, cr: "5", why: looks like the swamp until it moves}
+  start: Start a fight on the swamp map with a green hag and three giant toads.
+  level: 4
+  similar: [forest-road, river-crossing]
+
+- name: camp
+  title: Bandit camp
+  group: Outdoors
+  squares: [20, 10]
+  about: "A palisaded camp: a narrow gate, then tents that block sight."
+  alt: >-
+    Battle map of a camp behind a log palisade, seen from above. Two white tents, a red and yellow
+    awning, a table with a map, crates and sacks stand on trodden earth.
+  place: >-
+    A camp behind a wall of logs. Two tents stand right behind the gate, and farther in there is a
+    table with a map on it. It fits bandits, soldiers or anyone else who doesn't want visitors.
+  walls: The palisade, two tents, an awning and a stack of crates.
+  cover: 2 squares. The table with the map.
+  slow: 2 squares. Bushes outside the gate.
+  heights: All on one level.
+  fight:
+    - "The gate is 10 ft wide and it is the only way in. Two people can hold it, from either side."
+    - "Behind the gate the two tents hide both sides of the camp. Some foes come into view only when you are past them."
+    - "The middle of the camp is wide open. The table is the only thing to duck behind."
+  hooks:
+    - "The map on the table shows the heroes' own village, with one house circled in red."
+    - "The bandits here pay for everything they take, in coins that were minted last year in a city that burned down long ago."
+    - "A captive sits in the left tent and refuses to be rescued. He says he is the only one who knows how to keep them asleep."
+  foes:
+    - {name: Bandit, cr: "1/8", why: as many as the camp can feed}
+    - {name: Hobgoblin Warrior, cr: "1/2", why: for a camp with drills at dawn}
+    - {name: Bugbear Warrior, cr: "1", why: the muscle at the gate}
+    - {name: Bandit Captain, cr: "2", why: the one with the map}
+  start: Start a fight on the camp map with a bandit captain and six bandits.
+  level: 2
+  similar: [castle-courtyard, forest-road]
+
+- name: hilltop-ruin
+  title: Hilltop ruin
+  group: Outdoors
+  squares: [24, 14]
+  about: The party holds broken walls 10 ft up, three ways in.
+  alt: >-
+    Battle map of a ruin on a low green hill, seen from above. Broken stone walls stand around a paved
+    floor with a fire bowl, and stone steps lead up from three sides.
+  place: >-
+    A ring of broken walls on top of a hill, with an old stone floor and a fire that is still warm.
+    This time the heroes are inside, and the foes come up the hill from all sides.
+  walls: What is left of the ruin, and a few trees on the slope.
+  cover: 1 square. The fire bowl in the middle.
+  slow: None.
+  heights: The hill is 5 ft up and the floor of the ruin 10 ft.
+  fight:
+    - "Three ways lead in: from the left, from the right, and a wide stair from below. The party has to choose which ones to hold."
+    - "The steps up the hill on the left and right are not in line with the steps into the ruin, so those foes have to walk along the wall."
+    - "Two gaps in the upper wall have no steps. Nobody comes in there, but you can shoot out."
+  hooks:
+    - "The heroes only have to keep the fire burning until sunrise. Nobody told them who would come to put it out."
+    - "Each stone of the ruin has a name scratched into it. Tonight the owners of the names want their stones back."
+    - "A stranger pays well for one night's guard duty at an empty ruin. At midnight he arrives himself, at the head of the attackers."
+  foes:
+    - {name: Zombie, cr: "1/4", why: slow, and coming from every side}
+    - {name: Gnoll Warrior, cr: "1/2", why: a pack that has smelled the fire}
+    - {name: Giant Hyena, cr: "1", why: runs up the steps first}
+    - {name: Ogre, cr: "2", why: for the wide stair}
+  start: Start a fight on the hilltop ruin map with two giant hyenas and four gnoll warriors.
+  level: 3
+  similar: [arena, castle-courtyard]
+
+# ---------------------------------------------------------------- town and sea
+
+- name: tavern
+  title: Tavern
+  group: Town and sea
+  squares: [16, 12]
+  about: Tables and a counter for cover, a kitchen with two doorways.
+  alt: >-
+    Battle map of a tavern, seen from above. A wooden common room has six long tables, a carpet, a
+    counter and two fireplaces, and a stone kitchen lies in the upper right corner.
+  place: >-
+    A common room with six long tables, a counter and a fire, and a kitchen in the corner. The heroes
+    are by the carpet. The trouble comes out of the kitchen and from behind the counter.
+  walls: The brick walls of the house and of the kitchen.
+  cover: 15 squares. Six tables and the counter.
+  slow: None.
+  heights: All on one level.
+  fight:
+    - "Tables and the counter give half cover, and you can cross them. That makes them the best places in the room."
+    - "The kitchen has two doorways, each 5 ft wide. Close one and the foes come out of the other."
+    - "It is a small map with friends and foes close together, so be careful with a Fireball."
+  hooks:
+    - "The cook quit this morning, and the new one has never held a knife by the right end. The soup smells of almonds."
+    - "Two groups booked the same table for the same secret meeting. Both of them think the heroes are the other one."
+    - "The landlord bets his tavern on a card game and loses. The winner wants everybody out by midnight, and has brought friends."
+  foes:
+    - {name: Bandit, cr: "1/8", why: they started it}
+    - {name: Tough, cr: "1/2", why: hired to finish it}
+    - {name: Spy, cr: "1", why: was sitting at the next table all evening}
+    - {name: Berserker, cr: "2", why: somebody spilled his drink}
+  start: Start a fight on the tavern map with two toughs and four bandits.
+  level: 1
+  similar: [town-street, dungeon-rooms]
+
+- name: town-street
+  title: Town street
+  group: Town and sea
+  squares: [20, 11]
+  about: A street between houses, 10 ft alleys, a cart and a stall.
+  alt: >-
+    Battle map of a cobbled town street at night, seen from above. Houses with red tiles and straw
+    roofs stand on both sides, with alleys between them, street lamps, a cart and stacked crates.
+  place: >-
+    A cobbled street at night, with street lamps, a cart that nobody has put away and the goods of a
+    market stall. Four dark alleys lead off between the houses.
+  walls: The houses on both sides.
+  cover: 4 squares. The cart and the stacked crates.
+  slow: 2 squares. Two heaps of rubble.
+  heights: All on one level. Nobody gets onto the roofs here.
+  fight:
+    - "The street is 25 ft wide. It is hard to block, so the cart and the crates are worth reaching first."
+    - "The alleys are 10 ft wide. In one of them two heroes can hold off a crowd."
+    - "Foes also step out of the alleys, so the party can be hit from the side."
+  hooks:
+    - "Every night one street lamp goes out, always one house farther. Tonight the dark reaches the mayor's door."
+    - "The cart belongs to a baker who swears he sold it years ago. It comes back whenever somebody in the street is about to die."
+    - "The town guard wants to arrest one of the heroes for something that will happen tomorrow."
+  foes:
+    - {name: Guard, cr: "1/8", why: when the heroes are on the wrong side of the law}
+    - {name: Spy, cr: "1", why: steps out of an alley}
+    - {name: Werewolf, cr: "3", why: for a night with a full moon}
+    - {name: Guard Captain, cr: "4", why: calls the guards and means it}
+  start: Start a fight on the town street map with a guard captain and six guards.
+  level: 4
+  similar: [rooftops, tavern]
+
+- name: rooftops
+  title: Rooftops
+  group: Town and sea
+  squares: [22, 13]
+  about: Four roofs joined by planks, streets 15 ft below, one stair.
+  alt: >-
+    Battle map of four rooftops at night, seen from above. Red tiles, straw and a paved terrace with a
+    carpet are joined by wooden planks over dark cobbled streets, with chimneys and crates.
+  place: >-
+    Four roofs over a sleeping town: two with red tiles, one with straw and a rich merchant's terrace.
+    Planks lead from one to the next. The heroes start on the red roof in the upper left.
+  walls: 8 chimneys.
+  cover: 10 squares. Crates, planters and roof windows.
+  slow: None.
+  heights: The streets are 15 ft down and the terrace is 5 ft up. One stair leads from the street to the red roof on the right.
+  fight:
+    - "The planks are the only ways from roof to roof, and each one is 5 ft wide."
+    - "The streets don't block the view, so archers can shoot from one roof to another from the start."
+    - "Falling and jumping aren't played by the rules here. If the story needs a fall, Claude can make a ruling for the damage."
+  hooks:
+    - "The thieves' guild holds its yearly race over the roofs tonight. The prize is a key, and nobody says to what."
+    - "The merchant on the terrace has not been seen by daylight for a year. The planks were his idea."
+    - "Somebody moves the weather vanes at night. Seen from up here they all point at the same house."
+  foes:
+    - {name: Bandit, cr: "1/8", why: burglars, mostly}
+    - {name: Scout, cr: "1/2", why: shoots from the far roof}
+    - {name: Spy, cr: "1", why: knows every plank}
+    - {name: Assassin, cr: "8", why: the reason not to stand in the light}
+  start: Start a fight on the rooftops map with two spies and five bandits.
+  level: 2
+  similar: [town-street, gorge-bridge]
+
+- name: ship-deck
+  title: Ship deck
+  group: Town and sea
+  squares: [22, 11]
+  about: At sea, the party holds a 10 ft deck with two ladders.
+  alt: >-
+    Battle map of the deck of a wooden ship at sea, seen from above. It has a raised deck with a
+    carpet on the left, two masts, cargo, a rowing boat and a pointed bow on the right.
+  place: >-
+    A sailing ship on the open sea. The heroes stand on the raised deck at the back, by the captain's
+    carpet, and the boarders are already between the masts.
+  walls: 2 masts.
+  cover: 7 squares. Crates and a rowing boat.
+  slow: None you can walk on. Nobody can enter the sea.
+  heights: The deck at the back is 10 ft up, the one at the bow 5 ft.
+  fight:
+    - "Only two ladders lead up to the heroes' deck. One fighter on each can stop the whole crew."
+    - "From up there you see over the main deck, and height counts as distance when you measure a range."
+    - "Nobody goes overboard by the rules: a push stops at the edge. Claude can make a ruling if the story wants it."
+  hooks:
+    - "The pirates don't want the cargo. They want the carpet, and they are ready to pay for it first."
+    - "A ship without a crew has followed for three days. This morning it is closer, and the heroes' own crew is smaller."
+    - "The captain has sold every cabin twice. The second buyers have just come aboard, at sea, at night."
+  foes:
+    - {name: Merfolk Skirmisher, cr: "1/8", why: climbs over the rail}
+    - {name: Sahuagin Warrior, cr: "1/2", why: comes from below, in numbers}
+    - {name: Pirate, cr: "1", why: no ship map without them}
+    - {name: Merrow, cr: "2", why: "drags people to it with a harpoon"}
+  start: Start a fight on the ship deck map with four pirates.
+  level: 3
+  similar: [gorge-bridge, hilltop-ruin]
+
+- name: arena
+  title: Arena
+  group: Town and sea
+  squares: [20, 14]
+  about: Large open sand ringed by foes, only pillars and low barriers.
+  alt: >-
+    Battle map of a fighting arena, seen from above. Pale sand lies in the middle of an eight-sided
+    stone ring, with gates on all four sides, four pillars, crates and four burning fire bowls.
+  place: >-
+    A ring of stone around a field of sand, with gates on all four sides. The heroes stand in the
+    middle. The crowd has paid, and the gates are opening.
+  walls: The ring itself and 4 pillars.
+  cover: 8 squares. Crates and fire bowls.
+  slow: None.
+  heights: All on one level.
+  fight:
+    - "Foes come from all four sides. Pick a direction early, before the ring closes."
+    - "The four pillars are the only things that block the view. Put one between you and an archer."
+    - "The sand is wide open, which suits an area spell and suits charging beasts even more."
+  hooks:
+    - "The prize for ten wins is freedom. The champion has eleven and won't say why he stays."
+    - "The lions have been told to lose. Nobody has told the heroes, and the wrong people have bet on them."
+    - "Under the sand is a second, older arena. When enough blood sinks in, its gates open too."
+  foes:
+    - {name: Lion, cr: "1", why: the opening act}
+    - {name: Berserker, cr: "2", why: fights for the cheering}
+    - {name: Minotaur of Baphomet, cr: "3", why: charges across open sand}
+    - {name: Gladiator, cr: "5", why: the name on the posters}
+  start: Start a fight on the arena map with a gladiator and two lions.
+  level: 5
+  similar: [open-field, throne-room]
+
+# ---------------------------------------------------------------- castles and temples
+
+- name: castle-courtyard
+  title: Castle courtyard
+  group: Castles and temples
+  squares: [20, 13]
+  about: A gate to force, two stairs up to a 10 ft wall.
+  alt: >-
+    Battle map of a castle courtyard, seen from above. A fountain stands in the middle of the
+    cobbles, with hay carts, weapon racks and a wagon around it, and stairs lead up to a wall walk.
+  place: >-
+    A courtyard with a fountain, hay carts and weapon racks. A walk runs along the top of the wall on
+    two sides. The heroes are in the gate, and the garrison is awake.
+  walls: The castle walls and the fountain, which blocks the way and the view.
+  cover: 12 squares. Hay carts, weapon racks, a wagon and crates.
+  slow: None.
+  heights: The walk on the wall is 10 ft up. Two stairs lead to it.
+  fight:
+    - "The gate is 20 ft wide, and the heroes start in it, in view of the archers on the wall."
+    - "The stairs are far from the gate, one on the left and one on the right. Taking the wall means crossing the yard first."
+    - "The fountain, the carts and the racks make a chain of cover through the yard. Use it to get closer."
+  hooks:
+    - "The lord has been dead for a week. The garrison knows, and is still sending out his orders."
+    - "Whoever drinks from the fountain hears what was last said beside it. Two spies and a queen would like it closed."
+    - "The castle surrendered this morning. Somebody inside has not been told, or has another plan."
+  foes:
+    - {name: Guard, cr: "1/8", why: fills the yard}
+    - {name: Scout, cr: "1/2", why: with a bow, for the wall}
+    - {name: Knight, cr: "3", why: leads the garrison}
+    - {name: Warrior Veteran, cr: "3", why: has held this gate before}
+  start: Start a fight on the castle courtyard map with four scouts, a knight and four guards.
+  level: 4
+  similar: [throne-room, camp]
+
+- name: throne-room
+  title: Throne room
+  group: Castles and temples
+  squares: [19, 14]
+  about: Pillared hall, throne 10 ft up for the first monster named.
+  alt: >-
+    Battle map of a throne room, seen from above. Two blue carpets with silver stars lead over a
+    chequered stone floor to wide steps and a throne between glowing blue crystals.
+  place: >-
+    A long hall with pillars on both sides. Two blue carpets lead to wide steps, and the throne stands
+    at the top between glowing crystals. The heroes come in through the door at the other end.
+  walls: The hall and 12 pillars.
+  cover: 4 squares. Crystals, two beside the throne and two in the hall.
+  slow: None.
+  heights: The throne is 10 ft up. A stair 15 ft wide leads to it.
+  fight:
+    - "The first foe you name starts by the throne, 10 ft up. So name the villain first."
+    - "The stair in the middle is the only way up. Guards on it have to be beaten or drawn away."
+    - "Guards also stand behind the pillars along both sides. Clear a side, or they close in from behind."
+  hooks:
+    - "The king asks the heroes to arrest the man on the throne. The man on the throne is the king as well."
+    - "The crystals show who will sit here next. This morning they showed one of the heroes."
+    - "Nobody may leave the hall before the new queen is crowned, and nobody can find the crown."
+  foes:
+    - {name: Guard, cr: "1/8", why: one behind every pillar}
+    - {name: Noble, cr: "1/8", why: on the throne, with better people around}
+    - {name: Knight, cr: "3", why: stands on the steps}
+    - {name: Mage, cr: "6", why: a ruler with a long reach}
+  start: Start a fight on the throne room map with a noble, a knight and four guards.
+  level: 3
+  similar: [temple-hall, castle-courtyard]
+
+- name: tower-stairs
+  title: Wizard's tower
+  group: Castles and temples
+  squares: [13, 13]
+  about: Stairs round a tower's walls, up to a gallery 20 ft high.
+  alt: >-
+    Battle map of the inside of a wizard's tower, seen from above. Wooden stairs climb along the walls
+    to a gallery over a stone floor with bookshelves, a cauldron, a crystal and a glowing circle.
+  place: >-
+    One room of a tower, with bookshelves in the walls, a cauldron and a circle that glows on the
+    floor. Stairs climb along the walls to a landing and on to a gallery.
+  walls: The tower and 2 pillars.
+  cover: 4 squares. A lectern, a crystal, a cauldron and a table.
+  slow: None.
+  heights: The landing is 10 ft up and the gallery 20 ft.
+  fight:
+    - "The one stair is 10 ft wide and goes around the room. Two heroes side by side can close it, and so can two foes."
+    - "From the edge of the gallery you can shoot at most of the floor. One step back you see far less, and are harder to see."
+    - "It is the smallest map, and the gallery is far away all the same. Height counts as distance."
+  hooks:
+    - "The wizard moved out years ago, but the tower goes on taking apprentices."
+    - "Every book on the shelves is the same book. The last page is different in one of them."
+    - "The circle on the floor is a door, and it has been opened from the other side."
+  foes:
+    - {name: Animated Armor, cr: "1", why: guards the stairs and never sleeps}
+    - {name: Cultist Fanatic, cr: "2", why: moved in when the wizard left}
+    - {name: Gibbering Mouther, cr: "2", why: an experiment that got away}
+    - {name: Mage, cr: "6", why: the owner, back early}
+  start: Start a fight on the tower stairs map with a mage and two animated armors.
+  level: 5
+  similar: [throne-room, crypt]
+
+- name: temple-hall
+  title: Temple
+  group: Castles and temples
+  squares: [20, 12]
+  about: A wide hall with pillars, a low altar and two slow pools.
+  alt: >-
+    Battle map of a stone temple, seen from above. Two rows of pillars, a blue carpet with a star, two
+    pools of green water, a low stone altar and a glowing blue circle lie in a wide hall.
+  place: >-
+    A wide hall of grey stone. Water has come in and stands in two pools, and behind the long, low
+    altar a circle glows. Whoever serves here now is standing beside it.
+  walls: The hall and 8 pillars.
+  cover: 4 squares. The low altar.
+  slow: 6 squares. Two pools of water.
+  heights: All on one level.
+  fight:
+    - "The altar gives half cover to whoever stands behind it, and at first that is the other side."
+    - "There is a lot of room. The pillars near the walls are the way to come closer without being shot at."
+    - "The pools lie between the two sides. Go around them, or lose half your movement."
+  hooks:
+    - "The god of this temple has been forgotten, name and all. The cultists want to give the place a new one, and any name will do."
+    - "The water in the pools is salt water, and the sea is two hundred miles away."
+    - "A wedding can only be held here once in a generation. The day is today, and so is somebody else's ritual."
+  foes:
+    - {name: Cultist, cr: "1/8", why: a small congregation}
+    - {name: Cultist Fanatic, cr: "2", why: leads the prayers}
+    - {name: Bearded Devil, cr: "3", why: the prayers were answered}
+    - {name: Mummy, cr: "3", why: the old priest objects}
+  start: Start a fight on the temple hall map with a cultist fanatic and six cultists.
+  level: 2
+  similar: [crypt, throne-room]
+
+# ---------------------------------------------------------------- underground
+
+- name: cave
+  title: Cave
+  group: Underground
+  squares: [20, 12]
+  about: Two cave chambers, a narrow way between, a slow way round.
+  alt: >-
+    Battle map of a cave, seen from above. Two chambers of brown earth are joined by a narrow passage,
+    with blue pools, glowing crystals and mushrooms, and a lit camp on the right.
+  place: >-
+    Two chambers in the rock, with pools, mushrooms and crystals that give a cold light. The heroes
+    are in the left one. In the right one somebody has lit a fire and put down their bags.
+  walls: Rock all around.
+  cover: 2 squares. Two large crystals.
+  slow: 10 squares. The pool on the way round, and a small one by the foes.
+  heights: All on one level.
+  fight:
+    - "The passage between the chambers is 5 ft wide. One fighter can hold it against everyone."
+    - "There is a second way, down past the large pool. It is longer and wet, and it comes out behind the foes, or behind you."
+    - "Fighting in the passage means that most of the party can't help. Draw the foes out, or go around."
+  hooks:
+    - "The crystals hum when somebody lies down to sleep. Those who sleep here all wake with the same dream."
+    - "A shepherd lost nine sheep in this cave, and ten came back."
+    - "The bags by the fire belong to an expedition that set out last spring. The fire was lit an hour ago."
+  foes:
+    - {name: Kobold Warrior, cr: "1/8", why: knows the way round}
+    - {name: Giant Spider, cr: "1", why: webs in a narrow passage}
+    - {name: Ettercap, cr: "2", why: keeps the spiders}
+    - {name: Roper, cr: "5", why: looks like one more stalagmite}
+  start: Start a fight on the cave map with an ettercap and two giant spiders.
+  level: 3
+  similar: [mine, dungeon-rooms]
+
+- name: mine
+  title: Mine
+  group: Underground
+  squares: [18, 11]
+  about: Tight tunnels round a 10 ft pit with a ramp each end.
+  alt: >-
+    Battle map of a mine, seen from above. Rails run through tunnels in grey rock and down into a pit
+    with a full mine cart, with wooden ramps at both ends and a glowing blue circle in a corner.
+  place: >-
+    An old mine with rails that still shine. In the middle is a pit with a full cart in it, and two
+    tunnels lead around it. The miners dug as far as the blue circle and then stopped coming to work.
+  walls: Rock all around, and between the tunnels.
+  cover: 3 squares. The mine cart and a barrel.
+  slow: 2 squares. Fallen stones in the lower tunnel.
+  heights: The pit is 10 ft deep, with a ramp at each end.
+  fight:
+    - "Three ways lead to the other side: through the pit, by the upper tunnel or by the lower one."
+    - "The upper tunnel has two openings above the pit. An archer there can shoot at whoever is down in it."
+    - "The tunnels are 5 ft wide, so big groups get stuck in them. That helps whoever has fewer people."
+  hooks:
+    - "The cart comes up full every morning, and nobody has worked here since autumn."
+    - "The miners found a door in the rock and sensibly left it shut. Their employer was less sensible."
+    - "Two mines from two valleys have met underground. Each owner has hired somebody to explain where the border is."
+  foes:
+    - {name: Kobold Warrior, cr: "1/8", why: small enough for every tunnel}
+    - {name: Grimlock, cr: "1/4", why: needs no light}
+    - {name: Rust Monster, cr: "1/2", why: came for the rails and stays for the armor}
+    - {name: Ankheg, cr: "2", why: digs its own tunnels}
+  start: Start a fight on the mine map with a rust monster and six kobold warriors.
+  level: 1
+  similar: [cave, sewer]
+
+- name: crypt
+  title: Crypt
+  group: Underground
+  squares: [22, 12]
+  about: A long nave with low tombs; foes come from narrow side cells.
+  alt: >-
+    Battle map of a crypt, seen from above. Stone tombs with carved figures lie along a grey nave, with
+    four small burial cells on each side and a glowing blue circle at the far end.
+  place: >-
+    A long burial hall with stone tombs in the middle and four small cells on each side. The candles
+    are burning. At the far end a blue circle glows in front of the last tomb.
+  walls: The hall, the cells and 2 pillars at the far end.
+  cover: 8 squares. Three tombs and two fire bowls.
+  slow: None.
+  heights: All on one level.
+  fight:
+    - "Foes come out of the cells on both sides, one at a time, because each doorway is 5 ft wide."
+    - "Don't rush to the far end. Every pair of cells you pass opens behind you."
+    - "The hall is 20 ft wide. Two heroes in front of a doorway can keep a cell shut."
+  hooks:
+    - "One of the tombs is new, and the name on it is the name of one of the heroes."
+    - "The dead here are polite. They only ask that somebody return the ring, and won't say who took it."
+    - "The candles are changed every evening. The caretaker died in spring."
+  foes:
+    - {name: Skeleton, cr: "1/4", why: two to a cell}
+    - {name: Ghoul, cr: "1", why: its touch can paralyze}
+    - {name: Ghast, cr: "2", why: you smell it before you see it}
+    - {name: Wight, cr: "3", why: commands the rest}
+  start: Start a fight on the crypt map with a wight and four ghouls.
+  level: 4
+  similar: [temple-hall, dungeon-rooms]
+
+- name: dungeon-rooms
+  title: Dungeon
+  group: Underground
+  squares: [20, 10]
+  about: Two stone rooms, a narrow corridor and two doorways to hold.
+  alt: >-
+    Battle map of a dungeon, seen from above. A bare stone room on the left and a room with a wooden
+    floor and a red carpet on the right are joined by a short corridor and a longer winding one.
+  place: >-
+    A bare cell on the left, and on the right a room with a wooden floor and a good carpet. Whoever
+    lives down here lives well. A short corridor joins the two, and a longer one winds around below.
+  walls: The brick walls of the rooms and the corridors.
+  cover: 2 squares. A crate and a small table, one at each end of the short corridor.
+  slow: None.
+  heights: All on one level.
+  fight:
+    - "Both corridors are 5 ft wide. Whoever stands at the end of one meets the foes one by one."
+    - "There are two ways into each room. Hold one doorway and watch the other."
+    - "The crate and the table stand right in the ends of the short corridor, so there is cover exactly where the fight will be."
+  hooks:
+    - "The prisoner in the left room has the key. She is waiting for somebody."
+    - "The carpet is the only thing that was stolen from the duke, and he has offered a fortune for it. He won't say what is under it."
+    - "The dungeon was built by a guild that rents it to beginners. This month's monsters have not been paid."
+  foes:
+    - {name: Skeleton, cr: "1/4", why: never tired of guarding}
+    - {name: Animated Armor, cr: "1", why: blocks a corridor well}
+    - {name: Gelatinous Cube, cr: "2", why: fits these corridors in every story}
+    - {name: Minotaur Skeleton, cr: "2", why: charges down a straight line}
+  start: Start a fight on the dungeon rooms map with a minotaur skeleton and six skeletons.
+  level: 3
+  similar: [crypt, sewer]
+
+- name: sewer
+  title: Sewer
+  group: Underground
+  squares: [18, 11]
+  about: Two 5 ft wide ledges, a slow sunken channel, side tunnels.
+  alt: >-
+    Battle map of a brick sewer, seen from above. A channel of murky green water lies between two stone
+    ledges, with four short stairs into the water and four side tunnels with sacks and lanterns.
+  place: >-
+    Brick walls, murky water and two stone ledges. Somebody has made a home in the side tunnels: there
+    are lanterns, sacks and a ladder. The heroes come in at the left end.
+  walls: The brick walls of the sewer and its side tunnels.
+  cover: None.
+  slow: 26 squares. The water in the channel.
+  heights: The channel is 5 ft deep, with four short stairs.
+  fight:
+    - "Each ledge is 5 ft wide, so only one fighter can stand in front on each side."
+    - "The channel is the way around, but the water halves your speed, and you need the stairs to get in and out."
+    - "Foes wait in four side tunnels that open onto the ledges. A line of heroes gets hit in the middle."
+  hooks:
+    - "The rats have begun to bring back what people lose: rings, letters, teeth. This week they brought back a crown."
+    - "The people in the side tunnels keep the water out of the town. Nobody up there knows, and the mayor wants them gone."
+    - "Something down here answers when you call into the drain. The children have taught it their names."
+  foes:
+    - {name: Giant Rat, cr: "1/8", why: comes in dozens}
+    - {name: Swarm of Rats, cr: "1/4", why: when dozens are not enough}
+    - {name: Wererat, cr: "2", why: runs the place}
+    - {name: Otyugh, cr: "5", why: what the rats are afraid of}
+  start: Start a fight on the sewer map with a wererat and six giant rats.
+  level: 2
+  similar: [mine, crypt]

@@ -1,14 +1,14 @@
 ---
 title: Tools
 description: >-
-  Every tool in Glitnir 0.12.0: rules and dice, characters, NPCs, campaigns, items, monsters,
+  Every tool in Glitnir 0.14.0: rules and dice, characters, NPCs, campaigns, items, monsters,
   fights and rulings.
 ---
 
 # The tools
 
 You don't call these yourself. You say what you want, and Claude picks the tool. This list is for
-version 0.12.0.
+version 0.14.0.
 
 **Three tools work without an account:** search the rules, read a rules entry and roll dice. All
 the others work on a saved campaign, so they ask you to sign in with a free
@@ -114,7 +114,7 @@ Remove homebrew or an NPC `remove_creation`
     keeps it.
 
 Start a fight `start_fight`
-:   Sets up a fight on one of nine maps, with allies at your side if you have any, and rolls
+:   Sets up a fight on one of 21 maps, with allies at your side if you have any, and rolls
     Initiative.
 
 Act in a fight `fight_action`
@@ -125,8 +125,7 @@ Act in a fight `fight_action`
 End a fight `end_fight`
 :   Closes a fight when the foes flee or give up, or the party escapes.
 
-The maps are an open field, a forest road, a river crossing, a cave, dungeon rooms, a temple hall,
-a tavern, a town street and a camp.
+The [battle maps](maps/index.md) have a page each, with a picture and what matters in a fight there.
 
 ### How fights play
 

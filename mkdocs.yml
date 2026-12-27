@@ -51,12 +51,16 @@ plugins:
 hooks:
   - hooks.py
 
+watch:
+  - gallery
+
 validation:
   anchors: warn
 
 nav:
   - Home: index.md
   - Play: play.md
+  - Maps: maps/index.md
   - Tools: tools.md
   - Questions: questions.md
   - Privacy: privacy.md

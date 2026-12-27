@@ -248,6 +248,34 @@ body { font-family: var(--brand-font); }
   .md-typeset .hero::after { grid-area: 6 / 1 / 7 / 3; margin-top: 1.6rem; }
 }
 
+/* The gallery of battle maps. The pictures take the whole width, the text doesn't. */
+.md-content__inner:has(.map-cards) > :is(p, ul:not(.map-cards), dl, .highlight) { max-width: 42rem; }
+.md-typeset .lead { font-size: 1.1em; }
+.md-typeset .map-back { margin: 0 0 0.6rem; }
+.md-content__inner:has(.map-cards) > h1 { margin-bottom: 0.5em; }
+.md-typeset .map-picture { max-width: none; margin: 1rem 0; }
+.md-typeset .map-picture img { display: block; height: auto; }
+.md-typeset .map-use { color: var(--brand-muted); }
+
+.md-typeset .map-facts { display: grid; grid-template-columns: max-content 1fr; }
+.md-typeset dl.map-facts > * { margin: 0; padding: 0.35rem 0; border-bottom: 1px solid var(--brand-line); }
+.md-typeset .map-facts dt { padding-right: 1.5rem; }
+
+/* Named so precisely to weigh more than Material's own list styles. */
+.md-typeset ul.map-cards:not([hidden]) {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(16rem, 45%), 1fr));
+  gap: 1rem;
+  margin: 1rem 0;
+  list-style: none;
+}
+.md-typeset ul.map-cards:not([hidden]) li { margin: 0; }
+.md-typeset .map-cards a { display: block; color: var(--brand-text); text-decoration: none; }
+.md-typeset .map-cards img { display: block; width: 100%; height: auto; margin-bottom: 0.3rem; }
+.md-typeset .map-cards strong { display: block; }
+.md-typeset .map-cards span { color: var(--brand-muted); font-size: 0.9em; }
+.md-typeset .map-cards a:hover strong { text-decoration: underline; text-underline-offset: 0.15em; }
+
 .md-footer { border-top: 1px solid var(--brand-line); }
 .brand-footer { color: var(--brand-muted); }
 .brand-footer p { margin: 0.3rem 0; }

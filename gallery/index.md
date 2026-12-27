@@ -1,0 +1,52 @@
+---
+title: Free battle maps for 5e
+description: >-
+  {{ maps|length }} free top-down battle maps for fifth edition (5e): tavern, forest road, cave, ship,
+  castle, crypt and more. Save them, or fight on them in Claude.
+hide:
+  - navigation
+  - toc
+---
+
+# Free battle maps for 5e
+
+{{ maps|length }} places to fight, seen from above. All of them are built into Glitnir, so you can play on
+them in a chat with Claude: Glitnir rolls the dice, moves the monsters and knows every wall. Or save
+a picture for your own table.
+{ .lead }
+
+[Add to Claude]({{ add }}){ .button .primary }
+[How to play](../play.md){ .button }
+
+{% for name, members in groups %}
+## {{ name }}
+
+{{ cards(members) }}
+
+{% endfor %}
+
+## How to use them
+
+**In a chat with Claude:** add Glitnir, then ask for a fight on one of the maps. Each map's page has a
+sentence to copy. In a fight, Glitnir gives Claude the map as rows of letters and signs, not as a
+picture. Only the open field has nothing to draw. The picture shows the same squares, so you can keep
+it open beside the chat.
+
+**At your own table:** the pictures have no grid and no letters on them. One square is 5 ft, or
+64 pixels in the picture. {{ use }}
+
+{{ art }}
+
+## What the words mean
+
+Walls
+:   They block the way and the view. So do trees, pillars and other solid things.
+
+Low cover
+:   Tables, crates and boulders. They give half cover, and you can cross them.
+
+Slow ground
+:   Brush, mud, water and rubble. Every foot through it costs two.
+
+Heights
+:   You go up and down by stairs, ladders and ramps only. Height counts as distance.
