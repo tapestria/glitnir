@@ -27,10 +27,10 @@ a picture for your own table.
 
 ## How to use them
 
-**In a chat with Claude:** add Glitnir, then ask for a fight on one of the maps. Each map's page has a
-sentence to copy. In a fight, Glitnir gives Claude the map as rows of letters and signs, not as a
-picture. Only the open field has nothing to draw. The picture shows the same squares, so you can keep
-it open beside the chat.
+**In a chat with Claude:** add Glitnir, then ask for a fight on one of the maps. Each map's page has
+sentences to copy, one of them for a first game. In a fight, Glitnir gives Claude the map as rows of
+letters and signs, not as a picture. Only the open field has nothing to draw. The picture shows the
+same squares, so you can keep it open beside the chat.
 
 **At your own table:** the pictures have no grid and no letters on them. One square is 5 ft, or
 64 pixels in the picture. {{ use }}
@@ -43,7 +43,7 @@ Walls
 :   They block the way and the view. So do trees, pillars and other solid things.
 
 Low cover
-:   Tables, crates and boulders. They give half cover, and you can cross them.
+:   Tables, crates, boulders and broken pillars. They give half cover, and you can cross them.
 
 Slow ground
 :   Brush, mud, water and rubble. Every foot through it costs two.

@@ -56,9 +56,15 @@ hide:
 {{ map.start }}
 ```
 
-By the numbers of the SRD 5.2, this is a moderate fight for four heroes of level {{ map.level }}. With
-fewer heroes, ask for fewer foes. If you have no campaign yet, Claude begins one and makes a hero with
-you first.
+By the numbers of the SRD 5.2, this is a moderate fight for four heroes of level {{ map.level }}. It is
+too much for a new hero alone. For a first game, paste this:
+
+``` { .text .prompt }
+Start a fight on the {{ map.name|replace("-", " ") }} map, with foes that are easy for one hero of level 1.
+```
+
+If you have no campaign yet, Claude begins one and makes a hero with you first. You sign in with a free
+account, so that your game is saved.
 
 ## Foes that fit
 
@@ -66,7 +72,8 @@ you first.
 - **{{ foe.name }}**, challenge {{ foe.cr }}: {{ foe.why }}.
 {% endfor %}
 
-They are all from the SRD 5.2, and Glitnir plays them.
+They are all from the SRD 5.2, and Glitnir plays them. One foe alone is an easy fight for four heroes
+whose level is the same as its challenge.
 
 ## Story hooks
 
