@@ -122,7 +122,7 @@ More tools are planned.
 ## What it costs { #free-to-use }
 
 Glitnir is free for one campaign at a time with two living characters. The Glitnir plan raises that to
-50 campaigns with six each, for 3 USD a month plus tax where it applies.
+50 campaigns with six each, for 3 USD a month plus tax where it applies. [See pricing](https://tapestria.quest/pricing).
 
 Glitnir is made by [Tapestria](https://tapestria.quest), a persistent AI RPG by a solo developer. It is
 built on [Doomring](https://doomring.tapestria.quest/), the 5e rules engine for Python, which is open
