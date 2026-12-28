@@ -4,7 +4,7 @@ Glitnir is an MCP server for AI chat apps. It gives a fifth edition (5e) Game Ma
 lookup, dice, characters, campaigns, items, monsters, NPCs and fights. Your AI assistant tells the
 story. Glitnir rolls the dice, does the arithmetic, runs the fights and remembers the characters.
 
-It is free for one campaign with two living characters, and made by
+It is free for one campaign with four living characters, and made by
 [Tapestria](https://tapestria.quest), a persistent AI RPG by a solo developer.
 
 ## Connect

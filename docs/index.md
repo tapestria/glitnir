@@ -2,7 +2,7 @@
 title: "Glitnir: RPG Tools"
 description: >-
   Play fifth edition (5e) with your AI assistant as the Game Master. Glitnir rolls the dice,
-  runs the fights and remembers your characters. Free for one campaign with two characters.
+  runs the fights and remembers your characters. Free for one campaign with four characters.
 hide:
   - navigation
   - toc
@@ -121,7 +121,7 @@ More tools are planned.
 
 ## What it costs { #free-to-use }
 
-Glitnir is free for one campaign at a time with two living characters. The Glitnir plan raises that to
+Glitnir is free for one campaign at a time with four living characters. The Glitnir plan raises that to
 50 campaigns with six each, for 3 USD a month plus tax where it applies. [See pricing](https://tapestria.quest/pricing).
 
 Glitnir is made by [Tapestria](https://tapestria.quest), a persistent AI RPG by a solo developer. It is
