@@ -65,7 +65,7 @@ goblin." Claude calls Glitnir, and Glitnir answers like this:
 ``` { .text .reply }
 Brom casts Sacred Flame.
 Goblin Minion 1 rolls a dex save: 9 vs DC 13 (Sacred Flame), fails.
-Goblin Minion 1 takes 4 radiant damage.
+Goblin Minion 1 takes 4 radiant damage (now Bloodied).
 Goblin Minion 2's turn begins.
 Goblin Minion 2 attacks Brom: rolls 16, hits.
 Brom takes 4 piercing damage.
@@ -84,16 +84,19 @@ what Brom does next.
 
 ## What it keeps track of
 
+- **The story:** what the campaign is about, its acts and scenes, and what happened so far. Claude
+  writes it, and Glitnir keeps it for the next chat. Or take one of three
+  [ready adventures](play.md#ready-adventures).
 - **Characters** from level 1 to 20: Hit Points, Armor Class, skills, spells, spell slots and
   features. Make one all at once or one question at a time, and correct it by saying only what
   changes.
 - **NPCs:** the guard, the merchant, the companion and the villain, with their wounds, belongings
   and secrets. They can fight against you or at your side, and even join the party.
 - **Belongings:** gold, equipment and magic items, including new ones that Claude invents.
-- **Fights** against more than 300 monsters, on [21 maps](maps/index.md), from an open field to a
-  ship's deck or the rooftops of a town. Glitnir plays the monsters, who go for whoever they can
-  reach, and your allies. You choose what your heroes do, and the fight stops to ask you when Shield
-  or Counterspell could answer a foe.
+- **Fights** against more than 300 monsters, on [28 maps](maps/index.md), from an open field to a
+  ship's deck, a desert bazaar or a market under the earth. Glitnir plays the monsters, who go for
+  whoever they can reach, and your allies. You choose what your heroes do, and the fight stops to ask
+  you when a Reaction such as Shield, Counterspell or Uncanny Dodge could help.
 - **Your own items and monsters:** what Claude makes for you stays on your account, ready for
   your next campaign.
 - **Campaigns:** say "Continue my campaign" in another chat and go on, even in the middle of a
@@ -108,8 +111,8 @@ what Brom does next.
   gets the rules text to apply.
 - In a fight, the action comes last: casting a spell with it ends the turn, and so does a
   character's only attack. Move and use your Bonus Action first.
-- Readied actions aren't played, and neither are most Reactions besides Shield, Counterspell and
-  Opportunity Attacks.
+- Readied actions aren't played, and neither are most Reactions. The
+  [Play page](play.md#reactions) names the seven that are.
 - Claude can't draw its own maps. Light and doors that open or close aren't part of the ready ones.
 - Experience points, homebrew spells and homebrew classes aren't kept.
 - Only Claude's own apps can sign in.

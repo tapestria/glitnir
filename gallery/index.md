@@ -2,7 +2,7 @@
 title: Free battle maps for 5e
 description: >-
   {{ maps|length }} free top-down battle maps for fifth edition (5e): tavern, forest road, cave, ship,
-  castle, crypt and more. Save them, or fight on them in Claude.
+  castle, crypt, desert and more. Save them, or fight on them in Claude.
 hide:
   - navigation
   - toc
@@ -40,13 +40,13 @@ same squares, so you can keep it open beside the chat.
 ## What the words mean
 
 Walls
-:   They block the way and the view. So do trees, pillars and other solid things.
+:   They block the way and the view. So do trees, pillars, tents and other solid things.
 
 Low cover
 :   Tables, crates, boulders and broken pillars. They give half cover, and you can cross them.
 
 Slow ground
-:   Brush, mud, water and rubble. Every foot through it costs two.
+:   Brush, mud, water, sand, webs and rubble. Every foot through it costs two.
 
 Heights
 :   You go up and down by stairs, ladders and ramps only. Height counts as distance.

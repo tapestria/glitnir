@@ -61,6 +61,41 @@ Add a level 5 elf wizard who knows Fireball to my campaign. Then three wolves ch
 What does Fireball do in the fifth edition rules if I cast it with a level 5 slot? Roll its damage.
 ```
 
+## The story
+
+Claude tells the story, and Glitnir keeps its plan. So a later chat goes on with the same people, the
+same secrets and the same trouble. The plan has three parts:
+
+- **The premise** is what you may know: the place, the trouble, the mood and what should stay out.
+- **The acts** are the large questions of the story. Each one has a way to end.
+- **The scenes** are planned a few at a time. When one begins, Claude gets its notes and the secrets
+  of the people in it. When it is over, Claude can note what came of it.
+
+Say what you like, and let Claude write the rest:
+
+``` { .text .prompt }
+Plan a story for my campaign: a quiet harbor town, a missing lighthouse keeper, nothing too dark. Don't tell me the secrets.
+```
+
+The secrets aren't locked. Whoever opens the tool calls in the chat can read them, so don't peek.
+
+### Ready adventures
+
+Three adventures are ready to play, each for one evening. They come with their scenes, people with
+secrets, fights that fit the size of your party, and four finished heroes to choose from. Every scene
+can be won by talking, by a trick or by a fight.
+
+- **No Rings at Pennyford** (level 1, light): on the day of a wedding the rings are gone, and two
+  families are rolling up their sleeves.
+- **The Quiet Guests of Eelwick** (level 2, eerie): in a village of eel fishers the drowned walk home
+  at dusk, sit down at their old tables and say nothing.
+- **No Light on Tarrow Pass** (level 3, bold): two hundred travellers are on a mountain pass in a
+  snowy night, and the fire that guides them is out.
+
+``` { .text .prompt }
+Start the ready adventure "No Rings at Pennyford" for me, and show me its ready heroes.
+```
+
 ## Make a character
 
 Tell Claude who you want to play, and let it pick the rest. Or decide everything yourself:
@@ -94,6 +129,26 @@ Vero the gate guard likes us. Save her as an NPC. Then two goblins attack, and s
 When an NPC should travel with you as a hero that you play, ask Claude to let them join the party.
 They get a class, and keep their wounds, belongings and money.
 
+## Reactions
+
+When a hero could use one of these Reactions, the fight stops and asks you:
+
+- **Shield** and **Counterspell**, for whoever can cast them.
+- **Deflect Attacks**, for a Monk.
+- **Uncanny Dodge**, for a Rogue of level 5 or higher.
+- **Superior Hunter's Defense**, for a Ranger who is a Hunter of level 15 or higher.
+- **Stone's Endurance**, for a Goliath.
+
+Opportunity Attacks happen by themselves, and they use up the Reaction. A hero can hold them back to
+keep it for one of the others:
+
+``` { .text .prompt }
+Mira makes no Opportunity Attacks for now. She keeps her Reaction for Shield.
+```
+
+Readied actions and most other Reactions, such as Feather Fall, aren't played. Hellish Rebuke is cast
+on the caster's next turn.
+
 ## Continue in another chat
 
 Say "Continue my campaign". Claude finds it on your account, even in the middle of a fight. Only
@@ -106,16 +161,17 @@ you made stay on your account.
 
 ## What Glitnir keeps track of
 
+- **The story:** its premise, acts and scenes, and what came of them.
 - **Characters** from level 1 to 20: Hit Points, Armor Class, skills, spells, spell slots and
   features.
+- **Spells that last:** eight spells of an hour or longer, such as Mage Armor, Aid and Death Ward,
+  count from one fight to the next. A Short Rest takes one hour off them, and a Long Rest ends them.
 - **NPCs:** a stat block, an attitude, a description, secrets, wounds, belongings and money.
 - **Belongings:** gold, equipment and magic items, including new ones that Claude invents.
-- **Fights** against more than 300 monsters, on [21 maps](maps/index.md), from an open field or a
-  tavern to a ship's deck, a gorge with a bridge or the rooftops of a town. On nine of them the ground
-  has different heights. Glitnir plays the monsters and your allies. You choose what your heroes do.
+- **Fights** against more than 300 monsters, on [28 maps](maps/index.md), from an open field or a
+  tavern to a ship's deck, a desert oasis or the rooftops of a town. On twelve of them the ground has
+  different heights. Glitnir plays the monsters and your allies. You choose what your heroes do.
   Monsters go for whoever they can reach, so a hero who holds a door takes the blows.
-- **Reactions:** when Shield or Counterspell could answer a foe, the fight stops and asks you.
-  Opportunity Attacks happen by themselves. Readied actions and most other Reactions aren't played.
 - **Your own items and monsters:** they stay on your account, so every campaign of yours can use
   them.
 - **Rulings:** when the rules can't decide something, Claude can, and the reply says so.

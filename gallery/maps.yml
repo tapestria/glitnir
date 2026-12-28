@@ -143,7 +143,40 @@ maps:
     - {name: Hill Giant, cr: "5", why: throws its trash across the gorge}
   start: Start a fight on the gorge bridge map with an ogre and six scouts.
   level: 4
-  similar: [river-crossing, rooftops]
+  similar: [red-canyon, river-crossing]
+
+- name: red-canyon
+  title: Red canyon
+  group: Outdoors
+  squares: [24, 12]
+  about: One 10 ft bridge over a deep desert gorge, rocks for cover.
+  alt: >-
+    Battle map of a red desert canyon, seen from above. A wide wooden bridge crosses a gorge with dark
+    green water, between sand and red rock, with boulders, two dead trees, bones and a crate of fruit.
+  place: >-
+    A gorge between walls of red rock, with dark water far down. One wooden bridge leads over it.
+    Somebody has left a crate of fruit, a barrel and a few baskets on the heroes' side. On the other
+    side boulders stand near the end of the bridge, and they are not the only thing there.
+  walls: Red rock at the edges and 2 dead trees.
+  cover: 8 squares. Six boulders, a crate and a barrel.
+  slow: None you can walk on. Nobody can enter the gorge.
+  heights: Both sides are level. The gorge is 20 ft deep, and nobody climbs or jumps down.
+  fight:
+    - "The bridge is the only way across, and it is 10 ft wide. Two fighters side by side can close it, at either end."
+    - "Four boulders stand close to the far end of the bridge. From behind them the foes shoot at everyone who comes over."
+    - "The two sides see each other across the gorge. On your side only a crate and a barrel stand in the open, so a long fight with bows is better for the foes."
+  hooks:
+    - "The fruit in the crate is fresh, and the nearest orchard is nine days away."
+    - "The bridge was built two hundred years ago for a single caravan, which never paid the toll. Tonight somebody has come to collect it."
+    - "Since the new moon the river down there runs the other way. The towns at its two ends have each hired somebody to do something about it."
+  foes:
+    - {name: Bandit, cr: "1/8", why: "with a crossbow, behind every boulder"}
+    - {name: Death Dog, cr: "1", why: "two heads, and both are hungry"}
+    - {name: Bandit Captain, cr: "2", why: takes the toll}
+    - {name: Stone Giant, cr: "7", why: throws boulders from the other side}
+  start: Start a fight on the red canyon map with a bandit captain, a death dog and six bandits.
+  level: 3
+  similar: [gorge-bridge, deep-gate]
 
 - name: swamp
   title: Swamp
@@ -207,7 +240,40 @@ maps:
     - {name: Bandit Captain, cr: "2", why: the one with the map}
   start: Start a fight on the camp map with a bandit captain and six bandits.
   level: 2
-  similar: [castle-courtyard, forest-road]
+  similar: [oasis-camp, castle-courtyard]
+
+- name: oasis-camp
+  title: Oasis camp
+  group: Outdoors
+  squares: [24, 14]
+  about: A desert camp behind a slow pool, palms and tents for hiding.
+  alt: >-
+    Battle map of a desert oasis, seen from above. A blue-green pool lies among palms and bushes, with
+    a stone sphinx and a broken column on the left and three tents, a campfire and a table on the right.
+  place: >-
+    A pool in the desert, with palms all around it. Somebody has put up three tents on the far side,
+    lit a fire and laid out cushions for guests. The heroes come out of the sand on the left, near a
+    stone sphinx that nobody has dug out for a long time.
+  walls: 6 palms, 3 tents, the sphinx and 4 red rocks.
+  cover: 21 squares. Boulders, cacti, bushes at the water, a broken column and the tables of the camp.
+  slow: 50 squares. The pool, loose sand, dry shrubs and the campfire.
+  heights: All on one level.
+  fight:
+    - "The pool lies between the two sides. In the water you move at half speed, and the dry ways around it, above and below, are hardly longer."
+    - "The foes start 80 ft away or more, so archers and spellcasters get the first word."
+    - "The tents and the palms block the view. When there are many foes, some of them start out of sight."
+  hooks:
+    - "There are cushions for six guests around the table, and the heroes' names are sewn on them."
+    - "The pool is not on any map, and the camels refuse to drink from it. The people in the tents have stopped asking why."
+    - "Every caravan that rests here arrives a day before it left. A merchant would like to do it once more, and will pay well for company."
+  foes:
+    - {name: Tough, cr: "1/2", why: guards the tents}
+    - {name: Spy, cr: "1", why: "sells water, and what the last guests talked about"}
+    - {name: Giant Scorpion, cr: "3", why: comes out when the sand cools}
+    - {name: Lamia, cr: "4", why: the one who invites the guests}
+  start: Start a fight on the oasis camp map with a lamia and three toughs.
+  level: 4
+  similar: [camp, red-canyon]
 
 - name: hilltop-ruin
   title: Hilltop ruin
@@ -305,7 +371,40 @@ maps:
     - {name: Guard Captain, cr: "4", why: calls the guards and means it}
   start: Start a fight on the town street map with a guard captain and six guards.
   level: 4
-  similar: [rooftops, tavern]
+  similar: [bazaar-street, tavern]
+
+- name: bazaar-street
+  title: Bazaar street
+  group: Town and sea
+  squares: [26, 14]
+  about: Long market street full of stalls, two stairs to 10 ft roofs.
+  alt: >-
+    Battle map of a desert bazaar, seen from above. Stalls with striped awnings stand along a street
+    with a fountain, two stone sphinxes and two palms, between two rows of flat roofs joined by planks.
+  place: >-
+    A market street in a desert town. The stalls are full of fruit, bread, fish and cheese, and two
+    stone sphinxes look down the street. People live on the flat roofs on both sides, with beds,
+    cushions and pots of plants. The heroes come in from the left.
+  walls: The fountain, 2 stone sphinxes and 2 palms.
+  cover: "68 squares. Stalls, crates, tables and pots: 45 squares in the street and 23 on the roofs."
+  slow: 2 squares. Two heaps of rubble.
+  heights: The roofs are 10 ft up. One stair leads to the upper row of roofs and one to the lower row.
+  fight:
+    - "The sphinxes and the fountain stand in the middle of the street. They block the view, so at first the two sides hardly see each other."
+    - "The stair to the upper roofs is near the heroes, the other one is nearer to the foes. Planks, 5 ft wide, lead from roof to roof."
+    - "Name more than ten foes, and the first one starts on a roof."
+  hooks:
+    - "Everything on the market costs half today, and no merchant wants to say what happens tomorrow."
+    - "One of the sphinxes asked a riddle last night. The whole street has been arguing about the answer since."
+    - "A carpet has run away from its seller. It has picked the heroes to hide behind."
+  foes:
+    - {name: Bandit, cr: "1/8", why: picks a pocket first and a fight later}
+    - {name: Spy, cr: "1", why: watches from the roofs}
+    - {name: Mimic, cr: "2", why: one crate too many}
+    - {name: Tough Boss, cr: "4", why: collects the rent from every stall}
+  start: Start a fight on the bazaar street map with a spy and ten bandits.
+  level: 2
+  similar: [rooftops, mushroom-market]
 
 - name: rooftops
   title: Rooftops
@@ -337,7 +436,7 @@ maps:
     - {name: Assassin, cr: "8", why: the reason not to stand in the light}
   start: Start a fight on the rooftops map with two spies and five bandits.
   level: 2
-  similar: [town-street, gorge-bridge]
+  similar: [town-street, bazaar-street]
 
 - name: ship-deck
   title: Ship deck
@@ -531,7 +630,73 @@ maps:
     - {name: Mummy, cr: "3", why: the old priest objects}
   start: Start a fight on the temple hall map with a cultist fanatic and six cultists.
   level: 2
-  similar: [crypt, throne-room]
+  similar: [spider-temple, crypt]
+
+- name: buried-temple
+  title: Buried temple
+  group: Castles and temples
+  squares: [22, 12]
+  about: "Under desert sand: an antechamber, then a hall of pillars and tombs."
+  alt: >-
+    Battle map of a temple under the desert, seen from above. A small room with drifts of sand opens
+    into a large hall with four pillars, two stone statues, a carpet, two golden tombs and a heap of gold.
+  place: >-
+    Two rooms of pale stone that the desert has covered. In the first one, where the heroes start, lie
+    sand, bones and a ladder. The second is a large hall, with two golden tombs between two statues and
+    a heap of gold behind them. In both of them the lamps are lit.
+  walls: The two rooms, 4 pillars and 2 statues.
+  cover: 10 squares. Two fallen columns, two tombs and two fire bowls.
+  slow: 12 squares. Sand in the first room, and the heap of gold.
+  heights: All on one level.
+  fight:
+    - "The gap between the two rooms is 20 ft wide, and both sides have to use it. A fallen column right behind it gives half cover."
+    - "The pillars and the statues hide parts of the hall. From the first room you don't see everyone who is in there."
+    - "The gold is slow ground. Whoever runs for it moves at half speed just when everybody is looking."
+  hooks:
+    - "The dust on the floor is a thousand years old and has no footprints in it. The lamps were lit this evening."
+    - "Every coin in the heap shows the face of somebody who is still alive."
+    - "Two explorers pay for the digging. Each of them says in private that the other one must never see the second tomb."
+  foes:
+    - {name: Skeleton, cr: "1/4", why: "the builders, still at work"}
+    - {name: Gargoyle, cr: "2", why: one statue too many}
+    - {name: Giant Scorpion, cr: "3", why: came in with the sand}
+    - {name: Mummy, cr: "3", why: counts the gold every night}
+  start: Start a fight on the buried temple map with a mummy and four skeletons.
+  level: 3
+  similar: [crypt, spider-temple]
+
+- name: spider-temple
+  title: Spider temple
+  group: Castles and temples
+  squares: [24, 13]
+  about: Webbed temple on a causeway, with slow black water on both sides.
+  alt: >-
+    Battle map of a temple in a cave, seen from above. A floor of dark tiles with eight pillars, an
+    altar, a glowing blue circle, webs and bundles of white silk lies between two halves of a dark lake.
+  place: >-
+    A temple in a cave, on a strip of stone with dark water on both sides. Two large webs hang by the
+    altar. Two long bundles of silk lie by the pillars, each big enough for a person. The heroes
+    come in at the lower end, and somebody is already standing at the altar.
+  walls: The rock around the cave and 8 pillars.
+  cover: 10 squares. The altar, two bundles of silk, two fire bowls and two crystals.
+  slow: 70 squares. The water on both sides, and the two webs.
+  heights: All on one level.
+  fight:
+    - "The two sides start close together, with the altar at the foes' end. Fast foes reach you in their first turn."
+    - "The water is the way around the pillars, for both sides, and every foot through it costs two."
+    - "The webs are slow ground too. Between them is a clear gap, 10 ft wide, right behind the altar."
+  hooks:
+    - "One of the bundles is still moving. The other one talks, and it knows the heroes by name."
+    - "The priests left long ago. The spiders still keep the hours: at midnight they all turn to the altar and wait."
+    - "A weaver in the town sells the finest silk in the land. Now the ones who make it want to be paid."
+  foes:
+    - {name: Giant Wolf Spider, cr: "1/4", why: hunts without a web}
+    - {name: Giant Spider, cr: "1", why: made the two by the altar}
+    - {name: Phase Spider, cr: "3", why: looks in from the world next door}
+    - {name: Drider, cr: "6", why: the one they pray to}
+  start: Start a fight on the spider temple map with a drider and two giant spiders.
+  level: 5
+  similar: [temple-hall, buried-temple]
 
 # ---------------------------------------------------------------- underground
 
@@ -565,7 +730,7 @@ maps:
     - {name: Roper, cr: "5", why: looks like one more stalagmite}
   start: Start a fight on the cave map with an ettercap and two giant spiders.
   level: 3
-  similar: [mine, dungeon-rooms]
+  similar: [mushroom-market, mine]
 
 - name: mine
   title: Mine
@@ -629,7 +794,7 @@ maps:
     - {name: Wight, cr: "3", why: commands the rest}
   start: Start a fight on the crypt map with a wight and four ghouls.
   level: 4
-  similar: [temple-hall, dungeon-rooms]
+  similar: [buried-temple, dungeon-rooms]
 
 - name: dungeon-rooms
   title: Dungeon
@@ -694,3 +859,69 @@ maps:
   start: Start a fight on the sewer map with a wererat and six giant rats.
   level: 2
   similar: [mine, crypt]
+
+- name: deep-gate
+  title: Underground gate
+  group: Underground
+  squares: [24, 12]
+  about: "An underground city's gate: foes hold it behind one 10 ft bridge."
+  alt: >-
+    Battle map of the gate of an underground city, seen from above. A stone bridge leads over a black
+    chasm, from a cave with glowing crystals and mushrooms to a paved hall with a purple star carpet.
+  place: >-
+    A dark cave with glowing mushrooms and crystals, and then a chasm with one stone bridge over it. On
+    the other side is a hall of cut stone, with fire bowls and a silver star on the carpet. The heroes
+    stand in the cave. The guards of the city stand in the hall, and they can see the whole bridge.
+  walls: The rock of the cave, and the walls of the hall.
+  cover: 10 squares. Two low walls, four crystals and two fire bowls.
+  slow: None you can walk on. Nobody can enter the chasm.
+  heights: Both sides are level. The chasm is 20 ft deep, and nobody climbs or jumps down.
+  fight:
+    - "The bridge is the only way across. It is 10 ft wide and 30 ft long, with nothing on it to hide behind."
+    - "Two low walls stand just behind the bridge, with a gap between them. They give the guards half cover, but you can cross them."
+    - "The two sides see each other across the chasm. On the heroes' side only two crystals give cover, and they stand far from the bridge."
+  hooks:
+    - "The gate has stood open for a week, and nobody in the city remembers how to close it. Something outside has noticed."
+    - "Everybody may enter the city for the price of one secret. The guard who writes them down would like to leave, and knows too much."
+    - "A voice in the chasm counts everyone who crosses the bridge. Yesterday it counted one more than anybody saw."
+  foes:
+    - {name: Warrior Infantry, cr: "1/8", why: stands in a row behind the low walls}
+    - {name: Azer Sentinel, cr: "2", why: likes the place by the fire bowls}
+    - {name: Bugbear Stalker, cr: "3", why: grabs the first one off the bridge}
+    - {name: Shield Guardian, cr: "7", why: has stood here since the city was built}
+  start: Start a fight on the deep gate map with two azer sentinels and six warrior infantry.
+  level: 4
+  similar: [red-canyon, mushroom-market]
+
+- name: mushroom-market
+  title: Mushroom market
+  group: Underground
+  squares: [26, 15]
+  about: "An underground market: giant mushrooms block sight, stalls give cover."
+  alt: >-
+    Battle map of a market in a cave, seen from above. Stalls with purple awnings stand on a paved
+    square among giant purple and green mushrooms, with crystals, lanterns and dark water in two corners.
+  place: >-
+    A market in a cave, lit by lanterns and glowing crystals. The stalls sell fish, cheese, bread and
+    fruit that is mostly purple, and a huge mushroom grows in the middle of the square. The heroes start
+    on the left, by a large carpet.
+  walls: The rock of the cave and 6 giant mushrooms.
+  cover: 37 squares. Four stalls, two racks of goods, two crates, a round table and three crystals.
+  slow: 17 squares. Dark water in two corners.
+  heights: All on one level.
+  fight:
+    - "The mushroom in the middle is 15 ft wide. It hides most of the foes from the heroes, and the heroes from them."
+    - "You can go around it above and below. Both ways lead past stalls, which give half cover and can be crossed."
+    - "The other five mushrooms block the view as well, so archers have to move to find a target."
+  hooks:
+    - "People pay with memories here. One stall has a memory of one of the heroes, who never sold it."
+    - "The big mushroom lets go of its spores once in a hundred years. The merchants know the date, and today everything has to go."
+    - "Somebody sells a street map of the heroes' home town. It shows a door that isn't there yet."
+  foes:
+    - {name: Violet Fungus, cr: "1/4", why: not one of the goods}
+    - {name: Grick, cr: "2", why: waits in the rocks for the last customer}
+    - {name: Doppelganger, cr: "3", why: sells to you with your friend's face}
+    - {name: Night Hag, cr: "5", why: "has the best stall, and the worst prices"}
+  start: Start a fight on the mushroom market map with a doppelganger and four toughs.
+  level: 4
+  similar: [cave, bazaar-street]

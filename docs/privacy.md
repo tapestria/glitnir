@@ -19,17 +19,19 @@ your password, name or email: it gets only the account's id. Your AI app sends u
 needs, never your whole conversation. We save:
 
 - **Your account's id**, with each campaign you begin.
-- **Your campaign:** its name and code, the characters and NPCs with their equipment and Hit Points,
-  the NPCs' descriptions and secrets, any fight in progress, and the items, monsters, house rules
-  and rulings your assistant makes, with the short texts it writes for them. Also when the campaign
-  was created and last changed.
+- **Your campaign:** its name and code, the characters and NPCs with their equipment, Hit Points and
+  spells still active, the NPCs' descriptions and secrets, any fight in progress, and the items,
+  monsters, house rules and rulings your assistant makes, with the short texts it writes for them.
+  Also its story plan: the premise and the truth behind it, the acts, the scenes with their secrets,
+  what ties the characters to it and what happened so far. And when the campaign was created and last changed.
 - **Items and monsters you made**, with your account, apart from any one campaign.
 - **A technical log:** for each call, the time, the tool, whether it worked, how long it took and
   part of a fingerprint of the campaign's code. It never has your account, the code, your characters
   or what was said.
 - **Your message, if you write to us:** your email address and what you send.
 
-Please don't put personal information about yourself or others in names or descriptions.
+Please don't put personal information about yourself or others in names, descriptions or
+the story.
 
 ## How we use it
 
@@ -73,4 +75,4 @@ which is how we know that they are yours. We aim to reply within 30 days.
 For privacy, support and security reports:
 [support@tapestria.quest](mailto:support@tapestria.quest)
 
-Last updated: 25 December 2026
+Last updated: 28 December 2026
