@@ -1,14 +1,14 @@
 ---
 title: Privacy policy
 description: >-
-  What the Glitnir server at mcp.tapestria.quest collects, who handles it and how to delete it.
+  What the Glitnir server at mcp.tapestria.quest and this website collect, who handles it and how to delete it.
 ---
 
 # Glitnir privacy policy
 
 Glitnir is a rules server that AI apps such as Claude can use to play tabletop adventures. It is run
 by [Tapestria](https://tapestria.quest), an independent project by a solo developer in Brazil. This
-policy covers the server at mcp.tapestria.quest. It doesn't cover our game, which has
+policy covers the server at mcp.tapestria.quest and [this website](#this-website). It doesn't cover our game, which has
 [its own privacy notice](https://tapestria.quest/privacy).
 
 ## What we collect
@@ -55,12 +55,25 @@ Signing in sets a cookie that keeps you signed in on that page for 30 days, or u
 We save a fingerprint of it with your account's id. Another cookie, for the sign-in itself, lasts 10 minutes.
 There are no other cookies, and none that follow you.
 
+## This website
+
+If you accept cookies on glitnir.tapestria.quest, Google Analytics counts the pages you read, the
+links you follow to other sites, what you type in the site's search, the site you came from, your
+approximate location (city level), and your browser and device. Its cookies are shared with
+tapestria.quest, so we can see that a visit went on to our game. We never connect it with your
+account or your campaigns.
+
+Until you accept, nothing is sent to Google and no cookie is set. To change your mind, open the
+<a href="#__consent">cookie settings</a>.
+
 ## Who else handles it
 
 - **Clerk** keeps the accounts and signs you in. It has your email address and sign-in details.
 - **DigitalOcean** hosts the server and its backups, in the United States.
 - **Cloudflare** carries the traffic between your AI app, or a browser that shows a fight, and the server. Everything sent passes
   through it, and it handles technical data such as IP addresses to do so.
+- **Google** runs the analytics of this website, only if you accept cookies.
+- **GitHub** hosts this website, and handles technical data such as IP addresses to do so.
 - **Our email provider** keeps the messages you send us.
 - **Your AI app**, such as Claude, handles your conversation under its own privacy policy.
 
