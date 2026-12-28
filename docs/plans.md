@@ -7,9 +7,6 @@ description: >-
 
 # What each plan includes
 
-The limits aren't on yet and the Glitnir plan hasn't started: for now, every account can keep up to 50
-campaigns, each with up to 6 living characters.
-
 - **Free:** 1 campaign at a time, with 2 living characters in it.
 - **Glitnir plan:** up to 50 campaigns, each with up to 6 living characters.
 

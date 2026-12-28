@@ -9,9 +9,11 @@ description: >-
 
 ## What does it cost?
 
-Glitnir is free to use, with an AI app that you already have. Rules questions and dice need no
-Tapestria account. To save a campaign you sign in with a free [Tapestria](https://tapestria.quest)
-account.
+Glitnir is free for one campaign at a time with two living characters. The Glitnir plan costs 3 USD a
+month, plus tax where it applies, and raises that to 50 campaigns with six living characters each. You
+also need an AI app. Rules questions and dice have no limit.
+
+The page [What each plan includes](plans.md) says what counts, and what happens when a plan ends.
 
 ## Which apps does it work with?
 

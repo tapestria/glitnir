@@ -2,7 +2,7 @@
 title: "Glitnir: RPG Tools"
 description: >-
   Play fifth edition (5e) with your AI assistant as the Game Master. Glitnir rolls the dice,
-  runs the fights and remembers your characters. Free to use.
+  runs the fights and remembers your characters. Free for one campaign with two characters.
 hide:
   - navigation
   - toc
@@ -119,10 +119,13 @@ asks what Brom does next.
 
 More tools are planned.
 
-## Free to use
+## What it costs { #free-to-use }
 
-Glitnir is free to use. It is made by [Tapestria](https://tapestria.quest), a persistent AI RPG
-by a solo developer. It is built on [Doomring](https://doomring.tapestria.quest/), the 5e rules
-engine for Python, which is open source.
+Glitnir is free for one campaign at a time with two living characters. The Glitnir plan raises that to
+50 campaigns with six each, for 3 USD a month plus tax where it applies.
+
+Glitnir is made by [Tapestria](https://tapestria.quest), a persistent AI RPG by a solo developer. It is
+built on [Doomring](https://doomring.tapestria.quest/), the 5e rules engine for Python, which is open
+source.
 
 The name comes from Norse myth: Glitnir is the hall of Forseti, where disputes are settled.

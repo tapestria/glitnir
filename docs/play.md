@@ -7,7 +7,7 @@ description: >-
 
 # Connect and play
 
-Glitnir is a free rules referee for fifth edition adventures. Your AI assistant tells the story and
+Glitnir is a rules referee for fifth edition adventures. Your AI assistant tells the story and
 plays the people in it. Glitnir rolls the dice, does the arithmetic, runs the fights and remembers your
 characters. It is built on [Doomring](https://doomring.tapestria.quest/), the 5e rules engine for
 Python. You sign in with a free [Tapestria](https://tapestria.quest) account, so that your

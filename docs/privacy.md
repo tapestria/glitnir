@@ -30,6 +30,7 @@ an anonymous id for you and for the conversation and your rough location. We don
 - **A technical log:** for each call, the time, the tool, whether it worked, how long it took and
   part of a fingerprint of the campaign's code. It never has your account, the code, your characters
   or what was said.
+- **If you have the Glitnir plan:** your account's id is also on a list of the accounts that have it.
 - **Your message, if you write to us:** your email address and what you send.
 
 Please don't put personal information about yourself or others in names, descriptions or
@@ -73,6 +74,9 @@ Until you accept, nothing is sent to Google and no cookie is set. To change your
 - **DigitalOcean** hosts the server and its backups, in the United States.
 - **Cloudflare** carries the traffic between your AI app, or a browser that shows a fight, and the server. Everything sent passes
   through it, and it handles technical data such as IP addresses to do so.
+- **Creem** sells the Glitnir plan and handles the payment. The
+  [privacy notice of our main website](https://tapestria.quest/privacy) says what it gets and what we keep
+  about a purchase.
 - **Google** runs the analytics of this website, only if you accept cookies.
 - **GitHub** hosts this website, and handles technical data such as IP addresses to do so.
 - **Our email provider** keeps the messages you send us.
