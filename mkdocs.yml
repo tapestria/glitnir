@@ -65,6 +65,7 @@ hooks:
 
 watch:
   - gallery
+  - stores.yml
 
 validation:
   anchors: warn

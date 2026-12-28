@@ -16,8 +16,11 @@ campaigns are there in every chat. Rules questions and dice work without one.
 ## Connect
 
 Glitnir is an MCP server: a set of tools that you add to your AI app. There is nothing to download.
-Choose your app: [Claude](#claude), [ChatGPT](#chatgpt) or [another one](#another-app). This is the
-address of the server, for every app that asks for one:
+Choose your app:
+
+<!-- stores -->
+
+This is the address of the server, for every app that asks for one:
 
 ``` { .text .address }
 https://mcp.tapestria.quest/mcp
@@ -25,9 +28,7 @@ https://mcp.tapestria.quest/mcp
 
 ### Claude
 
-[Add to Claude](https://claude.ai/plugins/id/plugin_01D8Yafyrtrq96c4gSrXHQMQ){ .button .primary }
-
-1. Open Glitnir's page in Claude with the button, and add it.
+1. Press **Add to Claude** above, and add Glitnir on the page that opens.
 2. In a new chat, press **+**, choose **Connectors** or **Plugins**, and turn Glitnir on. Then ask
    for a game. Claude asks you to sign in when the first campaign begins.
 

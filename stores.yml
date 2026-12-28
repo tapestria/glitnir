@@ -1,0 +1,15 @@
+# The apps where Glitnir can be added. Every page with the line "<!-- stores -->" shows a button for
+# each, in this order. `status` picks the button's text:
+#   listed    "Add to NAME", and `link` is Glitnir's page in the app's own directory
+#   by-hand   "Set up in NAME", and `link` is the app's steps on the Play page
+#   untested  NAME alone, on a quieter button
+# Plain names only: Anthropic and OpenAI allow their logos and badges only with their permission.
+- name: Claude
+  link: https://claude.ai/plugins/id/plugin_01D8Yafyrtrq96c4gSrXHQMQ
+  status: listed
+- name: ChatGPT
+  link: play.md#chatgpt
+  status: by-hand
+- name: Another MCP app
+  link: play.md#another-app
+  status: untested

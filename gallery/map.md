@@ -22,8 +22,8 @@ hide:
 <img src="{{ map.large.url }}" srcset="{{ map.large.url }} {{ map.large.width }}w, {{ map.picture.url }} {{ map.picture.width }}w" sizes="(min-width: 72em) 1088px, 95vw" width="{{ map.picture.width }}" height="{{ map.picture.height }}" alt="{{ map.alt|e }}" fetchpriority="high">
 </figure>
 
-[Connect your AI app](../play.md#connect){ .button .primary }
-[Add to Claude]({{ add }}){ .button }
+<!-- stores -->
+
 <a class="button" href="{{ map.picture.url }}" download="glitnir-{{ map.name }}.webp">Save the picture</a>
 
 {{ use }}

@@ -15,12 +15,8 @@ Glitnir isn't tied to one app. Its address is:
 https://mcp.tapestria.quest/mcp
 ```
 
-- **Claude:** open [Glitnir's page in Claude](https://claude.ai/plugins/id/plugin_01D8Yafyrtrq96c4gSrXHQMQ)
-  and add it.
-- **ChatGPT:** [add it as a custom MCP server](https://glitnir.tapestria.quest/play/#chatgpt).
-- **Another app:** [what it needs](https://glitnir.tapestria.quest/play/#another-app).
-
-Rules questions and dice work without an account. Saved campaigns need a sign-in.
+The [Play page](https://glitnir.tapestria.quest/play/) has the steps for Claude, ChatGPT and other
+apps. Rules questions and dice work without an account. Saved campaigns need a sign-in.
 
 ## Links
 
@@ -45,6 +41,10 @@ The build makes the gallery of battle maps from `gallery/maps.yml`: a page for e
 the overview, the smaller pictures and the sharing images. To add a map, write an entry there and put
 its picture, seen from straight above and without a grid, at `docs/assets/maps/NAME.webp`. The build
 stops when one of the two is missing or the picture doesn't fit the squares.
+
+The buttons for each app where Glitnir can be added come from `stores.yml`. A new app is one entry
+there, and its steps on the Play page. When an app lists Glitnir in its directory, change the entry's
+`link` and `status`, and what the Play and Questions pages say about that app.
 
 All colours, fonts and the logo are set in `docs/assets/brand.css`.
 The site's own pages don't use `icon.png` and `icon-512.png` there: they keep the icon's old addresses

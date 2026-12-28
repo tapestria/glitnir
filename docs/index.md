@@ -18,20 +18,15 @@ Play fifth edition (5e) with your AI assistant as the Game Master. Glitnir rolls
 fights and remembers your characters.
 { .lead }
 
-[Connect your AI app](play.md#connect){ .button .primary }
-[Add to Claude](https://claude.ai/plugins/id/plugin_01D8Yafyrtrq96c4gSrXHQMQ){ .button }
+<!-- stores -->
 
 </div>
 
 ## Connect the app you use
 
 Glitnir is an MCP server: a set of tools that you add to your AI app by its address. It isn't tied to
-one app, and there is nothing to download.
-
-- **Claude:** add it from Claude's directory. [Steps for Claude](play.md#claude)
-- **ChatGPT:** add it as a custom MCP server, on a computer. [Steps for ChatGPT](play.md#chatgpt)
-- **Another app:** not tested, and it can't save campaigns until we let it in.
-  [What it needs](play.md#another-app)
+one app, and there is nothing to download. Choose your app with the buttons above, or read
+[all the steps](play.md#connect). An app that we haven't tested can't save campaigns until we let it in.
 
 Then open a new chat, choose Glitnir there and ask for a game. When your first campaign begins, you
 sign in with a free [Tapestria](https://tapestria.quest) account. Rules questions and dice need no account. The

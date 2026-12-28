@@ -13,7 +13,6 @@ from PIL import Image, ImageOps
 
 HERE = pathlib.Path(__file__).parent
 PICTURES = HERE.parent / "docs/assets/maps"
-ADD = "https://claude.ai/plugins/id/plugin_01D8Yafyrtrq96c4gSrXHQMQ"
 OVERVIEW = "maps/index.md"
 
 SMALL, MIDDLE = (360, 240), (720, 480)  # the cards
@@ -97,7 +96,7 @@ def _cards(depth):
 def add_files(files, config):
     """Add the overview, a page for each map and the smaller pictures. The maps, by their pages."""
     data = _read()
-    shared = {"add": ADD, "use": data["use"], "art": data["art"]}
+    shared = {"use": data["use"], "art": data["art"]}
     groups = [(k, list(g)) for k, g in itertools.groupby(data["maps"], lambda entry: entry["group"])]
     overview = _env.get_template("index.md").render(
         maps=data["maps"], groups=groups, cards=_cards(0), **shared

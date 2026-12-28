@@ -15,8 +15,7 @@ them in your AI app: Glitnir rolls the dice, moves the monsters and knows every 
 a picture for your own table.
 { .lead }
 
-[Connect your AI app](../play.md#connect){ .button .primary }
-[Add to Claude]({{ add }}){ .button }
+<!-- stores -->
 
 {% for name, members in groups %}
 ## {{ name }}

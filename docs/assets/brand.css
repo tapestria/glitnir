@@ -206,6 +206,28 @@ body { font-family: var(--brand-font); }
 .md-typeset .button:hover { border-color: var(--brand-button-hover); }
 .md-typeset .button.primary:hover { background: var(--brand-button-hover); }
 
+/* A button for each app where Glitnir can be added, all of one size. The list is named so precisely to
+   weigh more than Material's own list styles. */
+.md-typeset .stores { max-width: 38rem; margin: 1rem 0; }
+.md-typeset .stores ul:not([hidden]) {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(10.5rem, 100%), 1fr));
+  gap: 0.5rem;
+  margin: 0;
+  list-style: none;
+}
+.md-typeset .stores ul:not([hidden]) li { margin: 0; }
+.md-typeset .stores .button {
+  display: grid;
+  place-content: center;
+  box-sizing: border-box;
+  height: 100%;
+  min-height: 2.4rem;
+  margin: 0;
+  padding-inline: 0.5rem;
+  text-align: center;
+}
+
 /* The front page: the header's linen runs on over the full width, down to a wide hem. */
 .md-main__inner:has(.hero) { max-width: none; margin-top: 0; }
 .md-content:has(.hero) { container-type: inline-size; }
@@ -244,7 +266,7 @@ body { font-family: var(--brand-font); }
   .md-typeset .hero > p:first-child { grid-area: 1 / 2 / 6 / 3; margin: 0; }
   .md-typeset .hero h1 { grid-row: 2; font-size: 2.6em; line-height: 1.15; }
   .md-typeset .hero .lead { grid-row: 3; }
-  .md-typeset .hero > p:last-child { grid-row: 4; margin-bottom: 0; }
+  .md-typeset .hero > .stores { grid-row: 4; margin-bottom: 0; }
   .md-typeset .hero::after { grid-area: 6 / 1 / 7 / 3; margin-top: 1.6rem; }
 }
 
