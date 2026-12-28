@@ -34,6 +34,18 @@ theme:
 
 extra:
   generator: false
+  # The property of tapestria.quest too: filter by hostname. Google's script loads only after Accept.
+  analytics:
+    provider: google
+    property: G-8DBYNMENVL
+  consent:
+    title: Cookies
+    description: >-
+      May we use Google Analytics cookies to see how people find this site and what they read?
+      The site works the same without them. <a href="/privacy/#this-website">Privacy policy</a>
+    actions:
+      - reject
+      - accept
 
 extra_css:
   - assets/brand.css
