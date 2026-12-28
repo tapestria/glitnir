@@ -9,7 +9,7 @@ description: >-
 
 ## What does it cost?
 
-Glitnir is free for one campaign at a time with four living characters. The Glitnir plan costs 3 USD a
+Glitnir is free for three campaigns at a time with four living characters each. The Glitnir plan costs 3 USD a
 month, plus tax where it applies, and raises that to 50 campaigns with six living characters each. You
 also need an AI app. Rules questions and dice have no limit. [See pricing](https://tapestria.quest/pricing).
 
