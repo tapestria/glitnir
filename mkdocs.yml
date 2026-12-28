@@ -70,6 +70,10 @@ watch:
 validation:
   anchors: warn
 
+# For players whom the server sends here once accounts have limits.
+not_in_nav: |
+  /plans.md
+
 nav:
   - Home: index.md
   - Play: play.md
