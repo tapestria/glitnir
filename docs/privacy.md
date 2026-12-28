@@ -109,4 +109,4 @@ which is how we know that they are yours. We aim to reply within 30 days.
 For privacy, support and security reports:
 [support@tapestria.quest](mailto:support@tapestria.quest)
 
-Last updated: 28 December 2026
+Last updated: December 28, 2026
