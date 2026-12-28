@@ -2,21 +2,28 @@
 title: Questions
 description: >-
   Price, supported apps, rules, characters, NPCs, homebrew, data and dice: questions about Glitnir,
-  the 5e Game Master tools for Claude.
+  the 5e Game Master tools for your AI app.
 ---
 
 # Questions
 
 ## What does it cost?
 
-Glitnir is free to use. You need a Claude account.
-Rules questions and dice need no other account. To save a campaign you sign in with a free
-[Tapestria](https://tapestria.quest) account.
+Glitnir is free to use, with an AI app that you already have. Rules questions and dice need no
+Tapestria account. To save a campaign you sign in with a free [Tapestria](https://tapestria.quest)
+account.
 
 ## Which apps does it work with?
 
-Claude's apps. For now, only Claude's own apps can sign in to Glitnir. Support for other
-apps is planned.
+Glitnir is an MCP server, so it isn't tied to one app.
+
+- **Claude:** works, and Glitnir is in Claude's directory. [Steps](play.md#claude)
+- **ChatGPT:** works as a custom MCP server, which you add on a computer. We tested it there on
+  28 December 2026, with a free ChatGPT account. It isn't in ChatGPT's directory yet.
+  [Steps](play.md#chatgpt)
+- **Other apps:** not tested. Rules questions and dice need only support for remote MCP servers. To
+  save campaigns, the app has to sign you in with OAuth, and we have to let it in first.
+  [What an app needs](play.md#another-app)
 
 ## Whose rules are these?
 
@@ -27,7 +34,7 @@ Wizards of the Coast.
 
 ## Do I need a story of my own?
 
-No. Tell Claude the mood and the kind of place you like, and it plans a story. Or start one of three
+No. Say what mood and what kind of place you like, and your assistant plans a story. Or start one of three
 [ready adventures](play.md#ready-adventures), each for one evening. Glitnir keeps the plan, so the story
 goes on in a later chat.
 
@@ -40,13 +47,13 @@ dead.
 
 ## Can NPCs fight at our side?
 
-Yes. Claude can save an NPC, and Glitnir plays them in fights, as a foe or as an ally. Up to six can
+Yes. Your assistant can save an NPC, and Glitnir plays them in fights, as a foe or as an ally. Up to six can
 stand on your side, heroes and allies together. If your heroes fall, the allies fight on. An NPC can
 also join the party as a hero that you play.
 
 ## Can I use homebrew?
 
-Yes, in part. Claude can make new items and new monsters that work in checks and fights. They stay
+Yes, in part. Your assistant can make new items and new monsters that work in checks and fights. They stay
 on your account, so you can use them in other campaigns. You can also give a character a house rule
 where Glitnir would refuse a choice. Homebrew spells and classes aren't supported.
 
@@ -56,19 +63,25 @@ Glitnir saves your account's id, your campaigns with their stories, the items an
 log. Its server never gets your password, name, email or whole conversation. Clerk, the service that
 keeps the accounts, has your email address and sign-in details. We don't sell the data, show ads or
 use it to train AI models. You can delete a campaign, or remove an NPC, or an item or monster you
-made, by asking Claude. The [privacy policy](privacy.md) says who else handles the data and how to
+made, by asking your assistant. The [privacy policy](privacy.md) says who else handles the data and how to
 have all of it deleted.
 
 ## Does the AI cheat?
 
-Rolls, hits, damage and Hit Points that go through Glitnir come from its server, not from Claude.
-Claude still writes the story, and it can make a mistake there. If it rolls or decides a hit by
-itself, say "Use Glitnir for that roll." When Claude overrules the rules, the ruling is marked as
-one.
+Rolls, hits, damage and Hit Points that go through Glitnir come from its server, not from your
+assistant. The assistant still writes the story, and it can make a mistake there. If it rolls or
+decides a hit by itself, say "Use Glitnir for that roll." When it overrules the rules, the ruling is
+marked as one.
 
 ## How is this different from the online game?
 
-Glitnir is a set of tools for your own game in your own Claude chat: you pick the story, and
-Claude runs it. [Tapestria](https://tapestria.quest) is a persistent AI RPG with its own world,
+Glitnir is a set of tools for your own game in your own AI app: you pick the story, and your
+assistant runs it. [Tapestria](https://tapestria.quest) is a persistent AI RPG with its own world,
 played in the browser. The same account opens both, but your Glitnir campaigns aren't part of
 that world.
+
+## Where do I get help?
+
+Write to [support@tapestria.quest](mailto:support@tapestria.quest), and say which AI app you use. Some
+problems have an answer on the Play page, under
+[If something goes wrong](play.md#if-something-goes-wrong).

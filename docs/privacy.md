@@ -6,8 +6,8 @@ description: >-
 
 # Glitnir privacy policy
 
-Glitnir is a rules server that AI apps such as Claude can use to play tabletop adventures. It is run
-by [Tapestria](https://tapestria.quest), an independent project by a solo developer in Brazil. This
+Glitnir is a rules server that AI apps such as Claude and ChatGPT can use to play tabletop adventures.
+It is run by [Tapestria](https://tapestria.quest), an independent project by a solo developer in Brazil. This
 policy covers the server at mcp.tapestria.quest and [this website](#this-website). It doesn't cover our game, which has
 [its own privacy notice](https://tapestria.quest/privacy).
 
@@ -16,7 +16,8 @@ policy covers the server at mcp.tapestria.quest and [this website](#this-website
 You can look up rules and roll dice without an account. To save a campaign you sign in with a
 [Tapestria](https://tapestria.quest) account, the same one that opens our game. The server never sees
 your password, name or email: it gets only the account's id. Your AI app sends us what each tool
-needs, never your whole conversation. We save:
+needs, never your whole conversation. ChatGPT adds technical details of its own to each call, such as
+an anonymous id for you and for the conversation and your rough location. We don't save those. We save:
 
 - **Your account's id**, with each campaign you begin.
 - **Your campaign:** its name and code, the characters and NPCs with their equipment, Hit Points and
@@ -75,7 +76,7 @@ Until you accept, nothing is sent to Google and no cookie is set. To change your
 - **Google** runs the analytics of this website, only if you accept cookies.
 - **GitHub** hosts this website, and handles technical data such as IP addresses to do so.
 - **Our email provider** keeps the messages you send us.
-- **Your AI app**, such as Claude, handles your conversation under its own privacy policy.
+- **Your AI app**, such as Claude or ChatGPT, handles your conversation under its own privacy policy.
 
 We share it with no one else, unless the law requires it.
 

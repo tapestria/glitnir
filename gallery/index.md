@@ -2,7 +2,7 @@
 title: Free battle maps for 5e
 description: >-
   {{ maps|length }} free top-down battle maps for fifth edition (5e): tavern, forest road, cave, ship,
-  castle, crypt, desert and more. Save them, or fight on them in Claude.
+  castle, crypt, desert and more. Save them, or fight on them in your AI app.
 hide:
   - navigation
   - toc
@@ -11,12 +11,12 @@ hide:
 # Free battle maps for 5e
 
 {{ maps|length }} places to fight, seen from above. All of them are built into Glitnir, so you can play on
-them in a chat with Claude: Glitnir rolls the dice, moves the monsters and knows every wall. Or save
+them in your AI app: Glitnir rolls the dice, moves the monsters and knows every wall. Or save
 a picture for your own table.
 { .lead }
 
-[Add to Claude]({{ add }}){ .button .primary }
-[How to play](../play.md){ .button }
+[Connect your AI app](../play.md#connect){ .button .primary }
+[Add to Claude]({{ add }}){ .button }
 
 {% for name, members in groups %}
 ## {{ name }}
@@ -27,9 +27,9 @@ a picture for your own table.
 
 ## How to use them
 
-**In a chat with Claude:** add Glitnir, then ask for a fight on one of the maps. Each map's page has
-sentences to copy, one of them for a first game. In a fight, Glitnir gives Claude the map as rows of
-letters and signs, not as a picture. Only the open field has nothing to draw. The picture shows the
+**In your AI app:** [add Glitnir](../play.md#connect), then ask for a fight on one of the maps. Each
+map's page has sentences to copy, one of them for a first game. In a fight, Glitnir gives your
+assistant the map as rows of letters and signs, not as a picture. Only the open field has nothing to draw. The picture shows the
 same squares, so you can keep it open beside the chat.
 
 **At your own table:** the pictures have no grid and no letters on them. One square is 5 ft, or

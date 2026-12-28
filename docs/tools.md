@@ -7,8 +7,8 @@ description: >-
 
 # The tools
 
-You don't call these yourself. You say what you want, and Claude picks the tool. This list is for
-version 0.18.0.
+You don't call these yourself. You say what you want, and your assistant picks the tool. The list is
+the same in every AI app, and it is for version 0.18.0.
 
 **Three tools work without an account:** search the rules, read a rules entry and roll dice. All
 the others work on a saved campaign, so they ask you to sign in with a free
@@ -29,8 +29,8 @@ Roll dice `roll_dice`
 
 Make a check or save `make_check`
 :   Rolls a skill check, ability check or saving throw for your characters, NPCs or monsters,
-    against a number Claude picks or against another creature, such as sneaking past a guard. A
-    friendly NPC is easier to persuade, and a hostile one harder.
+    against a number your assistant picks or against another creature, such as sneaking past a
+    guard. A friendly NPC is easier to persuade, and a hostile one harder.
 
 ## Characters
 
@@ -48,8 +48,8 @@ Damage or heal a character `change_hp`
 :   For traps, falls and healing outside a fight. Works for NPCs too.
 
 Cast a spell or use an item `cast_or_use`
-:   Outside a fight, takes the spell slot, charge or potion off the sheet and gives Claude the
-    rules text to apply. Eight spells of an hour or longer, such as Mage Armor and Aid, stay on and
+:   Outside a fight, takes the spell slot, charge or potion off the sheet and gives your
+    assistant the rules text to apply. Eight spells of an hour or longer, such as Mage Armor and Aid, stay on and
     count in the next fights. NPCs can cast the spells of their stat block, too.
 
 Take a rest `take_rest`
@@ -63,7 +63,7 @@ Save an NPC `save_npc`
     block from the SRD or your own monsters, an attitude, a description, secrets, wounds, belongings
     and money. A campaign keeps up to 30.
 
-The secrets are for Claude as the Game Master, and it is told not to read them out. They aren't
+The secrets are for your assistant as the Game Master, and it is told not to read them out. They aren't
 locked: whoever opens the tool calls in the chat can read them, so don't peek.
 
 **On either side of a fight.** Glitnir plays NPCs as foes or as allies. Up to six can stand on your
@@ -75,7 +75,7 @@ make Death Saving Throws, like a hero. Your own attack or spell can still kill o
 you say that it knocks them out. Allies who can help the dying do that before they attack.
 
 **Joining the party.** `add_character` turns an NPC into a hero that you play, with a class. They keep
-their wounds, belongings and money. Claude's notes about them are deleted.
+their wounds, belongings and money. The Game Master's notes about them are deleted.
 
 ## Campaigns
 
@@ -91,21 +91,21 @@ Show a campaign `get_campaign`
     story that players may know.
 
 Delete a campaign `delete_campaign`
-:   Deletes a campaign and its characters for good. Claude has to give its exact name. That can't
-    be undone. Items and monsters you made stay on your account.
+:   Deletes a campaign and its characters for good. Your assistant has to give its exact name.
+    That can't be undone. Items and monsters you made stay on your account.
 
 ## The story
 
 Plan the story `plan_story`
 :   Keeps what the campaign is about: a premise for the players, the truth behind it, acts and scenes.
-    When a scene begins, it gives Claude the notes for it and the secrets of the people in it. When
-    one is over, it keeps what happened. It can also begin one of the three
+    When a scene begins, it gives your assistant the notes for it and the secrets of the people in
+    it. When one is over, it keeps what happened. It can also begin one of the three
     [ready adventures](play.md#ready-adventures) in a campaign you have.
 
 Show the story plan `get_story`
-:   Shows Claude the whole plan, to go on with it in another chat or before changing it.
+:   Shows your assistant the whole plan, to go on with it in another chat or before changing it.
 
-Claude writes the plan, and Glitnir keeps it. As with NPCs, the secrets are for the Game Master and
+Your assistant writes the plan, and Glitnir keeps it. As with NPCs, the secrets are for the Game Master and
 aren't locked.
 
 ## Things and money
@@ -166,7 +166,7 @@ The [battle maps](maps/index.md) have a page each, with a picture and what matte
 - **Webs, spikes and other areas stay** on the map while the spell lasts: Web, Entangle, Grease, Spike
   Growth, Moonbeam and others. Spirit Guardians moves with its caster.
 - **Many class features are part of a fight,** such as Rage, Reckless Attack, Turn Undead, Stunning
-  Strike and Quickened Spell. Ask Claude how to use one.
+  Strike and Quickened Spell. Ask your assistant how to use one.
 - **Resistance holds** against magic weapons and spells.
 - **The dying can be stabilized** with Spare the Dying, a Healer's Kit or a Medicine check.
 - **The reply says why**, such as "misses (Disadvantage: Dodge)".
@@ -175,7 +175,7 @@ The [battle maps](maps/index.md) have a page each, with a picture and what matte
 
 Make a ruling `make_ruling`
 :   A last resort, for a rule Glitnir doesn't apply or an event no rule covers, such as a falling
-    chandelier. In a fight, Claude can deal damage, heal, or start or end a condition. Outside a
+    chandelier. In a fight, your assistant can deal damage, heal, or start or end a condition. Outside a
     fight, it can only bring back a dead character or NPC, with 1 Hit Point. Each ruling is marked
     as one and gives its reason. A fight takes five at most, not counting the ones that end a
     condition or apply the text of something in the fight, such as a spell.

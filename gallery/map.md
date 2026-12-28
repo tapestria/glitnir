@@ -22,7 +22,8 @@ hide:
 <img src="{{ map.large.url }}" srcset="{{ map.large.url }} {{ map.large.width }}w, {{ map.picture.url }} {{ map.picture.width }}w" sizes="(min-width: 72em) 1088px, 95vw" width="{{ map.picture.width }}" height="{{ map.picture.height }}" alt="{{ map.alt|e }}" fetchpriority="high">
 </figure>
 
-[Add to Claude]({{ add }}){ .button .primary }
+[Connect your AI app](../play.md#connect){ .button .primary }
+[Add to Claude]({{ add }}){ .button }
 <a class="button" href="{{ map.picture.url }}" download="glitnir-{{ map.name }}.webp">Save the picture</a>
 
 {{ use }}
@@ -48,9 +49,9 @@ hide:
 - {{ line }}
 {% endfor %}
 
-## Play it with Claude
+## Play it
 
-[Add Glitnir](../play.md), and paste this into a chat:
+[Add Glitnir to your AI app](../play.md#connect), choose it in a new chat, and paste this:
 
 ``` { .text .prompt }
 {{ map.start }}
@@ -63,8 +64,8 @@ too much for a new hero alone. For a first game, paste this:
 Start a fight on the {{ map.name|replace("-", " ") }} map, with foes that are easy for one hero of level 1.
 ```
 
-If you have no campaign yet, Claude begins one and makes a hero with you first. You sign in with a free
-account, so that your game is saved.
+If you have no campaign yet, your assistant begins one and makes a hero with you first. You sign in
+with a free account, so that your game is saved.
 
 ## Foes that fit
 

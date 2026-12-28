@@ -424,7 +424,7 @@ maps:
   fight:
     - "The planks are the only ways from roof to roof, and each one is 5 ft wide."
     - "The streets don't block the view, so archers can shoot from one roof to another from the start."
-    - "Falling and jumping aren't played by the rules here. If the story needs a fall, Claude can make a ruling for the damage."
+    - "Falling and jumping aren't played by the rules here. If the story needs a fall, your assistant can make a ruling for the damage."
   hooks:
     - "The thieves' guild holds its yearly race over the roofs tonight. The prize is a key, and nobody says to what."
     - "The merchant on the terrace has not been seen by daylight for a year. The planks were his idea."
@@ -456,7 +456,7 @@ maps:
   fight:
     - "Only two ladders lead up to the heroes' deck. One fighter on each can stop the whole crew."
     - "From up there you see over the main deck, and height counts as distance when you measure a range."
-    - "Nobody goes overboard by the rules: a push stops at the edge. Claude can make a ruling if the story wants it."
+    - "Nobody goes overboard by the rules: a push stops at the edge. Your assistant can make a ruling if the story wants it."
   hooks:
     - "The pirates don't want the cargo. They want the carpet, and they are ready to pay for it first."
     - "A ship without a crew has followed for three days. This morning it is closer, and the heroes' own crew is smaller."

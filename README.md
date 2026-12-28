@@ -1,22 +1,26 @@
 # Glitnir: RPG Tools
 
-Glitnir is one MCP connector for AI chat apps. It gives a fifth edition (5e) Game Master its tools:
-rules lookup, dice, characters, campaigns, items, monsters, NPCs and fights. Claude tells the story.
-Glitnir rolls the dice, does the arithmetic, runs the fights and remembers the characters.
+Glitnir is an MCP server for AI chat apps. It gives a fifth edition (5e) Game Master its tools: rules
+lookup, dice, characters, campaigns, items, monsters, NPCs and fights. Your AI assistant tells the
+story. Glitnir rolls the dice, does the arithmetic, runs the fights and remembers the characters.
 
 It is free to use, and made by [Tapestria](https://tapestria.quest), a persistent AI RPG by a solo
 developer.
 
 ## Connect
 
-Open [Glitnir's page in Claude](https://claude.ai/plugins/id/plugin_01D8Yafyrtrq96c4gSrXHQMQ), and add it. Or add this address
-as a custom connector:
+Glitnir isn't tied to one app. Its address is:
 
 ```text
 https://mcp.tapestria.quest/mcp
 ```
 
-The [Play page](https://glitnir.tapestria.quest/play/) has the steps.
+- **Claude:** open [Glitnir's page in Claude](https://claude.ai/plugins/id/plugin_01D8Yafyrtrq96c4gSrXHQMQ)
+  and add it.
+- **ChatGPT:** [add it as a custom MCP server](https://glitnir.tapestria.quest/play/#chatgpt).
+- **Another app:** [what it needs](https://glitnir.tapestria.quest/play/#another-app).
+
+Rules questions and dice work without an account. Saved campaigns need a sign-in.
 
 ## Links
 
@@ -24,6 +28,7 @@ The [Play page](https://glitnir.tapestria.quest/play/) has the steps.
 - [The battle maps](https://glitnir.tapestria.quest/maps/)
 - [The tools](https://glitnir.tapestria.quest/tools/)
 - [Privacy policy](https://glitnir.tapestria.quest/privacy/)
+- Support: [support@tapestria.quest](mailto:support@tapestria.quest)
 - [Doomring](https://github.com/tapestria/doomring), the 5e rules engine for Python that Glitnir is
   built on.
 
