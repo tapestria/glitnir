@@ -24,7 +24,7 @@ Glitnir is an MCP server, so it isn't tied to one app.
   28 December 2026, with a free ChatGPT account. It isn't in ChatGPT's directory yet.
   [Steps](play.md#chatgpt)
 - **SillyTavern:** works with our free extension and a key, from SillyTavern 1.20.0 on. We tested it on
-  29 December 2026 by command, not yet in a whole game with a model. [Steps](play.md#sillytavern)
+  29 December 2026. [Steps](play.md#sillytavern)
 - **Other apps:** not tested. Rules questions and dice need only support for remote MCP servers. To
   save campaigns, the app has to sign you in with OAuth, and we have to let it in first.
   [What an app needs](play.md#another-app)

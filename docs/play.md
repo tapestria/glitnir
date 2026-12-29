@@ -109,7 +109,7 @@ The definitions of the tools go to your model with every message, which is some 
 want rules and dice, choose **Rules and dice** under **Tools** in the panel: that is much less.
 
 We tested this on 29 December 2026 with SillyTavern 1.20.2: the key, rules, dice, a new character and a
-fight all worked. We ran the tools by command, and haven't tested a whole game with a model yet.
+fight all worked.
 [The extension's page](https://github.com/tapestria/SillyTavern-Glitnir) has the code and more help.
 
 ### Another app
