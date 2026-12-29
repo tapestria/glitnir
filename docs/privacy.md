@@ -31,6 +31,9 @@ an anonymous id for you and for the conversation and your rough location. We don
   part of a fingerprint of the campaign's code. It never has your account, the code, your characters
   or what was said.
 - **If you have the Glitnir plan:** your account's id is also on a list of the accounts that have it.
+- **If you make a key** for an app that can't sign in, such as SillyTavern, we save a fingerprint of it
+  with your account's id, its name, and the days it was made and last used. We don't keep the key
+  itself. When you revoke the key, we delete all of that.
 - **Your message, if you write to us:** your email address and what you send.
 
 Please don't put personal information about yourself or others in names, descriptions or
@@ -109,4 +112,4 @@ which is how we know that they are yours. We aim to reply within 30 days.
 For privacy, support and security reports:
 [support@tapestria.quest](mailto:support@tapestria.quest)
 
-Last updated: December 28, 2026
+Last updated: December 29, 2026
