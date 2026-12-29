@@ -1,7 +1,7 @@
 ---
 title: Connect and play
 description: >-
-  How to connect Glitnir to Claude, ChatGPT or another AI app, start a 5e campaign, make a
+  How to connect Glitnir to Claude, ChatGPT, SillyTavern or another AI app, start a 5e campaign, make a
   character, go on in another chat and delete a campaign.
 ---
 
@@ -15,7 +15,8 @@ campaigns are there in every chat. Rules questions and dice work without one.
 
 ## Connect
 
-Glitnir is an MCP server: a set of tools that you add to your AI app. There is nothing to download.
+Glitnir is an MCP server: a set of tools that you add to your AI app. There is nothing to
+download, except a small extension for SillyTavern.
 Choose your app:
 
 <!-- stores -->
@@ -72,6 +73,44 @@ characters, campaigns and a fight all worked. We haven't tried it on a phone.
 [OpenAI's help page](https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt)
 promises custom MCP servers only for the Business, Enterprise and Edu plans, so your account may not
 show the button.
+
+### SillyTavern
+
+SillyTavern needs our free extension, and a key in place of the sign-in. You need SillyTavern 1.20.0 or
+newer, and a **Chat Completion** API with a model that supports function calling.
+
+1. In SillyTavern, open **Extensions**, choose **Install extension** and paste this address:
+
+    ``` { .text .address }
+    https://github.com/tapestria/SillyTavern-Glitnir
+    ```
+
+2. Open [your Glitnir keys](https://mcp.tapestria.quest/f/keys), sign in with your Tapestria account, make
+   a key named `SillyTavern` and copy it. It is shown only once.
+3. In the **Extensions** panel, open **Glitnir: RPG Tools**, press **Glitnir Key** and add your key. The
+   panel then says **Connected to Glitnir**.
+4. In **AI Response Configuration**, turn on **Enable function calling** and set **Tool Call Recurse
+   Limit** to 10 or higher. With less, a turn in a fight can stop halfway.
+5. Ask for a game in a chat.
+
+With OpenAI's `gpt-6-sol` or `gpt-6-luna`, also set **Reasoning Effort** to **Minimum**. SillyTavern gives
+them no tools otherwise.
+
+To try the connection without a model, send this in the chat:
+
+``` { .text .prompt }
+/tools-invoke parameters={"dice":"2d6+3"} glitnir_roll_dice | /echo
+```
+
+Whoever has your key can play, change and delete your campaigns, so keep it to yourself. You can revoke it
+on [the page for keys](https://mcp.tapestria.quest/f/keys) at any time.
+
+The definitions of the tools go to your model with every message, which is some 10,000 tokens. If you only
+want rules and dice, choose **Rules and dice** under **Tools** in the panel: that is much less.
+
+We tested this on 29 December 2026 with SillyTavern 1.20.2: the key, rules, dice, a new character and a
+fight all worked.
+[The extension's page](https://github.com/tapestria/SillyTavern-Glitnir) has the code and more help.
 
 ### Another app
 
@@ -210,7 +249,8 @@ on the caster's next turn.
 
 Choose Glitnir in the new chat, and say "Continue my campaign". Your assistant finds it on your
 account, even in the middle of a fight. Only your account can open it. Sign in with the same Tapestria
-account in Claude and in ChatGPT, and your campaigns are there in both.
+account in Claude and in ChatGPT, and your campaigns are there in both. In SillyTavern, a key of that
+account opens them too.
 
 ## Delete a campaign
 
@@ -261,6 +301,14 @@ and your assistant can look up the text. See
 **Your assistant rolls dice or decides hits by itself.**
 :   Say "Use Glitnir for that roll." If that doesn't help, Glitnir may be off in this chat. In Claude,
     turn it on with **+**. In ChatGPT, type **@** and choose Glitnir.
+
+**SillyTavern's model never uses Glitnir.**
+:   Read the line under the status in Glitnir's panel. It names the setting that is missing. See
+    [SillyTavern](#sillytavern).
+
+**"Glitnir did not accept the key."**
+:   The key is wrong or was revoked. Make a new one on
+    [the page for keys](https://mcp.tapestria.quest/f/keys).
 
 **"Too many calls for this account."**
 :   Wait a minute and go on.

@@ -25,7 +25,7 @@ fights and remembers your characters.
 ## Connect the app you use
 
 Glitnir is an MCP server: a set of tools that you add to your AI app by its address. It isn't tied to
-one app, and there is nothing to download. Choose your app with the buttons above, or read
+one app, and there is nothing to download, except a small extension for SillyTavern. Choose your app with the buttons above, or read
 [all the steps](play.md#connect). An app that we haven't tested can't save campaigns until we let it in.
 
 Then open a new chat, choose Glitnir there and ask for a game. When your first campaign begins, you
@@ -114,7 +114,7 @@ asks what Brom does next.
   [Play page](play.md#reactions) names the seven that are.
 - You can't add maps of your own. Light and doors that open or close aren't part of the ready ones.
 - Experience points, homebrew spells and homebrew classes aren't kept.
-- Apps other than Claude and ChatGPT can't save campaigns.
+- Apps other than Claude, ChatGPT and SillyTavern can't save campaigns.
   [Which apps work](questions.md#which-apps-does-it-work-with)
 
 More tools are planned.

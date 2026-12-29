@@ -10,6 +10,9 @@
 - name: ChatGPT
   link: play.md#chatgpt
   status: by-hand
+- name: SillyTavern
+  link: play.md#sillytavern
+  status: by-hand
 - name: Another MCP app
   link: play.md#another-app
   status: untested
