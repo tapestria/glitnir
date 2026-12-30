@@ -90,7 +90,7 @@ asks what Brom does next.
 - **NPCs:** the guard, the merchant, the companion and the villain, with their wounds, belongings
   and secrets. They can fight against you or at your side, and even join the party.
 - **Belongings:** gold, equipment and magic items, including new ones that your assistant invents.
-- **Fights** against more than 300 monsters, on [28 maps](maps/index.md), from an open field to a
+- **Fights** against more than 300 monsters, on [34 maps](maps/index.md), from an open field to a
   ship's deck, a desert bazaar or a market under the earth. Glitnir plays the monsters, who go for
   whoever they can reach, and your allies. You choose what your heroes do, and the fight stops to ask
   you when a Reaction such as Shield, Counterspell or Uncanny Dodge could help.

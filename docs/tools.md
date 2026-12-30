@@ -136,7 +136,7 @@ Remove homebrew or an NPC `remove_creation`
     keeps it.
 
 Start a fight `start_fight`
-:   Sets up a fight on one of 28 maps, with allies at your side if you have any, and rolls
+:   Sets up a fight on one of 34 maps, with allies at your side if you have any, and rolls
     Initiative.
 
 Act in a fight `fight_action`
