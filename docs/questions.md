@@ -20,14 +20,12 @@ The page [What each plan includes](plans.md) says what counts, and what happens 
 Glitnir is an MCP server, so it isn't tied to one app.
 
 - **Claude:** works, and Glitnir is in Claude's directory. [Steps](play.md#claude)
-- **ChatGPT:** works as a custom MCP server, which you add on a computer. We tested it there on
-  28 December 2026, with a free ChatGPT account. It isn't in ChatGPT's directory yet.
+- **ChatGPT:** works as a custom MCP server, which you add on a computer. It isn't in ChatGPT's directory yet.
   [Steps](play.md#chatgpt)
-- **SillyTavern:** works with our free extension and a key, from SillyTavern 1.20.0 on. We tested it on
-  29 December 2026. [Steps](play.md#sillytavern)
-- **Other apps:** not tested. Rules questions and dice need only support for remote MCP servers. To
-  save campaigns, the app has to sign you in with OAuth, and we have to let it in first.
-  [What an app needs](play.md#another-app)
+- **SillyTavern:** works with our free extension and a key, from SillyTavern 1.20.0 on.
+  [Steps](play.md#sillytavern)
+- **Other apps:** rules questions and dice need only an app with remote MCP servers. Saved campaigns
+  need a sign-in, which we turn on for each app. Claude Code has it. [What an app needs](play.md#another-app)
 
 ## Whose rules are these?
 

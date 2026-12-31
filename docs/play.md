@@ -68,8 +68,6 @@ MCP server. You need a computer for these steps, because ChatGPT's phone apps ca
 ChatGPT may ask you to confirm before Glitnir changes something, such as a character. If it answers
 without Glitnir, type **@** and choose Glitnir again.
 
-We tested this on 28 December 2026 on a computer, with a free ChatGPT account: signing in,
-characters, campaigns and a fight all worked. We haven't tried it on a phone.
 [OpenAI's help page](https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt)
 promises custom MCP servers only for the Business, Enterprise and Edu plans, so your account may not
 show the button.
@@ -108,23 +106,16 @@ on [the page for keys](https://mcp.tapestria.quest/f/keys) at any time.
 The definitions of the tools go to your model with every message, which is some 10,000 tokens. If you only
 want rules and dice, choose **Rules and dice** under **Tools** in the panel: that is much less.
 
-We tested this on 29 December 2026 with SillyTavern 1.20.2: the key, rules, dice, a new character and a
-fight all worked.
 [The extension's page](https://github.com/tapestria/SillyTavern-Glitnir) has the code and more help.
 
 ### Another app
 
-We haven't tested any other app yet, and that includes Claude Code. Look in your app's settings for a
-way to add an **MCP server**. Some apps call it a custom connector. If you find nothing like that, your
-app may not be able to use Glitnir.
+Add `https://mcp.tapestria.quest/mcp` in your app's settings, as an **MCP server** or custom connector. The
+app has to support remote MCP servers (Streamable HTTP).
 
-- **Rules questions and dice:** the app has to support remote MCP servers (Streamable HTTP). Add
-  `https://mcp.tapestria.quest/mcp`. If the app asks about sign-in, choose none.
-- **Saved campaigns:** the app also has to sign you in with OAuth, and we have to let it in first. Until
-  then you get an error instead of the sign-in page. Claude Code is already let in.
-
-Write to [support@tapestria.quest](mailto:support@tapestria.quest) with the name of the app you would
-like to use.
+- **Rules questions and dice** work right away. If the app asks about sign-in, choose none.
+- **Saved campaigns** need a sign-in with OAuth, which we turn on for each app. Claude Code has it. For
+  another one, write to [support@tapestria.quest](mailto:support@tapestria.quest).
 
 ## Start a game
 
@@ -292,7 +283,7 @@ and your assistant can look up the text. See
     then add it again [by hand](#add-it-by-hand).
 
 **Another app shows an error instead of the sign-in page.**
-:   We may not have let that app in yet. See [Another app](#another-app).
+:   The sign-in may not be on for that app yet. See [Another app](#another-app).
 
 **My campaign isn't there.**
 :   You may be signed in with another account. Disconnect Glitnir in your app's settings,
