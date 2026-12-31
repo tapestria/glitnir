@@ -266,7 +266,7 @@ you made stay on your account.
   count from one fight to the next. A Short Rest takes one hour off them, and a Long Rest ends them.
 - **NPCs:** a stat block, an attitude, a description, secrets, wounds, belongings and money.
 - **Belongings:** gold, equipment and magic items, including new ones that your assistant invents.
-- **Fights** against more than 300 monsters, on [28 maps](maps/index.md), from an open field or a
+- **Fights** against more than 300 monsters, on [34 maps](maps/index.md), from an open field or a
   tavern to a ship's deck, a desert oasis or the rooftops of a town. On twelve of them the ground has
   different heights. Glitnir plays the monsters and your allies. You choose what your heroes do.
   Monsters go for whoever they can reach, so a hero who holds a door takes the blows.
