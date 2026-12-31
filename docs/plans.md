@@ -10,6 +10,8 @@ description: >-
 - **Free:** 3 campaigns at a time, with 4 living characters in each.
 - **Glitnir plan:** up to 50 campaigns, each with up to 6 living characters.
 
+[See pricing](https://tapestria.quest/pricing).
+
 Every living character of your party counts. An NPC doesn't, even when they fight at your side. If they join
 the party as a hero that you play, they count too.
 
