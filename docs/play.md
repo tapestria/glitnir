@@ -274,7 +274,7 @@ only attack. Move and use your Bonus Action first.
 Some spells, items and class features aren't automated yet. For most of the spells and items, Glitnir
 gives your assistant the rules text to apply. What it can't run at all is refused, nothing is spent,
 and your assistant can look up the text. See
-[What isn't covered](https://github.com/tapestria/doomring/blob/main/packages/glitnir-mcp/README.md#what-isnt-covered).
+[What isn't covered](not-covered.md).
 
 ## If something goes wrong
 

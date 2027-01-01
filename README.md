@@ -25,8 +25,8 @@ apps. Rules questions and dice work without an account. Saved campaigns need a s
 - [The tools](https://glitnir.tapestria.quest/tools/)
 - [Privacy policy](https://glitnir.tapestria.quest/privacy/)
 - Support: [support@tapestria.quest](mailto:support@tapestria.quest)
-- [Doomring](https://github.com/tapestria/doomring), the 5e rules engine for Python that Glitnir is
-  built on.
+- [Doomring](https://github.com/tapestria/doomring), the open source 5e rules engine for Python that
+  Glitnir is built on.
 
 ## This repository
 
@@ -52,10 +52,11 @@ working for other sites.
 
 ## Licence and attribution
 
-The code and text are under the [MIT License](LICENSE). The pictures of the battle maps in
-`docs/assets/maps` are not: [their page](https://glitnir.tapestria.quest/maps/) says what you may do
-with them. The Lora font in `docs/assets/fonts` is under the
-[SIL Open Font License](docs/assets/fonts/lora-OFL.txt).
+The website's code and text are under the [MIT License](LICENSE). The Glitnir server isn't open
+source. The rules engine it is built on, [Doomring](https://github.com/tapestria/doomring), is open
+source. The pictures of the battle maps in `docs/assets/maps` aren't under the MIT License:
+[their page](https://glitnir.tapestria.quest/maps/) says what you may do with them. The Lora font in
+`docs/assets/fonts` is under the [SIL Open Font License](docs/assets/fonts/lora-OFL.txt).
 
 This work includes material from the System Reference Document 5.2 ("SRD 5.2") by Wizards of the
 Coast LLC, available at <https://www.dndbeyond.com/srd>. The SRD 5.2 is licensed under the

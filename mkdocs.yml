@@ -71,9 +71,11 @@ watch:
 validation:
   anchors: warn
 
-# For players whom the server sends here once accounts have limits.
+# Pages without a tab. The server sends players to the plans once accounts have limits, and the Play
+# page links to what isn't covered.
 not_in_nav: |
   /plans.md
+  /not-covered.md
 
 nav:
   - Home: index.md
