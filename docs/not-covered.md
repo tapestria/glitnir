@@ -49,8 +49,8 @@ These aren't covered either:
   again.
 - Ready actions aren't covered. Neither are Reactions other than [those that a fight asks
   about](play.md#reactions), such as Feather Fall, Retaliation and the Reactions of monsters. The
-  start of a fight names those of your heroes' Reactions that it won't ask about. A cast that would
-  only waste its spell slot is refused.
+  start of a fight names your heroes' class features that use a Reaction and that it won't ask
+  about. A cast that would only waste its spell slot is refused.
 - Damage that no creature deals, such as from a falling tree, is only possible with a
   [ruling](tools.md#rulings).
 - A ruling can't change turns that the same reply has already played. So it can come too late for an
@@ -77,7 +77,7 @@ These aren't covered either:
   [list of what the rules engine resolves](https://doomring.tapestria.quest/capabilities/) has more.
 - What some spells do on later turns isn't covered, such as Call Lightning's next bolts, a Moonbeam
   that its caster moves, a Stinking Cloud and a wall's damage to whoever enters it. The explosion of
-  an Ice Knife isn't covered either. The reply says so when the spell is cast.
+  an Ice Knife isn't covered either. For each of these, the reply says so when the spell is cast.
 - A Spiritual Weapon does attack again, and [some areas](tools.md#how-fights-play) stay on the map.
   Some of these areas should be Obscured, such as a Cloudkill's. Fights don't apply that.
 - True Strike, Sorcerous Burst and Delayed Blast Fireball can't be cast in a fight. Glitnir refuses
