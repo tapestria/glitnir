@@ -310,6 +310,6 @@ and your assistant can look up the text. See
 
 **A rule looks wrong.**
 :   Write to [support@tapestria.quest](mailto:support@tapestria.quest) with the rule and what
-    happened, or [open an issue](https://github.com/tapestria/glitnir/issues).
+    happened, or [open an issue](https://github.com/tapestria/glitnir-site/issues).
 
 For what we store and how to have it deleted, see the [privacy policy](privacy.md).
