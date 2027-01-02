@@ -1,8 +1,9 @@
 ---
 title: "Glitnir: RPG Tools"
 description: >-
-  Play fifth edition (5e) with your AI assistant as the Game Master. Glitnir rolls the dice,
-  runs the fights and remembers your characters. Free for three campaigns with four characters each.
+  Fifth edition (5e) tools for your AI assistant. Run your own table with its help, or let it be the
+  Game Master. Glitnir rolls the dice, runs the fights and remembers your characters. Free for three
+  campaigns with four characters each.
 hide:
   - navigation
   - toc
@@ -14,8 +15,8 @@ hide:
 
 # Glitnir: RPG Tools
 
-Play fifth edition (5e) with your AI assistant as the Game Master. Glitnir rolls the dice, runs the
-fights and remembers your characters.
+Fifth edition (5e) tools for your AI assistant. Run your own table with its help, or let it be the
+Game Master. Glitnir rolls the dice, runs the fights and remembers your characters.
 { .lead }
 
 <!-- stores -->
@@ -27,12 +28,18 @@ fights and remembers your characters.
 Pick your app above, or read [all the steps](play.md#connect). Then open a new chat, choose Glitnir and ask
 for a game. Your first campaign asks you to sign in with a free [Tapestria](https://tapestria.quest) account.
 
-## Three prompts to copy
+## Four prompts to copy
 
 Start a solo adventure:
 
 ``` { .text .prompt }
 Start a solo fifth edition adventure for me. I'm a level 1 dwarf cleric, and you pick the rest. Open in a tavern where something is about to go wrong.
+```
+
+Run your own table:
+
+``` { .text .prompt }
+I'm the Game Master and you're my assistant. Start a campaign for my table with four level 3 heroes, and make them up for now. Add a guard captain with a secret, and a homebrew ogre with a burning club. I tell the story, so wait for what my players do.
 ```
 
 Once you have a campaign, try a fight:
